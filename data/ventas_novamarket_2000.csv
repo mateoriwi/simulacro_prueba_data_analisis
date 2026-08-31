@@ -1,0 +1,2026 @@
+﻿id_venta,fecha,cliente,producto,categoria,cantidad,precio_unitario,ciudad,metodo_pago,vendedor
+101971,22/06/2025,Maria Gomez,Impresora HP, OFICINA ,3,709200.0,medellin,Efectivo,Andres
+101727,18/05/2025,Camila Diaz,Monitor 22,electronica,2,669900.0, MEDELLIN ,Tarjeta,Laura
+100528,12/09/2025,Daniel Rojas,Mouse inalambrico,Accesorios ,3,91200.0,Medellin,Tarjeta,Carlos
+100995,15/01/2025,Laura Torres,Laptop Lenovo,electronica,7,2561800.0,Medellin,Transferencia,Daniel
+101125,08/08/2025,Juan Perez,Memoria USB 64GB,Accesorios,4,39800.0,Cartagena,Tarjeta,Daniel
+101660,06/09/2025,Camila Diaz,Laptop Lenovo,Electronica,2,2372100.0,Cartagena, Efectivo ,Sofia
+100129,28/11/2025,Sofia Castro,Audifonos, ACCESORIOS ,3,147800.0,Medellín,Efectivo,Sofia
+100367,18/10/2025,Daniel Rojas,Monitor 22, ELECTRONICA ,2,681500.0,cali,Efectivo,Sofia
+101306,22/06/2025,Maria Gomez,Monitor 22,Electrónica,2,615200.0,medellin,Transferencia,Sofia
+100234,02/10/2025,Carlos Rodriguez,Tablet Samsung, ELECTRONICA ,2,1129500.0,Barranquilla,PSE,Laura
+101385,15/06/2025,Laura Torres,Teclado mecanico,Accesorios,4,191700.0,Bucaramanga,Efectivo,Daniel
+101780,31/05/2025,Luis Hernandez,Webcam, ELECTRONICA ,4,220600.0,Bucaramanga,Tarjeta,Sofia
+101729,15/03/2025,Daniel Rojas,Audifonos, ACCESORIOS ,3,133300.0,Cali,Transferencia,Carlos
+101224,05/05/2025,Juan Perez,Silla ergonomica,oficina,7,567200.0,Bogota,Efectivo,Andres
+100553,25/10/2025,Luis Hernandez,Laptop Lenovo, ELECTRONICA ,6,2609000.0, CARTAGENA ,PSE,Sofia
+101768,14/04/2025,Sofia Castro,Silla ergonomica,Oficina,7,539000.0, BUCARAMANGA ,PSE,Miguel
+101103,18/09/2025,Maria Gomez,Silla ergonomica,Oficina,2,548400.0,Barranquilla,Efectivo,Sofia
+101107,18/03/2025,Valentina Moreno,Impresora HP,oficina,6,767700.0,Barranquilla,PSE,Miguel
+100793,22/12/2025,Valentina Moreno,Teclado mecanico,Accesorios ,3,190400.0,Barranquilla,Efectivo,Sofia
+101059,03/07/2025,Camila Diaz,Tablet Samsung,electronica,4,1101300.0, BARRANQUILLA ,Efectivo,Miguel
+100890,08/04/2025,Luis Hernandez,Webcam,Electronica,3,221800.0,bogota,Efectivo,Sofia
+101423,24/10/2025,Maria Gomez,Impresora HP, OFICINA ,7,686300.0,barranquilla,Tarjeta,Carlos
+100066,09/09/2025,Valentina Moreno,Memoria USB 64GB,Accesorios ,1,44300.0,Bucaramanga,Tarjeta,Daniel
+100125,03/08/2025,Laura Torres,Memoria USB 64GB,Accesorios ,6,39200.0,Bogotá,Tarjeta,Daniel
+101713,06/06/2025,Andres Ramirez,Laptop Lenovo,electronica,6,2372400.0,Cali,Efectivo,Sofia
+100496,04/08/2025,Maria Gomez,Laptop Lenovo, ELECTRONICA ,1,2561500.0, MEDELLIN ,Transferencia,Sofia
+101197,13/10/2025,Carlos Rodriguez,Memoria USB 64GB,Accesorios,7,40200.0,barranquilla,PSE,Sofia
+100495,11/03/2025,Daniel Rojas,Mouse inalambrico,accesorios,4,91300.0,Medellin,Transferencia,Sofia
+100412,25/02/2025,Camila Diaz,Webcam,Electrónica,2,223600.0,Cali,Tarjeta,Miguel
+100713,05/12/2025,Laura Torres,Impresora HP,oficina,6,662800.0,Bogotá,Tarjeta,Laura
+100753,15/03/2025,Miguel Vargas,Impresora HP,oficina,4,725600.0, BUCARAMANGA ,PSE,Sofia
+101134,22/12/2025,Valentina Moreno,Tablet Samsung, ELECTRONICA ,7,1111100.0,bogota,Transferencia,Carlos
+100454,01/04/2025,Valentina Moreno,Silla ergonomica,oficina,6,560000.0, CARTAGENA ,Transferencia,Sofia
+101619,01/02/2025,Maria Gomez,Laptop Lenovo, ELECTRONICA ,6,2353100.0, BARRANQUILLA ,PSE,Laura
+100030,20/04/2025,Laura Torres,Monitor 22,electronica,7,658400.0,medellin,Transferencia,Sofia
+101592,29/12/2025,Carlos Rodriguez,Monitor 22,Electronica,5,644700.0, CALI ,Efectivo,Miguel
+100384,09/08/2025,Laura Torres,Impresora HP,Oficina,4,668800.0,Medellin,PSE,Daniel
+100351,24/03/2025,Valentina Moreno,Webcam,electronica,2,221700.0, CARTAGENA ,PSE,Miguel
+101700,21/06/2025,Camila Diaz,Teclado mecanico,Accesorios,1,176700.0,Bogota,PSE,Miguel
+101524,01/05/2025,Valentina Moreno,Audifonos,accesorios,1,136300.0,Bogota,Tarjeta,Laura
+100057,15/06/2025,Carlos Rodriguez,Teclado mecanico,Accesorios,4,172400.0,Bucaramanga,Transferencia,Daniel
+101117,17/11/2025,Sofia Castro,Impresora HP, OFICINA ,4,735600.0,bogota,Transferencia,
+101456,16/01/2025,Ana Martinez,Impresora HP,oficina,6,694700.0,Bucaramanga,Efectivo,Laura
+101960,10/07/2025,Carlos Rodriguez,Mouse inalambrico,Accesorios,7,99400.0,Cartagena, Transferencia ,Daniel
+100612,12/12/2025,Andres Ramirez,Laptop Lenovo,Electrónica,2,2589600.0,bucaramanga,Tarjeta,Carlos
+101625,16/02/2025,Luis Hernandez,Webcam,Electronica,2,206200.0,cali,Efectivo,Carlos
+101561,27/12/2025,Camila Diaz,Impresora HP,oficina,4,701300.0, BUCARAMANGA ,Efectivo,Sofia
+100573,18/07/2025,Sofia Castro,Mouse inalambrico,Accesorios,2,98000.0, CARTAGENA ,PSE,Daniel
+101365,08/03/2025,Laura Torres,Tablet Samsung,Electrónica,2,1045300.0,Cartagena,Tarjeta,Miguel
+100866,17/09/2025,Camila Diaz,Impresora HP,oficina,4,768900.0, CALI ,Transferencia,Laura
+101573,18/10/2025,Laura Torres,Teclado mecanico,Accesorios,3,172200.0,Medellin,PSE,Andres
+101271,14/03/2025,Valentina Moreno,Audifonos,accesorios,4,151100.0,Barranquilla,Tarjeta,Daniel
+100211,31/03/2025,Miguel Vargas,Monitor 22,Electronica,7,686500.0,cali,PSE,Miguel
+101243,13/08/2025,Laura Torres,Memoria USB 64GB,accesorios,3,44000.0,Bogota,Transferencia,Sofia
+100232,29/10/2025,Maria Gomez,Monitor 22, ELECTRONICA ,1,667400.0,cali, Transferencia ,Sofia
+101467,08/04/2025,Maria Gomez,Tablet Samsung, ELECTRONICA ,3,1081400.0,cali,Tarjeta,Daniel
+101945,12/10/2025,Andres Ramirez,Laptop Lenovo,Electronica,6,2589100.0,Medellín,Efectivo,Miguel
+101872,26/03/2025,Andres Ramirez,Laptop Lenovo, ELECTRONICA ,2,2637100.0, CALI ,Transferencia,Daniel
+101552,17/08/2025,Andres Ramirez,Webcam,electronica,7,225600.0, BOGOTA ,Efectivo,Miguel
+101458,13/09/2025,Sofia Castro,Tablet Samsung, ELECTRONICA ,2,1166100.0,Bogotá,Tarjeta,Andres
+101461,13/09/2025,Andres Ramirez,Teclado mecanico,accesorios,1,184200.0,Bogotá,Transferencia,Andres
+100306,23/03/2025,Carlos Rodriguez,Audifonos,Accesorios ,6,150600.0, BARRANQUILLA ,Transferencia,Sofia
+101121,29/03/2025,Maria Gomez,Monitor 22,Electrónica,2,630900.0,Cali,Efectivo,Andres
+100212,15/07/2025,Ana Martinez,Mouse inalambrico,Accesorios ,4,91200.0,Bogotá,Efectivo,Carlos
+100071,30/04/2025,Luis Hernandez,Webcam,Electrónica,4,"216,200",Bogota,Efectivo,Miguel
+100112,23/10/2025,Maria Gomez,Impresora HP,oficina,6,764500.0, BUCARAMANGA ,PSE,Sofia
+100423,21/01/2025,Andres Ramirez,Laptop Lenovo, ELECTRONICA ,7,2308700.0,barranquilla,PSE,Carlos
+101653,04/01/2025,Laura Torres,Tablet Samsung,Electrónica,3,1027800.0,Medellín,Efectivo,Carlos
+100317,16/06/2025,Luis Hernandez,Audifonos, ACCESORIOS ,7,136900.0, BOGOTA ,Efectivo,Carlos
+101673,11/03/2025,Carlos Rodriguez,Teclado mecanico,Accesorios ,1,188100.0,Cartagena,PSE,Miguel
+101661,06/03/2025,Valentina Moreno, Mouse inalambrico , ACCESORIOS ,7,92800.0,Cartagena,Efectivo,Andres
+101557,07/08/2025,Andres Ramirez,Impresora HP,oficina,2,764900.0,cartagena,Efectivo,Daniel
+100298,06/12/2025,Andres Ramirez,Monitor 22,electronica,5,689300.0,Medellín,Tarjeta,Carlos
+100944,12/07/2025,Laura Torres,Impresora HP,oficina,6,692700.0, BUCARAMANGA ,Efectivo,Carlos
+101493,17/08/2025,Daniel Rojas,Laptop Lenovo,Electronica,3,2596000.0, MEDELLIN ,PSE,Sofia
+100345,25/04/2025,Ana Martinez,Monitor 22,electronica,2,611600.0,barranquilla,Efectivo,Miguel
+101290,19/10/2025,Miguel Vargas,Audifonos,Accesorios ,5,145800.0, CALI ,Transferencia,Sofia
+100562,08/06/2025,Juan Perez,Memoria USB 64GB,accesorios,2,44800.0, BUCARAMANGA ,PSE,Miguel
+101289,09/07/2025,Daniel Rojas,Silla ergonomica,Oficina,5,594800.0,Cali,Efectivo,Daniel
+101413,10/04/2025,Laura Torres,Webcam,Electrónica,7,204200.0,Medellín,PSE,Carlos
+100299,24/10/2025,Laura Torres,Mouse inalambrico, ACCESORIOS ,4,96000.0, CALI ,PSE,Miguel
+101068,07/06/2025,Laura Torres,Teclado mecanico, ACCESORIOS ,1,178900.0, CARTAGENA ,PSE,Miguel
+100923,01/06/2025,Carlos Rodriguez,Laptop Lenovo,Electronica,7,2515100.0,bogota,Efectivo,Andres
+100472,03/05/2025,Luis Hernandez,Teclado mecanico,accesorios,2,166500.0,Bogota,Efectivo,Laura
+101291,23/09/2025,Miguel Vargas,Mouse inalambrico,Accesorios,7,100000.0,Medellín,Tarjeta,Andres
+101732,13/05/2025,Daniel Rojas,Teclado mecanico,Accesorios,5,180000.0, BOGOTA , PSE ,Andres
+101563,25/11/2025,Juan Perez,Memoria USB 64GB,Accesorios ,6,40200.0,Bogota,Tarjeta,Andres
+101492,25/02/2025,Daniel Rojas,Monitor 22,electronica,2,687100.0, BOGOTA ,Tarjeta,Sofia
+101250,12/04/2025,Maria Gomez,Audifonos,Accesorios ,3,143200.0, CALI ,PSE,Carlos
+100070,02/03/2025,Luis Hernandez,Audifonos,accesorios,3,134000.0,Medellin,Transferencia,Andres
+100585,16/04/2025,Carlos Rodriguez,Laptop Lenovo,Electronica,5,2333000.0,Cali,Efectivo,Miguel
+101484,23/08/2025,Luis Hernandez,Audifonos, ACCESORIOS ,5,131900.0,Medellin,PSE,Daniel
+100860,12/04/2025,Maria Gomez,Mouse inalambrico, ACCESORIOS ,4,91300.0,cali,Transferencia,Andres
+101504,29/08/2025,Juan Perez,Silla ergonomica,oficina,3,593300.0, CARTAGENA ,Efectivo,Andres
+100100,10/07/2025,Andres Ramirez,Webcam, ELECTRONICA ,7,213700.0,Barranquilla,Tarjeta,Sofia
+101754,22/06/2025,Laura Torres,Webcam,Electrónica,5,211200.0,,Efectivo,Carlos
+101988,21/04/2025,Daniel Rojas,Monitor 22,electronica,1,677600.0,Cartagena,Efectivo,Miguel
+100789,25/06/2025,Camila Diaz,Audifonos, ACCESORIOS ,7,131400.0,bogota,PSE,Andres
+101542,17/01/2025,Daniel Rojas,Silla ergonomica,Oficina,5,617600.0,Cali,Transferencia,Carlos
+101095,18/11/2025,Laura Torres,Impresora HP, OFICINA ,5,701700.0,bucaramanga,Tarjeta,Sofia
+100728,05/03/2025,Andres Ramirez,Impresora HP, OFICINA ,5,744200.0,cartagena,Transferencia,Miguel
+101011,11/04/2025,Camila Diaz,Impresora HP, OFICINA ,5,691500.0,barranquilla,Transferencia,Andres
+101629,20/12/2025,Laura Torres,Monitor 22, ELECTRONICA ,3,626800.0,cali,Efectivo,Sofia
+100308,16/03/2025,Laura Torres,Laptop Lenovo, ELECTRONICA ,4,2697400.0,Bucaramanga,Transferencia,Carlos
+100933,13/04/2025,Andres Ramirez,Memoria USB 64GB, ACCESORIOS ,7,39400.0,barranquilla,PSE,Miguel
+100766,18/11/2025,Maria Gomez,Laptop Lenovo,Electronica,3,2651600.0, MEDELLIN ,Tarjeta,Miguel
+100862,23/08/2025,Maria Gomez,Memoria USB 64GB,Accesorios ,3,38700.0, BUCARAMANGA ,Tarjeta,Carlos
+101178,24/08/2025,Daniel Rojas,Memoria USB 64GB,Accesorios ,2,40400.0,barranquilla,Transferencia,Sofia
+100809,28/10/2025,Carlos Rodriguez,Impresora HP,Oficina,1,755100.0, CALI ,Transferencia,Sofia
+101957,16/02/2025,Carlos Rodriguez,Webcam,Electrónica,7,219500.0,Bogotá,Transferencia,Miguel
+101744,04/09/2025,Maria Gomez,Impresora HP,Oficina,1,694300.0, CALI ,PSE,Laura
+101382,11/04/2025,Luis Hernandez,Teclado mecanico,Accesorios,2,181000.0, CARTAGENA ,Efectivo,Laura
+100325,12/12/2025,Luis Hernandez,Silla ergonomica, OFICINA ,6,605100.0,,Transferencia,Andres
+100394,12/07/2025,Maria Gomez,Monitor 22,Electrónica,6,658300.0, CARTAGENA ,Tarjeta,Sofia
+100788,17/07/2025,Maria Gomez,Impresora HP,oficina,7,688300.0, BOGOTA ,Transferencia,Andres
+100415,12/07/2025,Sofia Castro,Monitor 22,Electronica,3,687400.0,Medellín,PSE,Laura
+100238,10/06/2025,Andres Ramirez,Mouse inalambrico,Accesorios,5,87800.0,Medellín,Transferencia,Daniel
+100421,25/03/2025,Valentina Moreno,Laptop Lenovo,electronica,1,2521600.0, BOGOTA ,Tarjeta,Daniel
+100383,30/10/2025,Juan Perez,Memoria USB 64GB,Accesorios ,7,40100.0,bucaramanga,Transferencia,Laura
+100989,20/05/2025,Laura Torres,Silla ergonomica,Oficina,4,585100.0,cartagena,Tarjeta,Carlos
+101614,09/05/2025,Laura Torres,Webcam,Electronica,1,222900.0,cartagena,PSE,Sofia
+101695,20/02/2025,Laura Torres,Silla ergonomica,Oficina,7,538700.0,bogota,PSE,Sofia
+100745,10/10/2025,Luis Hernandez,Tablet Samsung, ELECTRONICA ,3,1017800.0,Cali,Tarjeta,Daniel
+100932,28/03/2025,Camila Diaz,Audifonos,Accesorios,1,145000.0,Cali,Transferencia,Daniel
+101054,17/04/2025,Juan Perez,Monitor 22,electronica,5,619800.0, BOGOTA ,Efectivo,Miguel
+101335,27/02/2025,Juan Perez,Impresora HP,oficina,4,719800.0, CALI ,Transferencia,Daniel
+100257,05/02/2025,Maria Gomez,Memoria USB 64GB, ACCESORIOS ,3,42200.0, BOGOTA ,Tarjeta,Sofia
+101743,30/04/2025,Daniel Rojas,Mouse inalambrico, ACCESORIOS ,7,91500.0,Cartagena,Tarjeta,Andres
+100693,14/06/2025,Sofia Castro,Laptop Lenovo,electronica,4,2363800.0, CARTAGENA ,Transferencia,Miguel
+101308,30/06/2025,Luis Hernandez,Teclado mecanico,Accesorios ,6,193200.0,Medellin,Efectivo,Carlos
+100620,29/03/2025,Andres Ramirez,Silla ergonomica,oficina,5,583600.0,bucaramanga,Efectivo,Andres
+101209,30/10/2025,Carlos Rodriguez,Impresora HP,oficina,4,771100.0,Cartagena,Tarjeta,Carlos
+101588,01/04/2025,Valentina Moreno,Webcam,electronica,6,196400.0, BUCARAMANGA ,Transferencia,Miguel
+100758,15/05/2025,Miguel Vargas,Impresora HP, OFICINA ,2,720700.0,Barranquilla,PSE,Sofia
+100614,26/07/2025,Valentina Moreno,Silla ergonomica,oficina,4,594200.0,Bucaramanga,Transferencia,Carlos
+101668,28/07/2025,Camila Diaz,Webcam,Electronica,2,208100.0, CALI ,Transferencia,Miguel
+101738,06/05/2025,Miguel Vargas,Impresora HP,oficina,5,774500.0,Medellin,Transferencia,Sofia
+100481,13/06/2025,Ana Martinez,Silla ergonomica, OFICINA ,4,570000.0,Bucaramanga,Efectivo,Carlos
+101310,06/11/2025,Andres Ramirez,Memoria USB 64GB,Accesorios ,5,42100.0, BUCARAMANGA ,Transferencia,Carlos
+100539,14/03/2025,Valentina Moreno,Laptop Lenovo,Electronica,6,2338800.0,barranquilla,PSE,Daniel
+100977,09/07/2025,Sofia Castro,Teclado mecanico,Accesorios ,2,175900.0, CALI ,Efectivo,Sofia
+100756,28/01/2025,Daniel Rojas,Monitor 22,Electronica,5,665400.0, BARRANQUILLA ,Transferencia,Daniel
+100904,18/03/2025,Sofia Castro,Impresora HP,Oficina,1,753300.0,bogota,Transferencia,Miguel
+100833,02/02/2025,Miguel Vargas,Laptop Lenovo,Electronica,1,2400100.0, BUCARAMANGA ,PSE,Miguel
+100905,29/11/2025,Carlos Rodriguez,Tablet Samsung, ELECTRONICA ,7,1081100.0,Medellin,Transferencia,Sofia
+101273,20/10/2025,Daniel Rojas,Memoria USB 64GB,Accesorios,6,43000.0,bucaramanga,Efectivo,Andres
+100608,14/03/2025,Andres Ramirez,Teclado mecanico, ACCESORIOS ,4,175200.0,Bogotá,Transferencia,Andres
+100694,31/12/2025,Camila Diaz,Teclado mecanico,Accesorios ,2,170300.0,Bogota,PSE,Laura
+101886,15/10/2025,Miguel Vargas,Tablet Samsung, ELECTRONICA ,4,1148200.0, BUCARAMANGA ,Transferencia,Daniel
+101533,26/02/2025,Maria Gomez,Teclado mecanico,Accesorios,1,192300.0,cali,Tarjeta,Daniel
+100116,26/11/2025,Miguel Vargas,Webcam,Electrónica,1,221000.0, BUCARAMANGA ,Efectivo,Andres
+100592,25/04/2025,Daniel Rojas,Teclado mecanico, ACCESORIOS ,6,177000.0,medellin,Transferencia,Laura
+101842,20/08/2025,Luis Hernandez,Monitor 22, ELECTRONICA ,2,639700.0,bucaramanga,Tarjeta,Andres
+100149,22/10/2025,Camila Diaz,Audifonos,Accesorios ,4,135400.0,Cartagena,Efectivo,Sofia
+101655,26/02/2025,Juan Perez,Webcam,Electrónica,6,215200.0,Cartagena,Transferencia,Andres
+100582,19/02/2025,Luis Hernandez,Teclado mecanico,Accesorios,4,171300.0,bucaramanga,Transferencia,Miguel
+100252,09/01/2025,Maria Gomez,Memoria USB 64GB,Accesorios ,7,42100.0,Barranquilla,Transferencia,Miguel
+101034,06/11/2025,Andres Ramirez,Mouse inalambrico,Accesorios ,4,100200.0, CARTAGENA ,Efectivo,Carlos
+101236,06/05/2025,Ana Martinez,Mouse inalambrico,Accesorios ,5,89700.0,bucaramanga,Efectivo,Andres
+101311,11/10/2025,Maria Gomez,Silla ergonomica,oficina,3,611600.0,Medellin, Transferencia ,Daniel
+100353,10/08/2025,Camila Diaz,Tablet Samsung,Electrónica,5,1072700.0,bucaramanga,Transferencia,Sofia
+100549,30/10/2025,Sofia Castro,Tablet Samsung, ELECTRONICA ,3,1116100.0,Bogota,Efectivo,Miguel
+100121,28/12/2025,Andres Ramirez,Memoria USB 64GB,Accesorios ,7,44300.0, CARTAGENA ,PSE,Sofia
+101511,22/07/2025,Valentina Moreno,Monitor 22,electronica,4,617800.0,Barranquilla,Transferencia,Daniel
+100290,12/10/2025,Andres Ramirez,Teclado mecanico, ACCESORIOS ,4,187400.0, BOGOTA ,Transferencia,Miguel
+101223,04/04/2025,Carlos Rodriguez,Impresora HP,Oficina,6,720800.0,Cali,Tarjeta,Andres
+101564,14/07/2025,Carlos Rodriguez,Monitor 22, ELECTRONICA ,2,663100.0,barranquilla,PSE,Miguel
+100213,10/12/2025,Daniel Rojas,Laptop Lenovo, ELECTRONICA ,1,2610900.0, BOGOTA ,Transferencia,Laura
+100136,05/07/2025,Sofia Castro,Monitor 22,Electrónica,6,643800.0,Cali,PSE,Sofia
+101331,14/05/2025,Juan Perez,Silla ergonomica, OFICINA ,4,568700.0,Cali,PSE,Daniel
+101627,21/12/2025,Laura Torres,Laptop Lenovo,electronica,1,2430800.0,bogota,Tarjeta,Miguel
+101556,21/11/2025,Luis Hernandez,Mouse inalambrico,Accesorios ,7,98700.0,cartagena,Tarjeta,Daniel
+100352,13/02/2025, Maria Gomez ,Tablet Samsung,electronica,7,1067300.0, MEDELLIN ,Transferencia,Laura
+101180,14/01/2025,Camila Diaz,Silla ergonomica,oficina,7,560900.0, BOGOTA ,PSE,Laura
+100737,19/07/2025,Sofia Castro,Impresora HP,Oficina,6,696000.0,Medellin,Tarjeta,Laura
+100731,22/08/2025,Sofia Castro,Tablet Samsung,Electrónica,1,1086100.0,barranquilla,Tarjeta,Carlos
+101382,11/04/2025,Luis Hernandez,Teclado mecanico, ACCESORIOS ,2,181000.0, CARTAGENA ,Efectivo,Laura
+100110,19/07/2025,Sofia Castro,Webcam,Electronica,5,215100.0,Bogota, Tarjeta ,Miguel
+101775,22/12/2025,Valentina Moreno,Mouse inalambrico,Accesorios ,5,90500.0,cartagena,PSE,Sofia
+101940,16/11/2025,Maria Gomez,Memoria USB 64GB,Accesorios ,7,41100.0, BARRANQUILLA ,PSE,Andres
+100276,10/07/2025,Sofia Castro,Audifonos, ACCESORIOS ,2,131800.0, BUCARAMANGA ,Tarjeta,Laura
+101380,22/05/2025,Camila Diaz,Silla ergonomica,Oficina,3,560500.0,barranquilla,Tarjeta,Daniel
+101468,31/12/2025,Valentina Moreno,Monitor 22,electronica,2,614600.0,Cartagena,Tarjeta,Carlos
+101176,09/11/2025,Miguel Vargas,Impresora HP, OFICINA ,3,732500.0,bogota,Transferencia,Andres
+100897,22/08/2025,Andres Ramirez,Webcam, ELECTRONICA ,2,197400.0,Barranquilla,Efectivo,Sofia
+101503,30/03/2025,Juan Perez,Tablet Samsung,Electronica,7,"1,116,000",Cali,PSE,Daniel
+100983,06/07/2025,Ana Martinez,Silla ergonomica,Oficina,3,550300.0,Cali,Transferencia,Laura
+100343,13/06/2025,Valentina Moreno,Teclado mecanico,Accesorios,4,172500.0,medellin,Efectivo,Laura
+100786,02/01/2025,Ana Martinez,Audifonos,Accesorios,2,144600.0,Cartagena,Transferencia,Laura
+100508,24/11/2025,Ana Martinez,Monitor 22,Electronica,3,671200.0,Bogotá,Transferencia,Carlos
+100355,28/05/2025,Daniel Rojas,Webcam, ELECTRONICA ,1,216100.0,Cartagena,Tarjeta,Miguel
+100746,09/01/2025,Ana Martinez,Laptop Lenovo,electronica,3,2498200.0,Medellín,Transferencia,Sofia
+101115,23/09/2025,Carlos Rodriguez,Memoria USB 64GB,Accesorios ,6,40600.0,bucaramanga,Transferencia,Miguel
+101375,30/08/2025,Carlos Rodriguez,Silla ergonomica, OFICINA ,5,601200.0, BARRANQUILLA ,Transferencia,Carlos
+100484,07/10/2025,Andres Ramirez,Monitor 22, ELECTRONICA ,3,656800.0,medellin,Efectivo,Miguel
+100255,27/10/2025,Luis Hernandez,Memoria USB 64GB,Accesorios,7,40800.0,bogota,Transferencia,Miguel
+101822,24/02/2025,Valentina Moreno,Memoria USB 64GB, ACCESORIOS ,4,42800.0,Bogota,Efectivo,Andres
+100434,21/04/2025,Andres Ramirez,Laptop Lenovo,Electrónica,7,2680800.0,Barranquilla,PSE,Miguel
+100545,01/08/2025,Sofia Castro,Tablet Samsung,Electronica,6,1127700.0,Cali,Transferencia,Laura
+100307,15/11/2025,Sofia Castro,Memoria USB 64GB, ACCESORIOS ,7,41500.0,Barranquilla,Efectivo,Andres
+100428,03/12/2025,Miguel Vargas,Mouse inalambrico,Accesorios ,4,92900.0,bogota,Transferencia,Carlos
+100988,25/02/2025,Andres Ramirez,Mouse inalambrico,Accesorios ,7,101300.0,barranquilla,PSE,Andres
+101368,14/03/2025,Daniel Rojas,Webcam, ELECTRONICA ,3,202700.0,Medellín,Tarjeta,Carlos
+101804,06/12/2025,Carlos Rodriguez,Webcam,Electrónica,1,224700.0,cali,PSE,Andres
+100568,09/02/2025,Ana Martinez,Audifonos, ACCESORIOS ,5,150100.0,Bogota,Transferencia,Miguel
+100018,08/06/2025,Andres Ramirez,Teclado mecanico, ACCESORIOS ,5,181600.0,Cartagena,PSE,Sofia
+101840,06/11/2025,Valentina Moreno,Mouse inalambrico,Accesorios,3,98800.0,Bucaramanga, PSE ,Laura
+101421,19/02/2025,Sofia Castro,Audifonos, ACCESORIOS ,4,135900.0,Bogotá,Tarjeta,Andres
+100417,26/12/2025,Camila Diaz,Teclado mecanico, ACCESORIOS ,4,191700.0,Cali,PSE,Daniel
+100240,09/11/2025,Laura Torres,Mouse inalambrico,accesorios,4,94800.0, CALI ,PSE,Andres
+100433,28/10/2025,Camila Diaz,Monitor 22,electronica,4,618900.0, CALI ,PSE,Sofia
+100050,18/02/2025,Ana Martinez,Mouse inalambrico, ACCESORIOS ,4,97500.0,bucaramanga,Transferencia,Laura
+101371,27/08/2025,Sofia Castro,Tablet Samsung,Electrónica,5,1093000.0,bucaramanga,Efectivo,Carlos
+100807,03/09/2025,Sofia Castro,Teclado mecanico,Accesorios,7,171100.0,Bogotá,Tarjeta,Miguel
+100271,10/07/2025,Ana Martinez,Monitor 22,Electronica,2,656700.0, CALI ,Transferencia,Daniel
+101478,20/04/2025,Carlos Rodriguez,Laptop Lenovo, ELECTRONICA ,1,2666700.0,Bogota,Transferencia,Sofia
+101613,16/07/2025,Juan Perez,Silla ergonomica,Oficina,5,575200.0, MEDELLIN ,PSE,Daniel
+101445,17/05/2025,Sofia Castro,Monitor 22, ELECTRONICA ,2,693100.0, BARRANQUILLA ,Efectivo,Laura
+100803,24/03/2025,Sofia Castro,Teclado mecanico, ACCESORIOS ,3,175000.0, CALI ,Transferencia,Carlos
+101482,20/09/2025,Camila Diaz,Teclado mecanico, ACCESORIOS ,6,188800.0, MEDELLIN ,Tarjeta,Laura
+100174,30/12/2025,Carlos Rodriguez,Webcam,electronica,6,201700.0, BUCARAMANGA ,Transferencia,Andres
+100577,27/08/2025,Maria Gomez,Webcam,Electronica,7,203100.0,cartagena,PSE,Andres
+100813,26/04/2025,Juan Perez,Webcam,Electrónica,7,,bucaramanga,Efectivo,Miguel
+100322,24/02/2025,,Monitor 22,Electronica,4,692900.0,Cali,Transferencia,Sofia
+100248,27/05/2025,Ana Martinez,Audifonos,Accesorios,5,149700.0,bucaramanga,Transferencia,Carlos
+100463,12/01/2025,,Monitor 22, ELECTRONICA ,3,618800.0,cartagena,Transferencia,Andres
+101938,02/08/2025,Camila Diaz,Monitor 22,electronica,1,653300.0,barranquilla,Efectivo,Miguel
+100618,22/07/2025,Andres Ramirez,Silla ergonomica,oficina,4,557700.0, BARRANQUILLA ,Efectivo,Carlos
+100024,07/04/2025,Valentina Moreno,Memoria USB 64GB,Accesorios ,6,43500.0, MEDELLIN ,Transferencia,Laura
+101857,22/10/2025,Carlos Rodriguez,Webcam,electronica,6,210900.0,cali,PSE,Carlos
+100064,23/08/2025,Ana Martinez,Teclado mecanico,Accesorios,4,177600.0,barranquilla,Tarjeta,Andres
+101010,10/03/2025,Miguel Vargas,Laptop Lenovo,Electrónica,1,2695900.0, MEDELLIN ,Tarjeta,
+100189,25/05/2025,Miguel Vargas,Silla ergonomica,oficina,2,547500.0,medellin,PSE,Laura
+100835,02/10/2025,Laura Torres,Monitor 22,electronica,5,633800.0,Medellin,Efectivo,Laura
+101341,15/05/2025,Laura Torres,Audifonos,accesorios,1,131600.0, BOGOTA ,Tarjeta,Daniel
+101890,09/11/2025,Daniel Rojas,Laptop Lenovo,Electrónica,6,2364800.0,Cali,Efectivo,Miguel
+100368,13/02/2025,Juan Perez,Teclado mecanico,Accesorios ,2,169500.0,Bucaramanga,Transferencia,Andres
+100282,01/12/2025,Valentina Moreno,Impresora HP, OFICINA ,6,682000.0,bucaramanga,Efectivo,Andres
+101809,22/07/2025,Juan Perez,Mouse inalambrico,Accesorios,1,99100.0,Bogotá,Efectivo,Carlos
+100520,18/03/2025,Andres Ramirez,Silla ergonomica, OFICINA ,7,567900.0,cali,Transferencia,Carlos
+100197,08/12/2025,Laura Torres,Impresora HP,Oficina,4,685100.0,medellin,Efectivo,Andres
+100583,26/11/2025,Daniel Rojas,Memoria USB 64GB,accesorios,3,45100.0, MEDELLIN ,Tarjeta,Sofia
+101946,17/03/2025,Daniel Rojas,Webcam,Electronica,6,197800.0,Bogota,Tarjeta,Laura
+101030,25/02/2025,Andres Ramirez,Teclado mecanico,accesorios,4,175000.0,Bogota,Transferencia,
+101434,13/05/2025,Juan Perez,Silla ergonomica, OFICINA ,6,561000.0,Bogota,PSE,Andres
+101318,24/09/2025,Carlos Rodriguez,Tablet Samsung,Electronica,6,1166400.0,Barranquilla,Tarjeta,Daniel
+100101,16/01/2025,Daniel Rojas,Laptop Lenovo,electronica,2,2583800.0,Medellin,Tarjeta,Andres
+101675,17/01/2025,Luis Hernandez,Silla ergonomica,Oficina,2,"622,800",Cali,Transferencia,Andres
+101085,22/05/2025,Luis Hernandez,Mouse inalambrico,Accesorios ,7,89700.0,Bucaramanga,Transferencia,Miguel
+101964,06/11/2025,Andres Ramirez,Impresora HP, OFICINA ,3,671800.0, CALI ,Efectivo,Miguel
+100221,16/08/2025,Valentina Moreno,Silla ergonomica,Oficina,1,607200.0,Cartagena,Tarjeta,Laura
+101344,13/10/2025,Valentina Moreno,Memoria USB 64GB,Accesorios ,4,41200.0,Medellin,Transferencia,Carlos
+101838,24/12/2025,Valentina Moreno,Memoria USB 64GB, ACCESORIOS ,2,43600.0,Medellín,PSE,Andres
+100479,13/01/2025,Valentina Moreno,Monitor 22,Electronica,5,681100.0, CARTAGENA ,Transferencia,Sofia
+101064,26/05/2025,Maria Gomez,Impresora HP,oficina,7,762400.0,bogota,Transferencia,Miguel
+101259,06/01/2025,Andres Ramirez,Impresora HP,Oficina,3,677400.0,barranquilla,Tarjeta,Daniel
+101584,21/03/2025,Daniel Rojas,Tablet Samsung,Electronica,3,1187600.0,bogota,PSE,Andres
+100619,07/02/2025,Sofia Castro,Webcam, ELECTRONICA ,1,205000.0,Bogotá,Tarjeta,Miguel
+100671,16/09/2025,Camila Diaz,Tablet Samsung, ELECTRONICA ,6,1028100.0,Cali,Efectivo,Andres
+100846,04/07/2025,Juan Perez,Mouse inalambrico,Accesorios,2,87700.0,Barranquilla,Efectivo,Sofia
+100655,03/03/2025,Ana Martinez,Memoria USB 64GB, ACCESORIOS ,5,41500.0,barranquilla,Efectivo,Sofia
+100695,15/06/2025,Carlos Rodriguez,Webcam,Electronica,1,199700.0, BOGOTA ,Transferencia,Laura
+100652,07/07/2025,Daniel Rojas,Silla ergonomica,Oficina,5,552900.0,cali,Transferencia,Daniel
+101862,17/07/2025,Carlos Rodriguez,Silla ergonomica,Oficina,5,600700.0,Bucaramanga,Efectivo,Andres
+101300,15/09/2025,Miguel Vargas,Tablet Samsung,Electronica,7,1050600.0,Barranquilla,PSE,Miguel
+101648,23/09/2025,Sofia Castro,Webcam,electronica,1,213200.0,cali,Efectivo,Daniel
+100910,30/09/2025,Laura Torres,Monitor 22,Electronica,6,684900.0,bogota,Tarjeta,Laura
+100369,24/03/2025,Daniel Rojas,Memoria USB 64GB,Accesorios ,3,41300.0,Bogota,Tarjeta,Carlos
+101491,30/06/2025,Carlos Rodriguez,Tablet Samsung, ELECTRONICA ,4,1105600.0,cali,Transferencia,Andres
+101282,07/09/2025,Daniel Rojas,Audifonos,Accesorios,3,136800.0, CALI ,Transferencia,Andres
+100079,04/03/2025,Andres Ramirez,Monitor 22,Electronica,1,657500.0,medellin, Efectivo ,Miguel
+101005,06/10/2025,Carlos Rodriguez,Silla ergonomica, OFICINA ,7,541500.0,cali,Efectivo,Daniel
+100033,22/06/2025,Ana Martinez,Impresora HP,oficina,6,700600.0, CALI ,Transferencia,Daniel
+101547,20/07/2025,Luis Hernandez,Memoria USB 64GB, ACCESORIOS ,1,44700.0,bogota,Efectivo,Andres
+101008,12/08/2025,Andres Ramirez,Mouse inalambrico, ACCESORIOS ,5,94700.0,Cali,Tarjeta,Carlos
+101014,15/05/2025,Camila Diaz,Laptop Lenovo,Electronica,5,2696100.0,Bogota,Tarjeta,Laura
+100584,25/11/2025,Miguel Vargas,Memoria USB 64GB, ACCESORIOS ,4,41500.0, CALI ,Efectivo,Andres
+100164,11/10/2025,,Mouse inalambrico,Accesorios ,1,98000.0,Bogota,PSE,Laura
+100204,13/08/2025,Sofia Castro,Memoria USB 64GB,Accesorios,7,45000.0, BARRANQUILLA ,Efectivo,Carlos
+101525,20/03/2025,Maria Gomez,Impresora HP,oficina,2,687400.0,Cartagena,PSE,Andres
+100439,20/12/2025,Miguel Vargas,Memoria USB 64GB,Accesorios ,1,41100.0,bucaramanga,Tarjeta,Andres
+101345,08/04/2025,Andres Ramirez,Mouse inalambrico,accesorios,4,94000.0,barranquilla,Transferencia,Carlos
+100922,05/06/2025,Maria Gomez,Audifonos,Accesorios ,2,129500.0,Cartagena,PSE,Andres
+101234,19/02/2025,Camila Diaz,Silla ergonomica, OFICINA ,4,560300.0,barranquilla,Efectivo,Andres
+101991,16/05/2025,Miguel Vargas,Webcam, ELECTRONICA ,2,215100.0,cali,Tarjeta,Sofia
+101194,09/01/2025,Laura Torres,Tablet Samsung,electronica,3,1037600.0,bucaramanga,PSE,Carlos
+101406,12/04/2025,Luis Hernandez,Tablet Samsung,Electronica,1,1117200.0, BOGOTA ,PSE,Daniel
+101090,19/08/2025,Daniel Rojas,Audifonos,accesorios,3,132800.0,bucaramanga,Tarjeta,Miguel
+101949,19/10/2025,Camila Diaz,Monitor 22,Electronica,7,656800.0,cali,Tarjeta,Daniel
+100219,26/10/2025,Miguel Vargas,Monitor 22,Electronica,6,646800.0, BUCARAMANGA ,Tarjeta,Miguel
+101956,01/05/2025,Maria Gomez,Silla ergonomica, OFICINA ,1,571500.0, BOGOTA ,PSE,Laura
+100874,04/02/2025,Valentina Moreno,Monitor 22,Electrónica,7,653300.0,cali,Tarjeta,Sofia
+100773,21/07/2025,Laura Torres,Mouse inalambrico, ACCESORIOS ,5,100000.0,medellin,PSE,Laura
+100362,04/05/2025,Carlos Rodriguez,Mouse inalambrico,Accesorios ,6,93000.0, BOGOTA ,Tarjeta,Laura
+101091,28/07/2025,Daniel Rojas,Memoria USB 64GB,accesorios,3,39500.0,bogota,Transferencia,Andres
+100060,26/02/2025,Laura Torres,Monitor 22, ELECTRONICA ,2,614000.0,Barranquilla,Transferencia,Carlos
+101494,12/05/2025,,Silla ergonomica,oficina,4,570100.0, MEDELLIN ,Efectivo,Andres
+100535,22/11/2025,Valentina Moreno,Audifonos,Accesorios,3,"134,300",Cali,Transferencia,Miguel
+100074,27/01/2025,Juan Perez,Silla ergonomica, OFICINA ,3,601800.0,bogota,Transferencia,Miguel
+100163,08/07/2025,Ana Martinez,Teclado mecanico,accesorios,6,167100.0,bucaramanga,Tarjeta,Sofia
+100744,13/09/2025,Valentina Moreno,Monitor 22,Electronica,4,667900.0,Cartagena,Tarjeta,Sofia
+100530,05/02/2025,Andres Ramirez,Tablet Samsung,Electronica,2,1038500.0,barranquilla,Tarjeta,Carlos
+101396,11/03/2025,Luis Hernandez,Silla ergonomica,oficina,6,539100.0,cartagena,Transferencia,Laura
+101058,19/08/2025,Daniel Rojas,Audifonos,accesorios,7,130300.0, BUCARAMANGA ,Efectivo,Sofia
+100600,20/10/2025,Camila Diaz,Monitor 22, ELECTRONICA ,6,601300.0, MEDELLIN ,PSE,Daniel
+101235,06/03/2025,Sofia Castro,Silla ergonomica,oficina,2,615200.0,Bucaramanga,Efectivo,Sofia
+100046,08/06/2025,Carlos Rodriguez,Impresora HP,oficina,2,664000.0,Bogota,Efectivo,Carlos
+101980,29/11/2025,Daniel Rojas,Teclado mecanico,accesorios,3,189000.0,Medellin,Transferencia,Laura
+100354,20/03/2025,Miguel Vargas,Teclado mecanico,Accesorios ,2,171200.0,barranquilla,Transferencia,Daniel
+100527,02/06/2025,Luis Hernandez,Tablet Samsung,electronica,1,1103800.0,Bogota,Efectivo,Andres
+100556,30/09/2025,Carlos Rodriguez,Teclado mecanico,Accesorios,6,180000.0,Barranquilla,Transferencia,Miguel
+100077,20/10/2025,Sofia Castro,Monitor 22,Electronica,3,679400.0,bucaramanga,PSE,Daniel
+101942,28/01/2025,Valentina Moreno,Webcam,Electrónica,2,211300.0,medellin,Tarjeta,Miguel
+101432,30/09/2025,Sofia Castro,Impresora HP,oficina,4,767300.0, BUCARAMANGA ,PSE,Miguel
+101834,14/01/2025,Maria Gomez,Mouse inalambrico,Accesorios ,1,93400.0,,PSE,Miguel
+101965,05/03/2025,Miguel Vargas,Memoria USB 64GB,Accesorios,5,39800.0,medellin,Tarjeta,Andres
+101718,17/05/2025,Luis Hernandez,Monitor 22,Electronica,2,660400.0, BARRANQUILLA ,PSE,Sofia
+101966,24/11/2025,Juan Perez,Monitor 22,Electrónica,5,679000.0,Cali,Transferencia,Miguel
+101702,17/03/2025,Camila Diaz,Teclado mecanico,Accesorios,6,188400.0, CARTAGENA ,Tarjeta,Carlos
+100031,09/01/2025,Camila Diaz,Teclado mecanico, ACCESORIOS ,2,179500.0,Medellin,PSE,Carlos
+101759,21/02/2025,Luis Hernandez,Monitor 22,Electrónica,5,,bucaramanga,PSE,Miguel
+101532,12/04/2025,Camila Diaz,Silla ergonomica,Oficina,5,563500.0,Barranquilla,PSE,Laura
+100375,16/04/2025,Maria Gomez,Silla ergonomica,Oficina,3,555700.0,bogota,Transferencia,Miguel
+101221,25/04/2025,Sofia Castro,Impresora HP,oficina,7,689700.0,Bucaramanga,Efectivo,Andres
+100818,04/12/2025,Daniel Rojas,Mouse inalambrico,Accesorios,5,91600.0,barranquilla,Tarjeta,Miguel
+100680,18/06/2025,Daniel Rojas,Audifonos, ACCESORIOS ,5,132200.0,Bogota,Transferencia,Laura
+101845,01/01/2025,Luis Hernandez,Memoria USB 64GB,Accesorios,1,43400.0,Barranquilla,Efectivo,Daniel
+101570,13/11/2025,Maria Gomez,Monitor 22,Electronica,1,626400.0, BARRANQUILLA ,Efectivo,Andres
+101587,26/03/2025,Miguel Vargas,Audifonos,accesorios,2,132300.0, CALI ,Efectivo,Andres
+100837,02/02/2025,Carlos Rodriguez,Audifonos,Accesorios,3,130100.0,Medellín,PSE,Daniel
+101593,07/12/2025,Laura Torres,Laptop Lenovo, ELECTRONICA ,1,2587200.0, CALI ,Tarjeta,Andres
+100045,13/03/2025,Ana Martinez,Laptop Lenovo,Electrónica,2,2611000.0, BOGOTA ,PSE,Andres
+100536,15/11/2025,Andres Ramirez,Teclado mecanico,Accesorios,3,192400.0, CARTAGENA ,PSE,Daniel
+100169,01/05/2025,Camila Diaz,Webcam,Electronica,2,194800.0,Medellin,Efectivo,Daniel
+100304,01/08/2025,Camila Diaz,Laptop Lenovo,Electronica,4,2508900.0,Bogota,Efectivo,Carlos
+101681,30/11/2025,Ana Martinez,Tablet Samsung, ELECTRONICA ,1,1033200.0, BARRANQUILLA ,Efectivo,Carlos
+100430,01/04/2025,Andres Ramirez,Silla ergonomica, OFICINA ,5,605700.0,cartagena,Tarjeta,Miguel
+101950,09/04/2025,Laura Torres,Monitor 22, ELECTRONICA ,7,668600.0,Cartagena,Tarjeta,Miguel
+101403,16/09/2025,Maria Gomez,Laptop Lenovo,Electrónica,7,2638400.0,barranquilla,PSE,Daniel
+101433,24/03/2025,Maria Gomez,Tablet Samsung,Electrónica,1,1133500.0, CALI ,Efectivo,Carlos
+100675,25/03/2025,Camila Diaz,Mouse inalambrico, ACCESORIOS ,2,98100.0, CARTAGENA ,Transferencia,Daniel
+100395,18/11/2025,Sofia Castro,Audifonos,Accesorios ,3,140500.0, BUCARAMANGA ,Transferencia,Andres
+101633,25/04/2025,Andres Ramirez,Mouse inalambrico, ACCESORIOS ,6,92600.0,cartagena,Efectivo,Sofia
+100591,05/12/2025,Luis Hernandez,Memoria USB 64GB,Accesorios ,2,42400.0,Cali,Tarjeta,Miguel
+101190,01/06/2025, Sofia Castro ,Memoria USB 64GB, ACCESORIOS ,6,43100.0,Cali,PSE,Daniel
+100775,25/07/2025,Miguel Vargas,Memoria USB 64GB,Accesorios,4,43700.0,bogota,Transferencia,Laura
+101669,19/12/2025,Daniel Rojas,Mouse inalambrico,Accesorios,5,96800.0,barranquilla,Transferencia,Carlos
+101088,22/06/2025,Miguel Vargas,Teclado mecanico, ACCESORIOS ,4,173300.0, CARTAGENA ,Tarjeta,Andres
+101037,15/06/2025,Juan Perez,Audifonos,accesorios,2,141800.0,Barranquilla,Efectivo,Sofia
+100186,02/10/2025,Valentina Moreno,Mouse inalambrico, ACCESORIOS ,5,98400.0,cali,Efectivo,Miguel
+101784,10/06/2025,Miguel Vargas,Audifonos,Accesorios ,2,139700.0, MEDELLIN ,PSE,Miguel
+101339,23/11/2025,Maria Gomez,Impresora HP,oficina,6,763600.0,Barranquilla,PSE,Carlos
+101451,31/12/2025,Ana Martinez,Monitor 22,electronica,2,600700.0,Barranquilla,Transferencia,Laura
+101641,11/05/2025,Luis Hernandez,Impresora HP,Oficina,5,771300.0,Bogotá,Tarjeta,Sofia
+100301,18/10/2025,Daniel Rojas,Tablet Samsung,Electrónica,2,1062100.0,cartagena,Efectivo,Miguel
+101515,08/02/2025,Andres Ramirez,Monitor 22,Electronica,6,618000.0,Cartagena,Transferencia,Sofia
+101910,01/08/2025,Luis Hernandez,Impresora HP,oficina,1,762800.0,Medellín,Tarjeta,Carlos
+101387,02/09/2025,Daniel Rojas,Tablet Samsung, ELECTRONICA ,1,1111600.0,bucaramanga,Transferencia,Carlos
+101620,08/05/2025,Ana Martinez,Memoria USB 64GB, ACCESORIOS ,6,39400.0,,PSE,Laura
+100870,11/01/2025,Ana Martinez,Impresora HP, OFICINA ,4,762100.0, MEDELLIN ,Transferencia,Andres
+101958,10/01/2025,Camila Diaz,Laptop Lenovo,electronica,6,2663800.0,Bucaramanga,PSE,Miguel
+101788,06/08/2025,Laura Torres, Audifonos , ACCESORIOS ,6,139100.0, BUCARAMANGA ,PSE,Laura
+101923,24/08/2025,Ana Martinez,Laptop Lenovo,electronica,3,2679500.0, BUCARAMANGA ,PSE,Andres
+100176,20/07/2025,Ana Martinez,Mouse inalambrico,accesorios,6,96500.0,bogota,Transferencia,Andres
+101415,17/02/2025,Daniel Rojas,Audifonos,accesorios,7,136800.0, CALI ,Efectivo,Laura
+100747,25/06/2025,Miguel Vargas,Memoria USB 64GB, ACCESORIOS ,4,43100.0, BUCARAMANGA ,Efectivo,Laura
+101630,30/01/2025,Ana Martinez,Teclado mecanico,accesorios,7,176000.0,Cali,Transferencia,Andres
+100124,10/12/2025,Carlos Rodriguez,Memoria USB 64GB, ACCESORIOS ,1,40200.0,bogota,Tarjeta,Andres
+100967,17/11/2025,Andres Ramirez,Audifonos,Accesorios ,6,147400.0, CALI ,Tarjeta,Daniel
+101764,05/04/2025,Maria Gomez,Monitor 22,Electronica,5,629800.0,bogota,PSE,Laura
+100942,23/07/2025,Valentina Moreno,Laptop Lenovo,Electronica,2,2453700.0,bucaramanga,Efectivo,Sofia
+100040,20/04/2025,Maria Gomez,Laptop Lenovo,Electrónica,4,2697000.0,bucaramanga,Tarjeta,Miguel
+100594,23/05/2025,Andres Ramirez,Impresora HP, OFICINA ,4,733200.0,medellin,Efectivo,Andres
+100722,18/11/2025,Ana Martinez,Monitor 22,Electronica,4,633900.0, CARTAGENA ,Transferencia,Daniel
+100332,19/09/2025,Miguel Vargas,Audifonos,Accesorios,1,147200.0,Cali,Transferencia,Miguel
+100963,02/12/2025,Maria Gomez,Teclado mecanico, ACCESORIOS ,7,192700.0,Bogota,Tarjeta,Daniel
+100195,18/05/2025,Miguel Vargas,Memoria USB 64GB, ACCESORIOS ,6,44600.0, CALI ,Efectivo,Sofia
+100533,06/08/2025,Camila Diaz,Mouse inalambrico,Accesorios,2,91300.0, MEDELLIN ,Tarjeta,Sofia
+101340,15/10/2025,Andres Ramirez,Tablet Samsung, ELECTRONICA ,2,1032600.0,bucaramanga,Tarjeta,Laura
+101735,26/06/2025,Carlos Rodriguez,Silla ergonomica,Oficina,1,597300.0, CALI ,PSE,Miguel
+100323,15/03/2025,Valentina Moreno,Webcam,Electrónica,4,214000.0,cali,PSE,Sofia
+101212,24/01/2025,Andres Ramirez,Audifonos,Accesorios,1,141700.0, CARTAGENA ,PSE,Laura
+100267,28/08/2025,Ana Martinez,Audifonos,Accesorios ,7,145300.0,barranquilla,Transferencia,Miguel
+101294,25/04/2025,Ana Martinez,Mouse inalambrico, ACCESORIOS ,3,98000.0,bucaramanga,Efectivo,Miguel
+101448,12/10/2025,Carlos Rodriguez,Monitor 22,Electronica,2,676200.0, BARRANQUILLA ,Tarjeta,Andres
+100068,29/10/2025,Camila Diaz,Monitor 22,electronica,4,651500.0, BUCARAMANGA ,PSE,Andres
+100969,14/12/2025,Ana Martinez,Tablet Samsung,Electrónica,4,1097600.0,Cali,Transferencia,Miguel
+101606,17/10/2025,Miguel Vargas,Impresora HP,oficina,1,738300.0, BARRANQUILLA ,Transferencia,Carlos
+101363,12/02/2025,Ana Martinez,Laptop Lenovo,Electronica,1,2556500.0,bogota,Transferencia,Laura
+101976,30/10/2025,Ana Martinez,Impresora HP,oficina,6,666600.0,cartagena,Tarjeta,Miguel
+100515,07/03/2025,Luis Hernandez,Laptop Lenovo, ELECTRONICA ,6,2415000.0, BOGOTA ,Tarjeta,Carlos
+101330,19/02/2025,,Impresora HP, OFICINA ,4,757700.0,Medellin,Transferencia,Miguel
+101429,11/02/2025,Luis Hernandez,Teclado mecanico,Accesorios,2,179000.0, BUCARAMANGA ,Tarjeta,Daniel
+101119,07/11/2025,Juan Perez,Tablet Samsung, ELECTRONICA ,1,1104400.0,Bogota,Transferencia,Laura
+101353,04/02/2025,Valentina Moreno,Memoria USB 64GB, ACCESORIOS ,5,41900.0,Barranquilla,Tarjeta,Daniel
+101553,26/04/2025,Sofia Castro,Memoria USB 64GB,Accesorios ,7,42700.0,Cartagena,Tarjeta,Carlos
+101786,20/10/2025,Miguel Vargas,Impresora HP, OFICINA ,3,662500.0,bucaramanga,PSE,Andres
+101654,04/06/2025,Miguel Vargas,Teclado mecanico,Accesorios ,7,190900.0,Cartagena,PSE,Miguel
+100707,14/05/2025,Juan Perez,Webcam,Electronica,5,210200.0, CALI ,PSE,Miguel
+100586,18/07/2025,Carlos Rodriguez,Tablet Samsung,electronica,5,1103700.0,Medellin,Tarjeta,Andres
+101674,25/11/2025,Valentina Moreno,Mouse inalambrico,accesorios,2,89100.0, BARRANQUILLA ,Tarjeta,Andres
+100638,26/08/2025,Carlos Rodriguez,Audifonos, ACCESORIOS ,4,, BARRANQUILLA ,PSE,Sofia
+101457,03/11/2025,Juan Perez,Laptop Lenovo,electronica,7,2364000.0,Barranquilla,Efectivo,Andres
+101550,22/11/2025,Daniel Rojas,Webcam,Electronica,3,201600.0,bucaramanga,Efectivo,Sofia
+101836,31/08/2025,Andres Ramirez,Teclado mecanico, ACCESORIOS ,6,181900.0,Medellin,Tarjeta,Carlos
+101824,27/11/2025,Miguel Vargas,Impresora HP, OFICINA ,3,705100.0,medellin,Transferencia,Andres
+100681,07/08/2025,Laura Torres,Teclado mecanico,Accesorios,6,172600.0,Barranquilla,PSE,Laura
+101774,24/05/2025,Maria Gomez,Memoria USB 64GB,Accesorios,4,41300.0, BUCARAMANGA ,Efectivo,Daniel
+101303,03/04/2025,Sofia Castro,Memoria USB 64GB,Accesorios,4,38800.0,Bogotá,Transferencia,Miguel
+101753,22/01/2025,Luis Hernandez,Laptop Lenovo, ELECTRONICA ,5,2419200.0,medellin,Tarjeta,Laura
+100760,08/06/2025,Miguel Vargas, Teclado mecanico ,Accesorios,5,188300.0,barranquilla,Tarjeta,Daniel
+101240,09/02/2025,Carlos Rodriguez,Monitor 22,Electrónica,7,668400.0,Bucaramanga,Transferencia,Miguel
+100262,16/07/2025,Ana Martinez,Impresora HP,oficina,6,715900.0,Medellín,Efectivo,Laura
+100465,19/09/2025,Laura Torres,Mouse inalambrico,Accesorios ,4,92900.0, BARRANQUILLA ,PSE,Carlos
+100986,06/02/2025,Juan Perez,Tablet Samsung,Electrónica,3,1113300.0, CALI ,PSE,Miguel
+100241,31/03/2025,Daniel Rojas,Tablet Samsung,electronica,3,1174600.0,Bogota,PSE,Daniel
+101285,22/09/2025,Maria Gomez,Mouse inalambrico, ACCESORIOS ,7,102500.0, BUCARAMANGA ,PSE,Laura
+101929,11/10/2025,Miguel Vargas,Laptop Lenovo,Electronica,2,2610500.0,Cartagena,Transferencia,Laura
+101953,23/09/2025,Carlos Rodriguez,Audifonos, ACCESORIOS ,1,142600.0,Barranquilla,Transferencia,Andres
+101400,26/04/2025,Valentina Moreno,Webcam, ELECTRONICA ,6,214900.0,bogota,Efectivo,Daniel
+100611,13/10/2025, Carlos Rodriguez ,Audifonos, ACCESORIOS ,2,133000.0, CARTAGENA ,Efectivo,Daniel
+100366,17/02/2025,Luis Hernandez,Audifonos,Accesorios,2,133000.0,Medellín,Tarjeta,Laura
+101035,15/02/2025,Laura Torres,Silla ergonomica, OFICINA ,5,614300.0, MEDELLIN ,PSE,Carlos
+101256,28/12/2025,Camila Diaz,Laptop Lenovo,electronica,4,2373100.0,Bucaramanga,Tarjeta,Andres
+100597,26/02/2025,Andres Ramirez,Teclado mecanico,Accesorios,1,173800.0,Cartagena,Transferencia,Andres
+101051,03/05/2025,Valentina Moreno,Webcam,Electronica,5,201900.0,barranquilla,Transferencia,Miguel
+101275,23/11/2025,Maria Gomez,Webcam,Electronica,6,225200.0,Bucaramanga,Transferencia,Daniel
+100589,24/09/2025,Valentina Moreno,Mouse inalambrico,Accesorios ,7,97500.0,Bogotá,PSE,Carlos
+100072,02/09/2025,Valentina Moreno,Memoria USB 64GB,Accesorios ,7,41900.0,bogota,Efectivo,Sofia
+100651,04/08/2025,Miguel Vargas,Monitor 22,electronica,2,659200.0,Medellin,Efectivo,Andres
+100260,08/04/2025,Laura Torres,Tablet Samsung,Electrónica,6,1106900.0, CARTAGENA ,Tarjeta,Carlos
+100052,22/09/2025,Juan Perez,Monitor 22,Electronica,-1.0,641600.0, BUCARAMANGA ,Tarjeta,Sofia
+100199,15/12/2025,Carlos Rodriguez,Laptop Lenovo,electronica,6,2339600.0,Medellín,PSE,Sofia
+100951,16/01/2025,Luis Hernandez,Tablet Samsung,Electrónica,4,1162800.0, BUCARAMANGA ,Efectivo,Sofia
+100916,18/12/2025,Miguel Vargas,Tablet Samsung,electronica,3,1097100.0, BUCARAMANGA ,Transferencia,Miguel
+100333,06/06/2025,Sofia Castro,Memoria USB 64GB,accesorios,4,44400.0,Cartagena,Transferencia,Laura
+101377,13/03/2025,Laura Torres,Tablet Samsung, ELECTRONICA ,4,1019800.0,Barranquilla,Efectivo,Andres
+100781,17/12/2025,Miguel Vargas,Impresora HP,Oficina,5,776200.0, BOGOTA ,PSE,Andres
+100451,24/05/2025,Valentina Moreno,Mouse inalambrico, ACCESORIOS ,6,93100.0,bucaramanga,Transferencia,Laura
+100544,04/05/2025,Juan Perez,Impresora HP,Oficina,4,728200.0,barranquilla,Efectivo,Andres
+101264,08/11/2025,Valentina Moreno,Impresora HP,Oficina,3,664100.0, BARRANQUILLA ,Transferencia,Laura
+100480,08/05/2025,Camila Diaz,Tablet Samsung,Electrónica,1,1060600.0, MEDELLIN ,PSE,
+100915,02/07/2025,Valentina Moreno,Silla ergonomica, OFICINA ,3,558500.0,bucaramanga,Transferencia,Andres
+101430,05/08/2025,Sofia Castro,Audifonos,accesorios,4,131200.0, BUCARAMANGA ,Transferencia,Sofia
+100711,22/05/2025,Andres Ramirez,Webcam,Electrónica,-2.0,196400.0,cali,Tarjeta,Sofia
+100427,22/09/2025,Sofia Castro,Monitor 22,Electrónica,2,697100.0, BUCARAMANGA ,Efectivo,Sofia
+100924,19/09/2025,Luis Hernandez,Audifonos,Accesorios ,5,128900.0, BUCARAMANGA ,Tarjeta,Carlos
+101517,28/06/2025,Juan Perez,Mouse inalambrico,accesorios,4,96100.0, MEDELLIN ,Transferencia,Miguel
+100621,02/11/2025,Juan Perez,Impresora HP, OFICINA ,5,747600.0, BOGOTA ,PSE,Miguel
+100999,07/11/2025,Camila Diaz,Tablet Samsung, ELECTRONICA ,2,1030900.0, BARRANQUILLA ,Efectivo,Carlos
+100059,29/10/2025,Ana Martinez,Monitor 22,electronica,3,613000.0, BUCARAMANGA ,PSE,Sofia
+100486,02/03/2025,Andres Ramirez,Tablet Samsung,electronica,1,1104700.0,Bogota,Tarjeta,Miguel
+100734,18/02/2025,Laura Torres,Audifonos,Accesorios,1,149900.0, BOGOTA ,Efectivo,Laura
+100399,23/04/2025,Carlos Rodriguez,Teclado mecanico, ACCESORIOS ,6,185400.0,Cali,PSE,Carlos
+101166,26/11/2025,Daniel Rojas,Mouse inalambrico,Accesorios,2,94400.0,cali,Tarjeta,Sofia
+100437,28/07/2025,Maria Gomez,Silla ergonomica,Oficina,4,602300.0,,Tarjeta,Miguel
+100193,08/02/2025,Daniel Rojas,Audifonos,Accesorios ,6,148200.0,bucaramanga,PSE,Sofia
+101453,13/06/2025,Carlos Rodriguez,Impresora HP,oficina,4,676600.0, BUCARAMANGA ,Transferencia,Carlos
+101898,01/04/2025,Maria Gomez,Monitor 22, ELECTRONICA ,7,609700.0,Bogota,Tarjeta,Laura
+100293,15/01/2025,Miguel Vargas,Silla ergonomica, OFICINA ,7,585800.0,Barranquilla,Tarjeta,Andres
+100487,02/08/2025,Ana Martinez,Mouse inalambrico, ACCESORIOS ,3,101500.0, BUCARAMANGA ,Tarjeta,Andres
+100631,23/08/2025,Sofia Castro, Mouse inalambrico , ACCESORIOS ,7,91500.0,cali,Efectivo,Sofia
+100819,04/03/2025,Laura Torres,Laptop Lenovo, ELECTRONICA ,7,2494800.0,Barranquilla,Tarjeta,Miguel
+101601,17/05/2025,Luis Hernandez,Laptop Lenovo, ELECTRONICA ,3,2302300.0, CALI ,PSE,Daniel
+101760,20/09/2025,Valentina Moreno,Memoria USB 64GB,Accesorios,7,39000.0, BUCARAMANGA ,Efectivo,Andres
+100142,15/05/2025,Valentina Moreno,Laptop Lenovo,Electronica,1,2570100.0,cartagena,Transferencia,Miguel
+101992,31/05/2025,Ana Martinez,Silla ergonomica, OFICINA ,2,568400.0,Cartagena,Efectivo,Sofia
+100003,14/06/2025,Luis Hernandez,Tablet Samsung, ELECTRONICA ,4,1175100.0,cartagena,Transferencia,Andres
+100772,25/10/2025,Valentina Moreno,Memoria USB 64GB,Accesorios,4,41600.0,Cali,Efectivo,Andres
+101895,01/06/2025,Maria Gomez,Audifonos, ACCESORIOS ,3,147500.0, BARRANQUILLA ,PSE,Laura
+101174,26/07/2025,Ana Martinez,Monitor 22,Electronica,6,697600.0, BOGOTA ,PSE,Daniel
+100340,02/10/2025,Valentina Moreno,Monitor 22,electronica,3,647800.0,barranquilla,Efectivo,Laura
+100974,24/03/2025,Valentina Moreno,Tablet Samsung,Electrónica,1,1103900.0,Bogotá,Efectivo,Laura
+100409,01/01/2025,Laura Torres,Impresora HP,Oficina,5,751000.0,Cali,Transferencia,Miguel
+101336,19/05/2025,Luis Hernandez,Tablet Samsung,Electrónica,6,1162900.0,Cartagena,PSE,Miguel
+100266,14/12/2025,Laura Torres,Tablet Samsung,Electronica,7,1165600.0,bogota,Transferencia,Laura
+100377,01/04/2025,Miguel Vargas,Webcam,electronica,6,216000.0, BOGOTA ,Transferencia,Miguel
+101079,24/09/2025,Valentina Moreno,Mouse inalambrico, ACCESORIOS ,1,89300.0,bucaramanga,Tarjeta,Carlos
+100483,03/07/2025,Laura Torres,Webcam,Electrónica,1,201800.0,Medellin,Transferencia,Carlos
+100440,23/09/2025,Andres Ramirez,Teclado mecanico,accesorios,4,192700.0, CARTAGENA ,Tarjeta,Laura
+100272,13/05/2025,Sofia Castro,Laptop Lenovo, ELECTRONICA ,1,2384900.0, BUCARAMANGA ,PSE,Sofia
+100185,15/11/2025,Ana Martinez, Tablet Samsung ,Electronica,6,1119500.0,Bogotá,Transferencia,Sofia
+101425,25/08/2025,Carlos Rodriguez,Audifonos,Accesorios ,1,129200.0, MEDELLIN ,PSE,Sofia
+100245,11/11/2025,Carlos Rodriguez,Teclado mecanico,Accesorios,4,165800.0,Barranquilla,Efectivo,Andres
+100555,04/12/2025,Daniel Rojas,Memoria USB 64GB,Accesorios,7,42100.0,Bucaramanga,Transferencia,Sofia
+100531,06/10/2025,Camila Diaz,Teclado mecanico,Accesorios ,2,166900.0,Medellín,Transferencia,Carlos
+100446,02/04/2025,Luis Hernandez,Memoria USB 64GB,Accesorios ,5,39400.0,Bucaramanga,Transferencia,Andres
+101408,08/04/2025,Daniel Rojas,Memoria USB 64GB,Accesorios ,4,41800.0,cartagena,PSE,Andres
+101332,24/08/2025,Miguel Vargas,Audifonos, ACCESORIOS ,1,144200.0,bucaramanga,Efectivo,Daniel
+101041,11/12/2025,Juan Perez,Webcam,electronica,7,218700.0,medellin,Transferencia,Miguel
+100927,28/05/2025,Andres Ramirez,Memoria USB 64GB, ACCESORIOS ,3,41700.0,bucaramanga,PSE,Laura
+100901,13/12/2025,Miguel Vargas,Audifonos,Accesorios,2,141100.0,medellin,Efectivo,Sofia
+100966,31/01/2025,Luis Hernandez,Impresora HP,Oficina,2,746500.0,Bucaramanga,PSE,Miguel
+100416,19/05/2025,Carlos Rodriguez,Teclado mecanico,Accesorios,4,189600.0,Bogotá,PSE,Andres
+100274,23/06/2025,Laura Torres,Memoria USB 64GB,Accesorios,1,40100.0, CALI ,Efectivo,Laura
+100742,10/03/2025,Andres Ramirez,Mouse inalambrico,Accesorios ,3,95400.0,bucaramanga,PSE,Laura
+101617,08/01/2025,Carlos Rodriguez,Mouse inalambrico,Accesorios ,7,98200.0,Bogotá,PSE,Carlos
+101473,05/01/2025,Daniel Rojas,Silla ergonomica,oficina,2,593200.0,Cali,Transferencia,Andres
+100251,21/07/2025,Andres Ramirez,Impresora HP,Oficina,2,741400.0,Cartagena,Transferencia,Carlos
+100414,07/09/2025,Valentina Moreno,Teclado mecanico, ACCESORIOS ,2,182400.0, BUCARAMANGA ,Tarjeta,Daniel
+101574,14/04/2025,Ana Martinez,Monitor 22, ELECTRONICA ,7,682100.0,bucaramanga,Efectivo,Miguel
+101324,12/07/2025,Valentina Moreno,Laptop Lenovo,electronica,4,2556400.0,cali,Tarjeta,Carlos
+100937,14/06/2025,Maria Gomez,Laptop Lenovo,Electronica,2,2527000.0, BARRANQUILLA ,Tarjeta,Carlos
+100311,26/02/2025,Andres Ramirez,Memoria USB 64GB, ACCESORIOS ,6,44800.0, BUCARAMANGA ,Transferencia,Miguel
+100580,18/06/2025,Valentina Moreno,Monitor 22,Electronica,5,622200.0, CALI ,Tarjeta,Andres
+100382,02/04/2025,Carlos Rodriguez,Mouse inalambrico, ACCESORIOS ,6,92500.0,Cali,Efectivo,Sofia
+101384,26/07/2025,Daniel Rojas,Monitor 22, ELECTRONICA ,4,609800.0,Medellín,Tarjeta,Laura
+100426,04/05/2025,Daniel Rojas,Memoria USB 64GB,Accesorios,4,"39,600",bogota,PSE,Sofia
+101973,09/01/2025,Ana Martinez,Mouse inalambrico, ACCESORIOS ,6,100800.0,barranquilla,Transferencia,Sofia
+101916,02/11/2025,Maria Gomez,Silla ergonomica,oficina,2,601000.0,bucaramanga,Tarjeta,Sofia
+101162,19/10/2025,Juan Perez,Audifonos,accesorios,4,131900.0,Barranquilla,Efectivo,Laura
+100778,01/10/2025,Luis Hernandez,Webcam, ELECTRONICA ,6,,bucaramanga,PSE,Andres
+101690,07/02/2025,Laura Torres,Memoria USB 64GB,accesorios,7,42100.0,cali,Efectivo,Daniel
+100705,28/01/2025,Sofia Castro,Impresora HP, OFICINA ,6,776100.0,Cali,Transferencia,Laura
+101813,16/08/2025,Camila Diaz,Teclado mecanico,accesorios,3,190700.0,cali,Tarjeta,Miguel
+100571,25/05/2025,Juan Perez,Mouse inalambrico, ACCESORIOS ,4,88900.0,medellin,Transferencia,Carlos
+101266,18/07/2025,Juan Perez,Impresora HP,oficina,6,748700.0,Bogota,Tarjeta,Carlos
+100183,10/04/2025,Juan Perez,Monitor 22, ELECTRONICA ,-6.0,659800.0,barranquilla,Efectivo,Andres
+100171,04/01/2025,Carlos Rodriguez,Laptop Lenovo, ELECTRONICA ,7,2312500.0, BARRANQUILLA ,Tarjeta,Miguel
+101531,16/12/2025,Laura Torres,Webcam,Electronica,7,202100.0, CARTAGENA ,Transferencia,Andres
+101791,03/08/2025,Andres Ramirez,Laptop Lenovo,Electronica,1,,bucaramanga,Transferencia,Sofia
+101902,20/10/2025,Daniel Rojas,Webcam,Electrónica,2,216000.0,cartagena,Efectivo,Laura
+101672,20/11/2025,Juan Perez,Laptop Lenovo,Electronica,1,2440700.0,medellin,PSE,Laura
+101745,20/03/2025,Miguel Vargas,Audifonos,accesorios,1,141100.0,Cartagena,PSE,Laura
+100273,04/03/2025,Daniel Rojas,Webcam,electronica,6,209000.0,Cartagena,Efectivo,Daniel
+101569,09/11/2025,Maria Gomez,Mouse inalambrico, ACCESORIOS ,7,96300.0,Bogota,Efectivo,Andres
+100702,26/06/2025,Daniel Rojas,Monitor 22,electronica,3,605300.0, BARRANQUILLA ,PSE,Daniel
+100943,28/08/2025,Valentina Moreno,Silla ergonomica, OFICINA ,5,610400.0,Barranquilla,Efectivo,Andres
+100372,17/07/2025,Andres Ramirez,Tablet Samsung, ELECTRONICA ,3,"1,120,900", CARTAGENA , Transferencia ,Carlos
+100223,13/04/2025,Juan Perez,Teclado mecanico,Accesorios ,7,178800.0,cartagena,Tarjeta,Andres
+101238,14/11/2025,Andres Ramirez,Silla ergonomica,Oficina,2,551600.0,Bucaramanga,Tarjeta,Carlos
+101719,09/06/2025,Luis Hernandez,Tablet Samsung,Electrónica,2,1054400.0, BARRANQUILLA ,PSE,Sofia
+101475,31/07/2025,Valentina Moreno,Silla ergonomica,oficina,2,558000.0,medellin, Tarjeta ,Daniel
+100519,18/05/2025,,Monitor 22,Electrónica,3,612400.0,Cartagena,Efectivo,Carlos
+100335,05/06/2025, Valentina Moreno ,Impresora HP,oficina,5,720700.0, BARRANQUILLA ,Transferencia,Andres
+100706,24/07/2025,Luis Hernandez,Webcam,electronica,7,216000.0,Barranquilla,Tarjeta,Daniel
+101182,18/02/2025,Juan Perez,Mouse inalambrico,Accesorios ,3,88000.0,bucaramanga,Tarjeta,Andres
+101899,03/01/2025,Ana Martinez,Impresora HP, OFICINA ,3,774600.0,bucaramanga,Efectivo,Sofia
+101666,02/02/2025,Miguel Vargas,Webcam,Electrónica,1,223400.0, CARTAGENA ,PSE,Laura
+100016,09/08/2025,Camila Diaz,Mouse inalambrico, ACCESORIOS ,1,94000.0,Bogotá,Efectivo,Andres
+101762,30/01/2025,Miguel Vargas,Tablet Samsung,Electronica,2,1044600.0, MEDELLIN ,Tarjeta,Carlos
+101538,17/01/2025,Miguel Vargas,Mouse inalambrico, ACCESORIOS ,5,"91,700", CALI ,Transferencia,Miguel
+101559,23/12/2025,Juan Perez,Memoria USB 64GB,Accesorios,5,43500.0, CARTAGENA ,Tarjeta,Miguel
+101707,18/12/2025,Daniel Rojas,Impresora HP, OFICINA ,2,774500.0,Medellín,PSE,Sofia
+100615,26/04/2025,Juan Perez,Impresora HP, OFICINA ,1,771200.0,cali,Efectivo,Carlos
+100980,20/07/2025,Luis Hernandez,Impresora HP,Oficina,7,705700.0,bucaramanga,PSE,Carlos
+100466,08/04/2025,Laura Torres,Impresora HP,oficina,2,766100.0,Medellin,Transferencia,Carlos
+100782,22/11/2025,Daniel Rojas,Memoria USB 64GB,Accesorios ,6,42700.0, BOGOTA ,Tarjeta,Sofia
+100200,06/05/2025,Camila Diaz,Tablet Samsung, ELECTRONICA ,2,1047600.0,Bogota,Efectivo,Sofia
+101222,10/05/2025,Ana Martinez,Tablet Samsung, ELECTRONICA ,2,,Bogotá,Tarjeta,Carlos
+101069,30/05/2025,Sofia Castro,Laptop Lenovo,electronica,6,2474500.0, MEDELLIN ,Transferencia,Laura
+101147,04/08/2025,Laura Torres,Impresora HP, OFICINA ,3,697200.0,bucaramanga,PSE,Andres
+101317,30/09/2025,Ana Martinez,Monitor 22,Electronica,6,656400.0,Medellin,Tarjeta,Sofia
+101474,18/05/2025,Sofia Castro,Teclado mecanico,Accesorios,5,185100.0,barranquilla,Transferencia,Daniel
+101161,07/02/2025,Andres Ramirez,Audifonos, ACCESORIOS ,3,131000.0,Medellin,Tarjeta,Andres
+101418,03/09/2025,Valentina Moreno,Teclado mecanico,accesorios,7,174000.0,Medellin,Transferencia,Miguel
+101827,29/07/2025,Luis Hernandez,Monitor 22,Electronica,1,682400.0,Bucaramanga,Efectivo,Daniel
+100679,05/02/2025,Sofia Castro,Audifonos,Accesorios,6,146300.0, CALI ,Transferencia,Daniel
+101038,09/12/2025,Miguel Vargas,Tablet Samsung,Electrónica,3,1166000.0,bogota,Transferencia,Carlos
+100044,22/11/2025,Luis Hernandez,Tablet Samsung,Electronica,2,1043600.0, CALI ,Transferencia,Daniel
+100275,06/09/2025,Carlos Rodriguez,Mouse inalambrico,accesorios,1,88900.0,Medellín,Tarjeta,Carlos
+101112,04/05/2025,Ana Martinez,Silla ergonomica,oficina,2,595100.0,Cartagena,Transferencia,Carlos
+100102,09/10/2025,Sofia Castro,Laptop Lenovo,electronica,2,2692000.0,Medellin,Transferencia,Miguel
+101512,27/06/2025,Ana Martinez,Monitor 22,Electrónica,3,667100.0,Medellin,PSE,Andres
+101245,29/07/2025,Laura Torres,Monitor 22,electronica,4,653300.0,Medellín,Tarjeta,Laura
+101388,05/06/2025,Maria Gomez,Monitor 22,electronica,1,680300.0,bogota,Transferencia,Carlos
+100108,13/12/2025,Camila Diaz,Teclado mecanico,accesorios,5,174700.0, BARRANQUILLA ,Efectivo,Andres
+101270,21/11/2025,Camila Diaz,Webcam,Electronica,4,226200.0,Cartagena,Transferencia,Carlos
+100498,07/11/2025,Daniel Rojas,Monitor 22,Electronica,3,636300.0,cali,Efectivo,Laura
+101388,05/06/2025,Maria Gomez,Monitor 22,Electronica,1,680300.0,Bogotá,Transferencia,Carlos
+101481,02/05/2025,Daniel Rojas,Audifonos,Accesorios,6,131800.0,Cartagena,PSE,Daniel
+100768,22/08/2025,Maria Gomez,Impresora HP,Oficina,1,666400.0, BUCARAMANGA ,Transferencia,Miguel
+100629,19/06/2025,Carlos Rodriguez,Laptop Lenovo,Electronica,2,2625000.0,cali,Transferencia,Carlos
+101122,25/02/2025,Valentina Moreno,Teclado mecanico,accesorios,7,172200.0,Cartagena,PSE,Carlos
+101314,07/10/2025,Andres Ramirez,Teclado mecanico, ACCESORIOS ,1,193300.0,Barranquilla,Transferencia,Sofia
+101092,19/10/2025,Juan Perez,Teclado mecanico,Accesorios ,1,179000.0,medellin,PSE,Daniel
+100603,23/08/2025,Camila Diaz,Impresora HP, OFICINA ,6,690900.0, BOGOTA ,Tarjeta,Miguel
+100073,06/11/2025,Sofia Castro,Memoria USB 64GB,accesorios,4,44000.0,Cali,Transferencia,Miguel
+100765,03/01/2025,Sofia Castro,Audifonos, ACCESORIOS ,5,134700.0,Cartagena,Tarjeta,Carlos
+101230,23/06/2025,Daniel Rojas,Mouse inalambrico, ACCESORIOS ,6,95300.0,Medellín,Efectivo,Daniel
+101183,30/04/2025,Maria Gomez,Webcam,Electronica,4,214500.0, BUCARAMANGA ,PSE,Andres
+101782,02/08/2025,Carlos Rodriguez,Laptop Lenovo,Electronica,2,2605600.0, CARTAGENA ,Efectivo,Laura
+100482,09/03/2025,Camila Diaz,Tablet Samsung,electronica,2,1169300.0,medellin,PSE,Laura
+101961,21/05/2025,Luis Hernandez,Laptop Lenovo,electronica,1,2556000.0,Cartagena,Transferencia,Daniel
+100507,20/03/2025,Daniel Rojas,Webcam, ELECTRONICA ,2,215000.0,Medellin,Efectivo,Carlos
+101575,17/03/2025,Sofia Castro,Tablet Samsung, ELECTRONICA ,7,1145200.0,Bogotá,Transferencia,Laura
+100783,07/10/2025,Andres Ramirez,Tablet Samsung,Electrónica,4,1164800.0, BUCARAMANGA ,Tarjeta,Sofia
+100969,14/12/2025,Ana Martinez,Tablet Samsung,Electrónica,4,1097600.0,Cali,Transferencia,Miguel
+101274,24/04/2025,Sofia Castro,Memoria USB 64GB,accesorios,3,40500.0, BUCARAMANGA ,Tarjeta,Miguel
+101211,15/15/2025,Valentina Moreno,Audifonos,Accesorios,2,136700.0,Cartagena,Transferencia,Sofia
+101466,23/04/2025,Valentina Moreno,Audifonos,Accesorios ,6,151200.0,Medellín,PSE,Laura
+100312,17/10/2025,Carlos Rodriguez,Mouse inalambrico,Accesorios,4,88400.0,Bucaramanga,Efectivo,Laura
+101963,13/12/2025,Juan Perez,Webcam,Electronica,1,211900.0,Cali,Tarjeta,Sofia
+100406,23/08/2025,Maria Gomez,Impresora HP,oficina,5,747400.0,barranquilla,Efectivo,Sofia
+101443,28/12/2025,Ana Martinez,Teclado mecanico,Accesorios ,3,184700.0,Bogotá,PSE,Sofia
+101642,26/03/2025,Valentina Moreno,Monitor 22,electronica,6,655100.0, BARRANQUILLA ,Efectivo,Carlos
+100310,06/10/2025, Ana Martinez ,Memoria USB 64GB, ACCESORIOS ,6,39400.0,barranquilla,Tarjeta,Daniel
+100227,05/11/2025,Juan Perez,Memoria USB 64GB, ACCESORIOS ,5,41700.0,bogota,PSE,Miguel
+101720,21/07/2025,Ana Martinez,Mouse inalambrico, ACCESORIOS ,6,94100.0,barranquilla,Tarjeta,Andres
+100721,24/11/2025,Andres Ramirez,Silla ergonomica, OFICINA ,7,618900.0, CARTAGENA ,Efectivo,Carlos
+101548,12/10/2025,Miguel Vargas,Monitor 22, ELECTRONICA ,5,639200.0, BARRANQUILLA ,PSE,Sofia
+100839,17/12/2025,Miguel Vargas,Mouse inalambrico,Accesorios,3,99800.0,Medellin,PSE,Andres
+100808,08/07/2025,Laura Torres,Memoria USB 64GB,accesorios,5,41400.0,Cali,Efectivo,Carlos
+100149,22/10/2025,Camila Diaz,Audifonos,Accesorios,4,135400.0, CARTAGENA ,Efectivo,Sofia
+101343,05/06/2025,Laura Torres,Tablet Samsung, ELECTRONICA ,3,1013000.0,Cartagena,PSE,Miguel
+100931,22/10/2025,Maria Gomez,Memoria USB 64GB, ACCESORIOS ,5,39500.0,bogota,Tarjeta,Daniel
+100987,28/03/2025,Ana Martinez,Mouse inalambrico,Accesorios ,3,92000.0,Medellín,Tarjeta,Laura
+100830,19/03/2025,Sofia Castro,Memoria USB 64GB, ACCESORIOS ,7,42500.0,cali,PSE,Laura
+100850,02/06/2025,Andres Ramirez,Webcam,electronica,5,211300.0,barranquilla,Transferencia,Miguel
+100576,15/03/2025,Daniel Rojas,Monitor 22,electronica,4,639800.0, CARTAGENA ,Transferencia,Daniel
+100558,29/08/2025,Valentina Moreno,Memoria USB 64GB, ACCESORIOS ,7,42200.0,Cali,PSE,Andres
+100708,25/10/2025,Juan Perez,Teclado mecanico,Accesorios,4,170600.0,Barranquilla,PSE,Carlos
+101171,19/01/2025,Ana Martinez,Teclado mecanico, ACCESORIOS ,6,190700.0,barranquilla,PSE,Carlos
+101805,25/05/2025,Miguel Vargas,Teclado mecanico,Accesorios ,3,176400.0,,Transferencia,Daniel
+101177,11/11/2025,Miguel Vargas,Impresora HP,oficina,3,750200.0, BUCARAMANGA ,Transferencia,Laura
+101851,20/03/2025,Miguel Vargas,Webcam,electronica,6,212300.0,cali,PSE,Miguel
+100975,22/06/2025,Daniel Rojas,Teclado mecanico,accesorios,1,192000.0,cali,Efectivo,Sofia
+100287,01/05/2025,Laura Torres,Webcam, ELECTRONICA ,-2.0,212300.0,Medellin,Efectivo,Laura
+101624,05/05/2025,Juan Perez,Audifonos, ACCESORIOS ,4,138900.0,Barranquilla,PSE,Miguel
+101074,14/10/2025,Maria Gomez,Webcam,electronica,7,213100.0, BOGOTA ,Tarjeta,Miguel
+100599,20/05/2025,Daniel Rojas,Mouse inalambrico,Accesorios ,1,102400.0,medellin,PSE,Laura
+101354,13/01/2025,Juan Perez,Mouse inalambrico,accesorios,6,88400.0, BARRANQUILLA ,Tarjeta,Sofia
+101576,12/02/2025,Luis Hernandez,Teclado mecanico,Accesorios,2,175000.0,Medellín,Transferencia,Sofia
+101657,02/06/2025,Sofia Castro,Teclado mecanico,Accesorios ,1,193100.0,Bogotá,Transferencia,Sofia
+101607,27/04/2025,Carlos Rodriguez,Teclado mecanico,Accesorios ,6,194100.0, BUCARAMANGA ,Efectivo,Carlos
+101053,28/11/2025,Miguel Vargas,Tablet Samsung,Electrónica,3,1132000.0,Bogota,Tarjeta,Andres
+101246,14/06/2025,Laura Torres,Tablet Samsung,electronica,7,1108500.0, CALI ,Tarjeta,Carlos
+100820,06/08/2025,Sofia Castro,Laptop Lenovo,electronica,3,2680900.0,cali,Efectivo,Andres
+100965,06/07/2025,Valentina Moreno,Webcam,electronica,5,197500.0,Barranquilla,Tarjeta,Miguel
+100979,15/15/2025,Juan Perez,Webcam,Electronica,4,202400.0, CARTAGENA ,Efectivo,Daniel
+101402,04/11/2025,Laura Torres,Webcam,electronica,1,216500.0,Bucaramanga,Tarjeta,Andres
+101869,10/03/2025,Miguel Vargas,Teclado mecanico,Accesorios ,3,190900.0,cartagena,Transferencia,Daniel
+100610,21/04/2025,Carlos Rodriguez,Laptop Lenovo,Electronica,6,"2,370,000", CARTAGENA ,PSE,Andres
+101638,01/11/2025,Daniel Rojas,Monitor 22,Electronica,6,693000.0,bucaramanga,Efectivo,Laura
+100810,18/09/2025,Sofia Castro,Teclado mecanico, ACCESORIOS ,1,189100.0,Bogota,Efectivo,Carlos
+101741,20/12/2025,Miguel Vargas,Monitor 22,Electronica,4,607400.0,medellin,Transferencia,Andres
+101076,26/10/2025,Juan Perez,Laptop Lenovo,electronica,1,2362400.0, BUCARAMANGA ,Efectivo,Andres
+100494,06/05/2025, Miguel Vargas ,Memoria USB 64GB,Accesorios,3,41000.0, MEDELLIN ,Transferencia,Andres
+101337,04/01/2025,Sofia Castro,Memoria USB 64GB, ACCESORIOS ,2,39400.0,cartagena,Tarjeta,Daniel
+100278,02/06/2025,Juan Perez,Silla ergonomica,Oficina,2,616000.0, BUCARAMANGA , Transferencia ,Carlos
+101871,30/10/2025,Camila Diaz,Teclado mecanico,accesorios,5,190300.0,Bogota,Efectivo,Carlos
+100359,11/10/2025,Valentina Moreno,Webcam,electronica,5,205900.0,cartagena,PSE,Daniel
+101126,08/06/2025,Ana Martinez,Mouse inalambrico,Accesorios ,2,101400.0,Cali,PSE,Sofia
+100237,04/04/2025,Sofia Castro,Webcam,Electrónica,3,,cartagena,PSE,Sofia
+100552,20/05/2025,Camila Diaz,Memoria USB 64GB,Accesorios,4,40200.0,Barranquilla,Tarjeta,Andres
+101892,01/05/2025,Valentina Moreno,Tablet Samsung,Electrónica,3,1105100.0, CALI ,Efectivo,Daniel
+101329,03/10/2025,Luis Hernandez,Silla ergonomica,Oficina,3,548500.0,Barranquilla,Transferencia,Daniel
+100209,10/12/2025,Maria Gomez,Silla ergonomica,Oficina,3,616800.0, CARTAGENA ,Tarjeta,Andres
+101404,20/02/2025,Juan Perez,Monitor 22, ELECTRONICA ,5,650600.0, CALI ,Efectivo,Miguel
+101806,20/11/2025,Juan Perez,Webcam,Electrónica,2,224900.0,medellin,Efectivo,Andres
+100059,29/10/2025,Ana Martinez,Monitor 22,electronica,3,613000.0,bucaramanga,PSE,Sofia
+100632,11/03/2025,Andres Ramirez,Laptop Lenovo,Electronica,6,2473200.0,Medellín,PSE,Laura
+101667,03/07/2025,Sofia Castro,Webcam,Electronica,4,194000.0,Barranquilla,Transferencia,Sofia
+101884,26/02/2025,Andres Ramirez,Laptop Lenovo,Electronica,2,2392700.0,Cartagena,Efectivo,Andres
+101597,09/09/2025,Luis Hernandez,Mouse inalambrico,Accesorios ,3,88400.0,barranquilla,Efectivo,Daniel
+100364,19/02/2025,Sofia Castro,Silla ergonomica,Oficina,7,571800.0,Medellin,Tarjeta,Daniel
+100506,04/08/2025,Juan Perez,Webcam,Electronica,6,222400.0, BARRANQUILLA ,Tarjeta,Sofia
+101779,24/11/2025,Ana Martinez,Laptop Lenovo,electronica,7,2310400.0,Cartagena,PSE,Carlos
+101855,10/05/2025,Valentina Moreno,Memoria USB 64GB,accesorios,4,42100.0,Bogota,Transferencia,Miguel
+101623,23/08/2025,Laura Torres,Mouse inalambrico,Accesorios,2,97400.0, BARRANQUILLA ,PSE,Daniel
+101232,03/02/2025,Juan Perez,Laptop Lenovo,Electronica,7,2519900.0,cali,Efectivo,Sofia
+100856,08/07/2025,Andres Ramirez,Webcam,Electrónica,2,202700.0, MEDELLIN ,Transferencia,Laura
+101001,07/01/2025,Laura Torres,Audifonos,Accesorios ,5,142600.0,Cartagena,Efectivo,Carlos
+101919,08/07/2025,Juan Perez,Mouse inalambrico,Accesorios,3,97100.0, MEDELLIN ,Tarjeta,Carlos
+100119,15/09/2025,Luis Hernandez,Monitor 22,Electrónica,6,664700.0,Medellin,Tarjeta,Miguel
+101833,11/12/2025,Carlos Rodriguez,Laptop Lenovo,electronica,3,2361900.0,cartagena,Tarjeta,Andres
+101618,11/05/2025,Laura Torres,Mouse inalambrico,Accesorios,5,96700.0, CARTAGENA ,Tarjeta,Miguel
+100523,09/01/2025,Juan Perez,Mouse inalambrico, ACCESORIOS ,7,100400.0,cartagena,Tarjeta,Andres
+100514,20/08/2025,Valentina Moreno,Impresora HP, OFICINA ,7,777000.0, BARRANQUILLA ,Efectivo,Andres
+100082,24/09/2025,Carlos Rodriguez,Silla ergonomica, OFICINA ,3,605500.0,Cartagena,Transferencia,Andres
+101362,01/04/2025,Camila Diaz,Laptop Lenovo,Electronica,3,2398000.0, BARRANQUILLA ,PSE,Sofia
+101799,24/01/2025,Ana Martinez,Webcam, ELECTRONICA ,1,226500.0, MEDELLIN ,Tarjeta,Carlos
+100381,15/10/2025,Luis Hernandez,Impresora HP,oficina,5,775300.0, MEDELLIN ,PSE,Miguel
+101042,01/05/2025,Ana Martinez,Memoria USB 64GB, ACCESORIOS ,3,40600.0, MEDELLIN ,Efectivo,Daniel
+101710,31/01/2025,Camila Diaz,Laptop Lenovo,Electronica,3,2463300.0,Bogota,Efectivo,Laura
+100085,20/05/2025,Miguel Vargas,Webcam, ELECTRONICA ,1,211800.0,bucaramanga,PSE,Andres
+101882,30/07/2025,Juan Perez,Silla ergonomica, OFICINA ,4,569800.0,cali,Transferencia,Sofia
+100985,28/03/2025,Juan Perez,Monitor 22,Electrónica,3,630000.0,cartagena,PSE,Miguel
+100330,22/12/2025,Carlos Rodriguez,Audifonos, ACCESORIOS ,1,142100.0,Bogota,Transferencia,Sofia
+100007,16/01/2025,Maria Gomez,Audifonos,accesorios,4,144100.0,bucaramanga,Transferencia,Andres
+100757,11/07/2025,Daniel Rojas,Audifonos,accesorios,4,148500.0, CARTAGENA ,PSE,Andres
+101621,15/05/2025,Ana Martinez,Monitor 22, ELECTRONICA ,2,684200.0,Cartagena,Tarjeta,Sofia
+100949,04/06/2025,Valentina Moreno,Mouse inalambrico, ACCESORIOS ,4,99500.0, BARRANQUILLA ,PSE,Sofia
+100889,04/02/2025,Laura Torres,Silla ergonomica, OFICINA ,6,565100.0, BARRANQUILLA ,Tarjeta,Sofia
+100452,22/02/2025,Valentina Moreno,Impresora HP,oficina,1,721700.0, MEDELLIN ,PSE,Andres
+100491,03/08/2025,Miguel Vargas,Monitor 22,electronica,3,644000.0, MEDELLIN ,Tarjeta,Miguel
+101982,21/12/2025,Camila Diaz,Audifonos,Accesorios,2,140800.0,bogota,Tarjeta,Daniel
+100288,08/05/2025,Camila Diaz,Silla ergonomica,Oficina,4,563400.0,medellin,Tarjeta,Andres
+100926,26/04/2025,Juan Perez,Tablet Samsung,Electrónica,3,1124400.0, BOGOTA ,Transferencia,Carlos
+100236,17/12/2025,Valentina Moreno,Teclado mecanico,Accesorios ,4,185800.0,bucaramanga,Transferencia,Sofia
+101386,27/10/2025,Maria Gomez,Tablet Samsung,Electrónica,2,1074000.0, BARRANQUILLA ,Transferencia,Andres
+101932,14/10/2025,Carlos Rodriguez,Tablet Samsung,electronica,4,1069500.0,barranquilla,Transferencia,Carlos
+100716,26/10/2025,Daniel Rojas,Laptop Lenovo,Electrónica,2,2432200.0,Bogota,Transferencia,Miguel
+100814,15/07/2025,,Tablet Samsung, ELECTRONICA ,1,1049400.0,bucaramanga,Efectivo,Daniel
+101818,29/03/2025,Ana Martinez,Silla ergonomica,Oficina,5,583700.0, MEDELLIN ,PSE,Laura
+101785,18/12/2025,Sofia Castro,Mouse inalambrico,Accesorios,7,96400.0, CARTAGENA ,Efectivo,Carlos
+100991,03/05/2025,Maria Gomez,Teclado mecanico,Accesorios ,5,182400.0,bogota,Tarjeta,Miguel
+101507,19/07/2025,Luis Hernandez,Laptop Lenovo,Electrónica,2,2589200.0,bogota,Efectivo,Carlos
+101108,26/08/2025,Carlos Rodriguez,Teclado mecanico,Accesorios ,3,170200.0,bogota,Tarjeta,Laura
+101671,07/07/2025,Daniel Rojas,Webcam, ELECTRONICA ,1,215800.0, BUCARAMANGA ,Efectivo,Sofia
+100328,28/10/2025,Andres Ramirez,Monitor 22,electronica,1,649800.0,Cali,Tarjeta,Sofia
+100443,24/02/2025,Maria Gomez,Impresora HP,Oficina,4,740100.0,bucaramanga,Efectivo,Laura
+101519,14/08/2025,Ana Martinez,Impresora HP,Oficina,1,774600.0, BOGOTA ,Efectivo,Daniel
+101358,01/01/2025,Camila Diaz,Memoria USB 64GB,Accesorios,1,41100.0,Cali,Transferencia,Carlos
+100940,18/09/2025,Camila Diaz, Tablet Samsung ,Electrónica,5,1043100.0,cali,Efectivo,Laura
+100893,26/07/2025,Andres Ramirez,Audifonos,Accesorios ,2,134400.0,Cartagena,Efectivo,Daniel
+100178,14/09/2025,Daniel Rojas,Laptop Lenovo,electronica,2,2590100.0, CARTAGENA ,Efectivo,Miguel
+101558,13/02/2025,Andres Ramirez,Tablet Samsung,Electrónica,1,1012200.0,cali,Transferencia,Carlos
+101680,09/01/2025,Sofia Castro,Memoria USB 64GB, ACCESORIOS ,3,40800.0,bucaramanga,Efectivo,Daniel
+100087,14/12/2025,Maria Gomez,Tablet Samsung,Electronica,3,1161700.0, BUCARAMANGA ,Transferencia,Carlos
+101426,28/06/2025,Camila Diaz,Audifonos,Accesorios ,7,140800.0, BARRANQUILLA ,Tarjeta,Andres
+101925,25/07/2025,Laura Torres,Laptop Lenovo,Electronica,6,2409000.0,Medellín,Efectivo,Daniel
+100458,17/04/2025,Carlos Rodriguez,Memoria USB 64GB,Accesorios,4,39500.0,barranquilla,Transferencia,Daniel
+101852,20/04/2025,Camila Diaz,Audifonos,accesorios,2,143100.0,barranquilla,Transferencia,Sofia
+100055,13/07/2025,Sofia Castro,Mouse inalambrico,Accesorios,6,100600.0,cartagena,Transferencia,Laura
+101770,15/04/2025,Daniel Rojas,Monitor 22,electronica,2,669900.0, CARTAGENA ,Efectivo,Carlos
+100644,18/07/2025,Luis Hernandez,Silla ergonomica, OFICINA ,7,541800.0, BUCARAMANGA ,Efectivo,Laura
+100678,25/04/2025,Valentina Moreno,Audifonos,Accesorios,5,149400.0,Bogota,Tarjeta,Daniel
+100222,13/07/2025,Valentina Moreno,Memoria USB 64GB,Accesorios,4,42900.0,barranquilla,Transferencia,Daniel
+100114,16/01/2025,Daniel Rojas,Audifonos,Accesorios,1,130400.0, BUCARAMANGA ,PSE,Carlos
+101000,30/12/2025,Carlos Rodriguez,Mouse inalambrico,Accesorios ,4,94900.0,Bucaramanga,Tarjeta,Miguel
+101299,02/05/2025,Ana Martinez,Memoria USB 64GB,accesorios,5,42500.0, BARRANQUILLA ,Efectivo,Carlos
+101691,26/12/2025,Valentina Moreno,Laptop Lenovo,Electronica,5,2326100.0, MEDELLIN ,Efectivo,Miguel
+100175,09/08/2025,Camila Diaz,Memoria USB 64GB, ACCESORIOS ,7,41100.0,cartagena,PSE,Carlos
+101428,11/09/2025,Ana Martinez,Impresora HP,oficina,5,752600.0, BARRANQUILLA ,PSE,Carlos
+100590,06/03/2025,Luis Hernandez,Memoria USB 64GB, ACCESORIOS ,3,44100.0,Cartagena,Tarjeta,Andres
+101579,04/04/2025,Andres Ramirez,Tablet Samsung,electronica,6,1023000.0,Cartagena,Efectivo,Andres
+100019,29/05/2025,Valentina Moreno,Audifonos,Accesorios,3,132500.0,medellin,Tarjeta,Carlos
+100424,09/07/2025,Miguel Vargas,Monitor 22,electronica,5,644200.0,medellin,Efectivo,Carlos
+101360,22/06/2025,Andres Ramirez,Webcam,electronica,3,197600.0, BUCARAMANGA ,Efectivo,Carlos
+100286,20/10/2025,Valentina Moreno,Audifonos, ACCESORIOS ,5,149600.0,Bucaramanga,Transferencia,Andres
+101603,16/08/2025,Andres Ramirez,Mouse inalambrico, ACCESORIOS ,5,99400.0, BUCARAMANGA ,Transferencia,Daniel
+100429,09/05/2025,Miguel Vargas,Monitor 22,electronica,4,599900.0, BOGOTA ,Efectivo,Sofia
+101969,18/11/2025,Camila Diaz,Teclado mecanico, ACCESORIOS ,1,172900.0, BOGOTA ,Tarjeta,Sofia
+101441,04/10/2025,Laura Torres,Silla ergonomica, OFICINA ,1,614200.0, CARTAGENA ,Transferencia,Carlos
+100670,26/04/2025,Laura Torres,Teclado mecanico,accesorios,7,187500.0, CARTAGENA ,Transferencia,Laura
+100032,11/04/2025,Laura Torres,Laptop Lenovo,electronica,4,2496300.0,Bucaramanga,Tarjeta,Sofia
+101728,16/10/2025,Ana Martinez,Laptop Lenovo,electronica,-1.0,2681000.0, CARTAGENA ,PSE,Andres
+100723,22/06/2025,Camila Diaz,Mouse inalambrico,Accesorios ,1,95800.0,Medellín,Efectivo,Daniel
+101470,31/05/2025,Maria Gomez,Webcam, ELECTRONICA ,2,210300.0, BARRANQUILLA ,Tarjeta,Daniel
+100215,15/02/2025,Camila Diaz,Mouse inalambrico,Accesorios ,2,94700.0, BUCARAMANGA ,PSE,Carlos
+101288,04/05/2025,Daniel Rojas,Silla ergonomica, OFICINA ,1,544200.0,cartagena,Tarjeta,Sofia
+101262,16/08/2025,Camila Diaz,Impresora HP,oficina,7,681400.0, CALI ,Efectivo,Miguel
+100327,25/03/2025,Miguel Vargas,Tablet Samsung,Electrónica,6,1041700.0, CARTAGENA ,PSE,Miguel
+100561,01/03/2025,Andres Ramirez,Mouse inalambrico,accesorios,3,93000.0,Cartagena,Transferencia,Laura
+101566,16/06/2025,Camila Diaz,Laptop Lenovo,Electronica,2,2684800.0,bucaramanga,Tarjeta,Andres
+100701,01/01/2025,Sofia Castro,Mouse inalambrico,accesorios,2,92800.0,Cartagena,Tarjeta,Andres
+101132,26/10/2025,Daniel Rojas,Teclado mecanico, ACCESORIOS ,3,187500.0,Medellin,Efectivo,Andres
+101205,23/02/2025,Luis Hernandez,Audifonos, ACCESORIOS ,1,137400.0, BUCARAMANGA ,Efectivo,Miguel
+100342,04/06/2025,Andres Ramirez,Laptop Lenovo,Electronica,4,2612900.0,cartagena,Tarjeta,Miguel
+100630,11/11/2025,Carlos Rodriguez,Teclado mecanico,Accesorios,4,"178,900",Cartagena,PSE,Miguel
+100148,13/11/2025,Miguel Vargas,Tablet Samsung,Electrónica,2,1026900.0,Medellín,Efectivo,Miguel
+101947,02/03/2025,Luis Hernandez,Audifonos,accesorios,2,133100.0, BUCARAMANGA ,Transferencia,Carlos
+100361,17/03/2025,Andres Ramirez,Teclado mecanico,accesorios,7,188900.0,Cartagena,Tarjeta,Carlos
+100084,25/04/2025,Maria Gomez,Mouse inalambrico,accesorios,2,89600.0,Bucaramanga,Transferencia,Andres
+100049,17/02/2025,Maria Gomez,Tablet Samsung,electronica,4,1175300.0,barranquilla,Efectivo,Daniel
+100469,18/09/2025,Camila Diaz,Audifonos,accesorios,5,136500.0, CALI ,Tarjeta,Carlos
+100156,15/08/2025,Daniel Rojas,Impresora HP,Oficina,5,696900.0, BOGOTA ,Efectivo,Laura
+101260,13/12/2025,Luis Hernandez,Silla ergonomica, OFICINA ,2,616400.0,cali,Transferencia,Miguel
+101044,06/06/2025,Laura Torres,Tablet Samsung,electronica,3,1129700.0,medellin,Tarjeta,Andres
+101610,07/02/2025,Miguel Vargas,Impresora HP,Oficina,3,743500.0,Cartagena,Tarjeta,Andres
+101420,09/07/2025,Camila Diaz,Tablet Samsung,electronica,2,1034600.0,bucaramanga,Efectivo,Laura
+101320,08/01/2025,Sofia Castro,Impresora HP, OFICINA ,2,707800.0,cali,PSE,Daniel
+101650,13/07/2025,Miguel Vargas,Monitor 22,Electrónica,2,627400.0,Medellín,Tarjeta,Miguel
+100501,14/07/2025,Valentina Moreno,Silla ergonomica, OFICINA ,7,568800.0,Bogotá,Transferencia,Laura
+101787,29/06/2025,Maria Gomez,Laptop Lenovo,Electronica,7,2634800.0, CALI ,Tarjeta,Carlos
+100180,02/09/2025,Valentina Moreno,Monitor 22, ELECTRONICA ,5,616000.0, CALI ,Tarjeta,Daniel
+101821,01/09/2025,Daniel Rojas,Monitor 22,Electrónica,7,609900.0,Cali,PSE,Daniel
+101778,30/06/2025,Sofia Castro,Monitor 22,Electrónica,4,622200.0,bucaramanga,PSE,Sofia
+101145,23/11/2025,Ana Martinez,Impresora HP,oficina,6,738300.0,barranquilla,Tarjeta,Daniel
+101839,27/02/2025,Camila Diaz,Mouse inalambrico,Accesorios,3,98400.0,bucaramanga,Efectivo,Sofia
+101709,01/07/2025,Miguel Vargas,Webcam,Electronica,3,205800.0,Medellín,Efectivo,Carlos
+101402,04/11/2025,Laura Torres,Webcam, ELECTRONICA ,1,216500.0,Bucaramanga,Tarjeta,
+100529,15/11/2025,Sofia Castro,Tablet Samsung,Electrónica,2,1035500.0, MEDELLIN ,Transferencia,Daniel
+100347,01/07/2025,Sofia Castro,Mouse inalambrico,Accesorios ,5,100600.0,cali,PSE,Andres
+101405,28/06/2025,Sofia Castro,Tablet Samsung,Electrónica,5,1052600.0,bogota,Efectivo,Miguel
+101986,13/07/2025,Laura Torres,Monitor 22, ELECTRONICA ,7,682200.0, BUCARAMANGA ,PSE,Laura
+100825,10/06/2025,Miguel Vargas,Tablet Samsung,electronica,7,1164700.0,Bogota,PSE,Daniel
+101998,27/11/2025,Maria Gomez,Teclado mecanico,Accesorios ,7,166500.0,medellin,Tarjeta,Daniel
+101028,02/10/2025,Andres Ramirez,Memoria USB 64GB,Accesorios,5,44700.0,barranquilla,Transferencia,Sofia
+100602,08/01/2025,Ana Martinez,Webcam,Electrónica,4,223200.0,Bogotá,Efectivo,Laura
+101062,15/10/2025,Laura Torres,Laptop Lenovo, ELECTRONICA ,1,2472200.0, BARRANQUILLA ,PSE,Laura
+100244,18/06/2025, Ana Martinez ,Teclado mecanico, ACCESORIOS ,5,,Bogotá,Transferencia,Miguel
+100906,31/12/2025,Valentina Moreno,Audifonos,Accesorios ,2,129500.0,medellin,Efectivo,Sofia
+101081,04/07/2025,Daniel Rojas,Tablet Samsung,Electronica,1,1059800.0, BUCARAMANGA ,PSE,Daniel
+101495,17/02/2025,Laura Torres,Laptop Lenovo,Electrónica,3,2455800.0, BOGOTA , Tarjeta ,Laura
+100313,11/03/2025,Ana Martinez,Webcam,electronica,4,225600.0,bogota,Tarjeta,Miguel
+100436,25/01/2025,,Laptop Lenovo,Electronica,6,2545500.0,Cali,Efectivo,Andres
+101924,20/03/2025,Maria Gomez,Monitor 22,Electrónica,3,619600.0,Bogotá,Transferencia,Andres
+100950,22/06/2025,Miguel Vargas,Memoria USB 64GB,accesorios,4,44100.0,Bucaramanga,Tarjeta,Laura
+100309,15/09/2025,Ana Martinez,Teclado mecanico,accesorios,4,191600.0,medellin,Tarjeta,Laura
+100431,07/02/2025,Laura Torres,Laptop Lenovo,Electronica,7,2541400.0,cartagena,Tarjeta,Laura
+100661,21/06/2025,Sofia Castro,Teclado mecanico,Accesorios,2,,Bogotá,PSE,Daniel
+100371,07/11/2025,Daniel Rojas,Silla ergonomica, OFICINA ,2,554700.0, CALI ,Tarjeta,Daniel
+100567,05/03/2025,Ana Martinez,Audifonos,accesorios,5,135400.0,Cali,Transferencia,Laura
+101201,06/09/2025,Carlos Rodriguez,Impresora HP,Oficina,2,706700.0,cartagena,Tarjeta,Carlos
+100182,29/07/2025,Luis Hernandez,Monitor 22, ELECTRONICA ,7,689600.0, CALI ,Tarjeta,Sofia
+100882,03/05/2025,Sofia Castro,Mouse inalambrico,accesorios,1,95000.0,barranquilla,Tarjeta,Andres
+100622,30/01/2025,Daniel Rojas,Tablet Samsung,electronica,5,1122300.0, MEDELLIN ,Transferencia,Miguel
+100941,23/12/2025,Juan Perez,Webcam, ELECTRONICA ,5,217800.0, MEDELLIN ,PSE,Miguel
+101736,18/04/2025,Valentina Moreno,Mouse inalambrico, ACCESORIOS ,7,87900.0,barranquilla,PSE,Sofia
+101407,31/07/2025,Luis Hernandez,Webcam,Electronica,2,201600.0, MEDELLIN ,Efectivo,Carlos
+101698,15/15/2025,Laura Torres,Audifonos,accesorios,7,141600.0,Medellín,Tarjeta,Carlos
+101870,21/02/2025,Sofia Castro,Silla ergonomica,Oficina,4,592700.0, BOGOTA ,Efectivo,Carlos
+100938,04/05/2025,Ana Martinez,Silla ergonomica, OFICINA ,1,624200.0,cartagena,Efectivo,Laura
+101921,14/04/2025,Camila Diaz,Monitor 22, ELECTRONICA ,4,604000.0,Bogotá,Efectivo,Laura
+100297,15/07/2025,Camila Diaz,Teclado mecanico,Accesorios ,2,193400.0,Cartagena,PSE,Daniel
+100917,20/11/2025,Luis Hernandez,Impresora HP,oficina,3,777200.0, CALI ,Tarjeta,Carlos
+100462,01/05/2025,Carlos Rodriguez,Mouse inalambrico,Accesorios ,4,102200.0,Bogotá,Transferencia,Laura
+101319,01/04/2025,Ana Martinez,Silla ergonomica, OFICINA ,6,556700.0,barranquilla,Efectivo,Laura
+101325,01/09/2025,Ana Martinez,Audifonos,accesorios,3,129100.0, BARRANQUILLA ,Tarjeta,Daniel
+100378,03/05/2025,Juan Perez,Monitor 22,Electronica,6,697900.0,cartagena,PSE,Daniel
+100799,30/04/2025,Valentina Moreno,Laptop Lenovo, ELECTRONICA ,2,2334700.0, BOGOTA ,Tarjeta,Andres
+101118,06/06/2025,Andres Ramirez,Audifonos, ACCESORIOS ,3,142100.0,Barranquilla,Tarjeta,Carlos
+100106,22/12/2025,Maria Gomez,Monitor 22,electronica,1,626900.0,Bogotá,Transferencia,Andres
+100127,22/01/2025,Luis Hernandez,Silla ergonomica,oficina,6,583700.0, BUCARAMANGA ,Efectivo,Daniel
+101513,20/11/2025,Valentina Moreno,Laptop Lenovo, ELECTRONICA ,2,2510500.0,Barranquilla,PSE,Miguel
+101327,15/04/2025,Sofia Castro,Monitor 22,Electrónica,3,681100.0, BOGOTA ,Efectivo,Andres
+101817,05/08/2025,Andres Ramirez,Teclado mecanico,Accesorios,2,167800.0,Bucaramanga,PSE,Miguel
+100356,24/03/2025,Camila Diaz,Monitor 22,Electronica,6,625500.0,bucaramanga,PSE,Carlos
+101636,07/01/2025,Andres Ramirez,Monitor 22, ELECTRONICA ,2,666200.0,medellin,Transferencia,Miguel
+100683,13/06/2025,Juan Perez,Laptop Lenovo,Electrónica,3,2685600.0,Barranquilla,PSE,Sofia
+101795,13/06/2025,Camila Diaz,Mouse inalambrico, ACCESORIOS ,6,94800.0,cartagena,Tarjeta,Miguel
+100887,20/06/2025,Camila Diaz,Monitor 22, ELECTRONICA ,1,701600.0,Bucaramanga,PSE,Sofia
+100210,06/03/2025,Sofia Castro,Teclado mecanico, ACCESORIOS ,6,170800.0,Medellín,Tarjeta,Andres
+101263,16/05/2025,Daniel Rojas,Mouse inalambrico,Accesorios,6,93100.0,Bucaramanga,Tarjeta,Miguel
+100141,04/12/2025,Valentina Moreno,Teclado mecanico,Accesorios,4,166700.0,barranquilla,Efectivo,Daniel
+101455,09/07/2025,Ana Martinez,Webcam,Electronica,5,221600.0,bucaramanga,Tarjeta,Carlos
+101356,09/01/2025,Andres Ramirez,Impresora HP,oficina,5,678500.0, CALI ,Transferencia,Laura
+101609,14/05/2025,Sofia Castro,Memoria USB 64GB,Accesorios,4,41900.0, MEDELLIN ,PSE,Daniel
+101594,19/06/2025,Ana Martinez,Impresora HP, OFICINA ,1,720400.0,Cali,Tarjeta,Miguel
+101111,23/03/2025,Carlos Rodriguez,Mouse inalambrico,accesorios,7,94600.0,bucaramanga,Efectivo,Sofia
+100863,02/06/2025,Miguel Vargas,Tablet Samsung,electronica,3,1173000.0,Medellín,Transferencia,Daniel
+100907,29/07/2025,Maria Gomez,Audifonos,Accesorios,1,138900.0, BOGOTA ,Efectivo,Andres
+100712,16/07/2025,Valentina Moreno,Memoria USB 64GB,Accesorios,6,44800.0, BUCARAMANGA ,Transferencia,Sofia
+101789,19/09/2025,Camila Diaz,Silla ergonomica, OFICINA ,2,584600.0,Medellin,Transferencia,Daniel
+100880,15/03/2025,Miguel Vargas,Impresora HP,Oficina,7,771500.0, BARRANQUILLA ,Tarjeta,Andres
+100875,14/01/2025,Laura Torres,Webcam,electronica,5,202100.0,Medellín,Efectivo,Laura
+100011,21/10/2025,Luis Hernandez,Audifonos,Accesorios,6,135300.0,Bogotá,Transferencia,Sofia
+101772,21/05/2025,Laura Torres,Laptop Lenovo,electronica,5,2360000.0, CALI ,Transferencia,Carlos
+101139,22/04/2025,Laura Torres,Impresora HP, OFICINA ,1,726300.0,Cartagena,Transferencia,Sofia
+100283,30/06/2025,Camila Diaz,Impresora HP,oficina,3,706300.0,cartagena,Efectivo,Miguel
+100811,03/10/2025,Luis Hernandez,Silla ergonomica,oficina,2,569700.0,bogota,Tarjeta,Andres
+101106,09/09/2025,Luis Hernandez,Mouse inalambrico,Accesorios ,7,96200.0,Medellín,Tarjeta,Andres
+100292,06/11/2025,Camila Diaz,Memoria USB 64GB,Accesorios,3,44800.0,Cali,PSE,Carlos
+100755,11/01/2025,Miguel Vargas,Silla ergonomica, OFICINA ,2,619600.0, BUCARAMANGA ,Tarjeta,Miguel
+100627,06/08/2025,Laura Torres, Webcam ,electronica,2,224200.0,cartagena,Efectivo,Miguel
+101856,10/03/2025,Miguel Vargas,Monitor 22,Electrónica,1,603300.0, BUCARAMANGA ,Efectivo,Daniel
+100065,11/07/2025,Maria Gomez,Memoria USB 64GB, ACCESORIOS ,7,,barranquilla,Tarjeta,Andres
+100130,06/11/2025,Juan Perez,Audifonos, ACCESORIOS ,4,131200.0,medellin,PSE,Daniel
+101191,05/12/2025,Sofia Castro,Teclado mecanico,Accesorios,5,177600.0, CALI ,Efectivo,Laura
+100844,06/02/2025,Andres Ramirez,Monitor 22,electronica,4,665900.0, CALI ,Efectivo,Miguel
+100324,16/02/2025,Laura Torres,Memoria USB 64GB,Accesorios,3,39200.0,bogota,Efectivo,Andres
+101104,19/03/2025,Juan Perez,Teclado mecanico,Accesorios ,2,165900.0,medellin,Tarjeta,Laura
+100858,22/02/2025,Laura Torres,Tablet Samsung, ELECTRONICA ,4,1136300.0, BARRANQUILLA ,Tarjeta,Andres
+101987,07/01/2025,Laura Torres,Tablet Samsung,Electrónica,5,1176300.0,Cali,Tarjeta,Carlos
+101889,28/02/2025,Daniel Rojas,Laptop Lenovo,electronica,2,2522700.0,medellin,Tarjeta,Daniel
+101024,14/05/2025,Camila Diaz,Silla ergonomica, OFICINA ,5,563500.0,bucaramanga,PSE,Laura
+100888,20/09/2025,Juan Perez,Audifonos,Accesorios ,1,136000.0,bogota,Tarjeta,Carlos
+100696,16/08/2025,Maria Gomez,Monitor 22,electronica,5,696200.0,Medellin,Tarjeta,Daniel
+100216,16/05/2025,Maria Gomez,Monitor 22, ELECTRONICA ,4,619600.0,bogota,PSE,Carlos
+101055,15/04/2025,Juan Perez,Mouse inalambrico,Accesorios,4,88000.0, CALI ,Efectivo,Sofia
+101449,25/09/2025,Sofia Castro,Silla ergonomica, OFICINA ,7,553100.0,Medellin,Efectivo,Carlos
+100159,04/09/2025,Valentina Moreno,Impresora HP, OFICINA ,2,766400.0, BOGOTA ,PSE,Andres
+101866,27/01/2025,Juan Perez,Audifonos,accesorios,5,130200.0, CALI ,Transferencia,Sofia
+101006,05/12/2025,Juan Perez,Webcam,Electrónica,6,217800.0, CALI ,Tarjeta,Miguel
+100908,18/04/2025,Laura Torres,Teclado mecanico,Accesorios,6,174500.0,Cali,PSE,Daniel
+100842,09/09/2025,Andres Ramirez,Impresora HP,Oficina,7,773000.0,barranquilla,PSE,Andres
+100635,28/04/2025,Valentina Moreno,Audifonos,accesorios,4,149800.0,Medellin,Transferencia,Daniel
+100517,28/05/2025,Juan Perez,Laptop Lenovo,electronica,6,2405100.0, MEDELLIN ,PSE,Laura
+101665,28/02/2025,Juan Perez,Audifonos,accesorios,1,150000.0,Medellin,PSE,Laura
+101612,13/08/2025,Ana Martinez,Silla ergonomica,oficina,4,581300.0,Bucaramanga,Efectivo,Sofia
+100598,28/09/2025,Laura Torres,Teclado mecanico, ACCESORIOS ,5,172900.0,cali,Tarjeta,Daniel
+100196,08/05/2025,Luis Hernandez,Mouse inalambrico,accesorios,5,96200.0, MEDELLIN ,Tarjeta,Sofia
+101663,28/11/2025,Andres Ramirez,Mouse inalambrico, ACCESORIOS ,4,101300.0, BARRANQUILLA ,Transferencia,Laura
+100953,24/11/2025,Maria Gomez,Laptop Lenovo,Electronica,7,2663900.0, BUCARAMANGA ,Tarjeta,Sofia
+100411,17/08/2025,Ana Martinez,Audifonos,accesorios,2,143200.0,Bogotá,Efectivo,Laura
+100097,12/09/2025,Daniel Rojas,Tablet Samsung,electronica,6,1019100.0, MEDELLIN ,Tarjeta,Carlos
+101875,24/08/2025,Valentina Moreno,Audifonos,Accesorios,6,146400.0,bogota,Efectivo,Andres
+100964,10/01/2025,Ana Martinez,Audifonos, ACCESORIOS ,6,130400.0,Barranquilla,PSE,Carlos
+100157,26/02/2025,Daniel Rojas,Monitor 22,Electrónica,3,627500.0,barranquilla,Transferencia,Laura
+100420,12/07/2025,Andres Ramirez,Mouse inalambrico,Accesorios ,1,90300.0,Bucaramanga,PSE,Andres
+101826,01/11/2025,Juan Perez,Silla ergonomica,Oficina,5,555600.0,barranquilla,Transferencia,Daniel
+100478,05/12/2025,Juan Perez,Laptop Lenovo,electronica,7,2608000.0, BARRANQUILLA ,Efectivo,Sofia
+101880,26/04/2025,Andres Ramirez,Laptop Lenovo,electronica,7,2657000.0, CALI ,Transferencia,Sofia
+100669,04/08/2025,Maria Gomez,Silla ergonomica,oficina,4,541000.0,cartagena,PSE,Laura
+101808,07/01/2025,Valentina Moreno,Memoria USB 64GB,Accesorios,6,44200.0, BOGOTA ,Tarjeta,Andres
+101897,13/03/2025,Camila Diaz,Memoria USB 64GB,accesorios,7,43600.0, CALI ,Tarjeta,Miguel
+101316,18/10/2025,Andres Ramirez,Webcam,Electronica,7,203000.0,Medellín,Transferencia,Carlos
+100448,15/06/2025,Miguel Vargas,Teclado mecanico,Accesorios,1,178300.0,medellin,Transferencia,Sofia
+100554,04/12/2025,Carlos Rodriguez,Monitor 22,Electronica,5,697700.0,Medellín,Tarjeta,Carlos
+100179,26/04/2025,Daniel Rojas,Tablet Samsung,electronica,1,1116500.0,Bogota,Tarjeta,Miguel
+100391,31/07/2025,Maria Gomez,Memoria USB 64GB,Accesorios ,1,45200.0,Bogota,PSE,Miguel
+100579,01/09/2025,Laura Torres,Tablet Samsung,Electronica,4,,Medellin,Tarjeta,Carlos
+101937,15/10/2025,Miguel Vargas,Mouse inalambrico,accesorios,1,87500.0,cartagena,Tarjeta,Andres
+101728,16/10/2025,Ana Martinez,Laptop Lenovo,Electrónica,1,2681000.0, CARTAGENA ,PSE,Andres
+101304,28/12/2025,Luis Hernandez,Webcam,electronica,5,204400.0,cartagena,Efectivo,Miguel
+101705,19/08/2025,Andres Ramirez,Audifonos, ACCESORIOS ,5,151000.0,bogota,Tarjeta,Miguel
+101656,06/08/2025,Andres Ramirez,Mouse inalambrico,accesorios,4,94800.0,bogota,Transferencia,Laura
+100821,15/01/2025,Sofia Castro,Silla ergonomica,oficina,2,542200.0,cartagena,Transferencia,Laura
+101848,29/04/2025,Camila Diaz,Mouse inalambrico,Accesorios ,1,92100.0,bogota,Transferencia,Sofia
+101002,17/06/2025,Daniel Rojas,Monitor 22,Electrónica,3,640800.0,Bogotá,Efectivo,Miguel
+101812,07/08/2025,Miguel Vargas,Laptop Lenovo,Electrónica,4,2508200.0,Cali,Transferencia,Daniel
+100665,28/02/2025,Sofia Castro,Memoria USB 64GB,Accesorios,2,44000.0,bucaramanga,PSE,Carlos
+100143,12/11/2025,Miguel Vargas,Laptop Lenovo,electronica,6,2620300.0,Medellin,Tarjeta,Daniel
+101608,08/10/2025,Valentina Moreno,Teclado mecanico, ACCESORIOS ,2,176400.0,cali,Transferencia,Miguel
+101447,18/01/2025,Sofia Castro,Teclado mecanico, ACCESORIOS ,5,182200.0,Cartagena,PSE,Carlos
+100865,06/12/2025,Ana Martinez,Tablet Samsung,Electronica,3,1037100.0, BUCARAMANGA ,Transferencia,Andres
+100422,99/12/2025,Daniel Rojas,Mouse inalambrico,accesorios,2,97400.0,bogota,Transferencia,Carlos
+100637,26/04/2025,Maria Gomez,Teclado mecanico,accesorios,4,177500.0,bucaramanga,Tarjeta,Daniel
+101424,25/02/2025,Sofia Castro,Impresora HP,oficina,2,745800.0,Bucaramanga,Tarjeta,Laura
+100800,27/07/2025,Ana Martinez,Memoria USB 64GB,Accesorios,7,44600.0, BUCARAMANGA ,Tarjeta,Andres
+101101,25/03/2025,Miguel Vargas,Impresora HP,oficina,2,689800.0, BUCARAMANGA ,PSE,Sofia
+100616,21/01/2025,Ana Martinez,Silla ergonomica, OFICINA ,6,625600.0,barranquilla,Efectivo,Miguel
+100295,15/10/2025,Ana Martinez,Impresora HP,Oficina,7,763600.0,bucaramanga,Efectivo,Daniel
+100939,06/01/2025,Luis Hernandez,Mouse inalambrico,accesorios,6,89700.0,cartagena,Tarjeta,Sofia
+100945,13/03/2025,Valentina Moreno,Memoria USB 64GB,accesorios,5,40900.0,Bogota,Tarjeta,Carlos
+101928,10/08/2025,Luis Hernandez,Mouse inalambrico,Accesorios ,7,90200.0,barranquilla,Efectivo,Miguel
+100089,29/10/2025,Ana Martinez,Webcam,Electronica,4,208600.0,Bogotá,Efectivo,Carlos
+100042,03/05/2025,Daniel Rojas,Webcam,electronica,5,205800.0, BARRANQUILLA ,Transferencia,Miguel
+101825,21/08/2025,Camila Diaz,Tablet Samsung, ELECTRONICA ,3,1087400.0,barranquilla,PSE,Miguel
+101959,29/12/2025,Sofia Castro,Mouse inalambrico,Accesorios ,3,102000.0,Cali,PSE,Andres
+100132,10/08/2025,Laura Torres,Laptop Lenovo,Electronica,7,2479300.0,bogota,Tarjeta,Sofia
+101019,16/10/2025,Daniel Rojas,Silla ergonomica,oficina,7,624700.0,Cartagena,Transferencia,Sofia
+101007,06/09/2025,Carlos Rodriguez,Memoria USB 64GB,accesorios,6,42300.0, CARTAGENA ,PSE,Sofia
+101985,19/05/2025,Luis Hernandez,Tablet Samsung,Electronica,5,1119500.0,Bucaramanga,Efectivo,Carlos
+101879,03/02/2025,Maria Gomez,Impresora HP,Oficina,7,774600.0, CALI ,Tarjeta,Sofia
+101361,21/01/2025,Luis Hernandez,Teclado mecanico,accesorios,4,185400.0,bogota,Efectivo,Daniel
+101518,24/08/2025,Maria Gomez,Laptop Lenovo, ELECTRONICA ,7,2548000.0, CARTAGENA ,PSE,Andres
+100165,24/05/2025,Luis Hernandez,Audifonos, ACCESORIOS ,2,128800.0,Bogotá,Tarjeta,Andres
+100725,26/07/2025,Juan Perez,Teclado mecanico,Accesorios,2,167900.0, BARRANQUILLA ,Transferencia,Laura
+100291,05/12/2025,Sofia Castro,Memoria USB 64GB,Accesorios,2,43100.0, BUCARAMANGA ,Tarjeta,Sofia
+101158,02/05/2025,Miguel Vargas,Laptop Lenovo, ELECTRONICA ,7,2329200.0,Barranquilla,PSE,Andres
+101555,09/07/2025,Valentina Moreno,Teclado mecanico,Accesorios,6,189700.0,Bucaramanga,Transferencia,Sofia
+101922,20/12/2025,Maria Gomez,Mouse inalambrico,accesorios,3,97800.0, BOGOTA ,Efectivo,Andres
+101091,28/07/2025,Daniel Rojas,Memoria USB 64GB,Accesorios,3,39500.0,bogota,Transferencia,Andres
+101379,01/07/2025,Andres Ramirez,Audifonos,Accesorios ,3,133000.0,Bogota,Tarjeta,Daniel
+100779,28/07/2025,Juan Perez,Memoria USB 64GB, ACCESORIOS ,3,43000.0,Bucaramanga,Transferencia,Carlos
+100840,02/07/2025,Valentina Moreno,Audifonos,accesorios,5,, CARTAGENA ,Tarjeta,Daniel
+100349,30/01/2025,Juan Perez,Webcam,Electrónica,5,209200.0, MEDELLIN ,Efectivo,Andres
+101970,16/10/2025,Luis Hernandez,Teclado mecanico,Accesorios ,3,190200.0, CALI ,Tarjeta,Carlos
+100572,18/05/2025,Sofia Castro,Memoria USB 64GB,Accesorios,1,42400.0,Cartagena,Efectivo,Miguel
+100918,22/10/2025,Andres Ramirez,Impresora HP,oficina,4,754400.0, BUCARAMANGA ,Transferencia,Miguel
+100994,23/11/2025,Camila Diaz,Memoria USB 64GB,Accesorios,2,44700.0,Bogota,Tarjeta,Sofia
+101912,12/11/2025,Carlos Rodriguez,Audifonos, ACCESORIOS ,4,129900.0,bogota,Efectivo,Daniel
+101488,12/03/2025, Luis Hernandez ,Laptop Lenovo, ELECTRONICA ,7,2627300.0, MEDELLIN ,Tarjeta,Laura
+101611,27/12/2025,Daniel Rojas,Webcam,Electrónica,1,199800.0, BUCARAMANGA ,PSE,Daniel
+101334,11/05/2025,Juan Perez,Tablet Samsung, ELECTRONICA ,6,1092200.0, BARRANQUILLA ,Transferencia,Sofia
+101868,05/09/2025,Miguel Vargas,Monitor 22,electronica,5,684800.0,Bucaramanga,PSE,Miguel
+100137,20/12/2025,Camila Diaz,Audifonos, ACCESORIOS ,1,135300.0,cartagena,Transferencia,Daniel
+100459,08/04/2025,Andres Ramirez,Memoria USB 64GB,Accesorios,6,39200.0,cali,Efectivo,Carlos
+100376,04/07/2025,Valentina Moreno,Impresora HP,oficina,5,707900.0, CARTAGENA ,PSE,Daniel
+101359,20/05/2025,Ana Martinez,Impresora HP,Oficina,4,772100.0,cali,Efectivo,Carlos
+100334,08/06/2025,Camila Diaz,Mouse inalambrico,Accesorios,5,97600.0, BUCARAMANGA ,Transferencia,Andres
+101323,26/08/2025,Luis Hernandez,Webcam, ELECTRONICA ,7,208500.0,cali,Efectivo,Miguel
+101352,25/01/2025,Maria Gomez,Tablet Samsung,Electrónica,2,1017800.0, CALI ,Transferencia,Carlos
+101948,25/10/2025,Daniel Rojas,Monitor 22,electronica,2,667200.0,Medellín,Transferencia,Andres
+101783,17/08/2025,Carlos Rodriguez,Impresora HP,oficina,5,692800.0,Bogota,PSE,Carlos
+101476,30/04/2025,Sofia Castro,Webcam,Electronica,6,206200.0, BARRANQUILLA ,Transferencia,Miguel
+100817,19/04/2025,Luis Hernandez,Webcam,electronica,1,219800.0,Cartagena,PSE,Andres
+101721,05/07/2025,Laura Torres,Impresora HP,Oficina,6,756400.0,Cali,PSE,Laura
+101023,26/05/2025,Sofia Castro,Laptop Lenovo,Electronica,4,2669200.0, CALI ,PSE,Andres
+101894,10/01/2025,Carlos Rodriguez,Impresora HP,Oficina,1,733500.0,medellin,Transferencia,Daniel
+101522,15/10/2025,Juan Perez,Silla ergonomica,oficina,1,,Medellín,Transferencia,Laura
+101520,06/04/2025,Luis Hernandez,Monitor 22,electronica,1,664200.0,bucaramanga,PSE,Daniel
+100911,28/04/2025,Sofia Castro,Teclado mecanico,accesorios,2,183500.0, MEDELLIN ,Transferencia,Sofia
+101955,29/09/2025,Andres Ramirez,Impresora HP, OFICINA ,5,730700.0, MEDELLIN ,Efectivo,Sofia
+101284,28/04/2025,Miguel Vargas,Impresora HP,oficina,2,666700.0,cartagena,Transferencia,Sofia
+100329,09/06/2025,Camila Diaz,Memoria USB 64GB,Accesorios,2,41900.0,cali,Efectivo,Daniel
+101048,06/04/2025,Laura Torres,Teclado mecanico,Accesorios ,5,191600.0, CALI ,Tarjeta,Laura
+100319,12/08/2025,Juan Perez,Tablet Samsung,Electronica,1,1039700.0,Bucaramanga,Tarjeta,Laura
+101549,16/07/2025,Carlos Rodriguez,Teclado mecanico, ACCESORIOS ,6,182800.0,Cartagena,Transferencia,Miguel
+101376,16/09/2025,Juan Perez,Teclado mecanico, ACCESORIOS ,5,183200.0,Bucaramanga,Tarjeta,Carlos
+101755,24/02/2025,Luis Hernandez,Silla ergonomica,oficina,7,594500.0,Medellín,Transferencia,Laura
+100168,07/08/2025,Daniel Rojas,Mouse inalambrico,Accesorios ,2,,cartagena,Efectivo,Laura
+100013,15/09/2025,Valentina Moreno,Audifonos, ACCESORIOS ,2,139100.0,cali,Transferencia,Carlos
+101952,19/04/2025,Andres Ramirez,Teclado mecanico, ACCESORIOS ,5,170100.0,Bucaramanga,Tarjeta,Laura
+100172,23/06/2025,Carlos Rodriguez,Silla ergonomica,oficina,2,586400.0,Cali,Transferencia,Daniel
+100650,22/07/2025,Maria Gomez,Memoria USB 64GB,Accesorios,1,39700.0, CARTAGENA ,Transferencia,Carlos
+101853,19/03/2025,,Monitor 22, ELECTRONICA ,2,684100.0,Medellín,Tarjeta,Carlos
+100261,24/05/2025,Miguel Vargas,Audifonos,Accesorios ,4,134600.0,Bogotá,PSE,Laura
+101229,22/04/2025, Carlos Rodriguez ,Memoria USB 64GB, ACCESORIOS ,1,45100.0, BUCARAMANGA ,PSE,Miguel
+101911,10/10/2025,Sofia Castro,Mouse inalambrico,Accesorios ,7,97300.0,Cali,Efectivo,Carlos
+100902,26/04/2025,Ana Martinez,Tablet Samsung,electronica,6,1063600.0,Bucaramanga,Tarjeta,Andres
+100673,25/04/2025,Maria Gomez,Monitor 22,electronica,3,625800.0,Bucaramanga,PSE,Carlos
+100259,27/08/2025,Valentina Moreno,Mouse inalambrico,Accesorios,6,90000.0, BARRANQUILLA ,Tarjeta,Carlos
+100845,01/06/2025,,Silla ergonomica,oficina,1,535000.0, BOGOTA ,Tarjeta,Carlos
+100868,04/10/2025,Maria Gomez,Tablet Samsung,Electrónica,5,1105300.0,Medellin,Transferencia,Miguel
+101346,09/10/2025,Luis Hernandez,Tablet Samsung,Electronica,2,1016900.0,,PSE,Carlos
+100139,28/06/2025,Camila Diaz,Memoria USB 64GB, ACCESORIOS ,7,41800.0,bogota,PSE,Laura
+100894,29/04/2025,Camila Diaz,Laptop Lenovo,Electrónica,6,2388700.0,bogota,Efectivo,Laura
+101861,04/06/2025,Andres Ramirez,Mouse inalambrico, ACCESORIOS ,3,90500.0,bucaramanga,Efectivo,Laura
+100550,02/11/2025,Luis Hernandez,Audifonos,Accesorios,7,145000.0,cali,Efectivo,Andres
+100320,26/10/2025,Sofia Castro,Memoria USB 64GB,Accesorios,2,42100.0,bucaramanga,PSE,Daniel
+101546,19/11/2025,Juan Perez,Monitor 22,Electronica,5,672600.0,Medellin,Efectivo,Laura
+101252,28/03/2025,Camila Diaz,Mouse inalambrico,accesorios,3,,medellin,Tarjeta,Carlos
+101193,19/11/2025,Camila Diaz,Audifonos,Accesorios ,3,138400.0,Medellín,PSE,Carlos
+100559,03/06/2025,Maria Gomez,Silla ergonomica,oficina,7,542600.0,cartagena,Tarjeta,Laura
+100140,28/01/2025,Carlos Rodriguez,Audifonos,Accesorios ,6,130700.0,Cali,Transferencia,Miguel
+101757,11/12/2025,,Webcam,electronica,3,225300.0, MEDELLIN ,Tarjeta,Andres
+100532,07/11/2025,Daniel Rojas,Laptop Lenovo, ELECTRONICA ,5,2602400.0, MEDELLIN ,Transferencia,Carlos
+100225,23/09/2025,Laura Torres,Audifonos,Accesorios ,6,143600.0, CALI ,Transferencia,Carlos
+100724,04/09/2025,Maria Gomez,Audifonos,Accesorios ,1,146800.0,barranquilla,PSE,Laura
+100787,05/08/2025,Maria Gomez,Webcam, ELECTRONICA ,6,203400.0,medellin,PSE,Miguel
+101739,30/07/2025,Ana Martinez,Silla ergonomica, OFICINA ,7,557100.0, CALI ,PSE,Sofia
+101293,11/07/2025,Valentina Moreno,Audifonos,accesorios,5,135500.0,Medellin,Tarjeta,Andres
+100410,20/03/2025,Maria Gomez,Laptop Lenovo, ELECTRONICA ,4,2361700.0, BUCARAMANGA ,PSE,Laura
+100326,14/08/2025,Carlos Rodriguez,Monitor 22, ELECTRONICA ,3,665900.0,Cartagena,Tarjeta,Andres
+101114,25/10/2025,Sofia Castro,Webcam, ELECTRONICA ,3,201100.0,Cali,Tarjeta,Laura
+100300,29/11/2025,Maria Gomez,Silla ergonomica,Oficina,3,567900.0, MEDELLIN ,Tarjeta,Carlos
+101279,20/05/2025,Valentina Moreno,Webcam,Electrónica,3,218500.0,Bogota,Tarjeta,Laura
+101450,30/03/2025,Daniel Rojas,Memoria USB 64GB,accesorios,4,38900.0,bogota,Tarjeta,Andres
+100026,23/10/2025,Laura Torres,Mouse inalambrico,accesorios,5,90100.0, BUCARAMANGA ,Tarjeta,Miguel
+101883,12/05/2025,Laura Torres,Webcam,electronica,3,"220,100", CARTAGENA ,Efectivo,Miguel
+100715,04/08/2025,Maria Gomez,Memoria USB 64GB, ACCESORIOS ,5,43700.0, BOGOTA ,Efectivo,Sofia
+100847,18/08/2025,Camila Diaz,Webcam, ELECTRONICA ,5,220000.0, BUCARAMANGA ,Transferencia,Daniel
+100194,02/01/2025,Laura Torres,Laptop Lenovo,Electronica,2,2597400.0, BARRANQUILLA ,Tarjeta,Daniel
+100441,10/11/2025, Luis Hernandez ,Memoria USB 64GB,accesorios,5,44400.0,cartagena,Tarjeta,Sofia
+100574,20/02/2025,Ana Martinez,Monitor 22,Electronica,7,600700.0,Bucaramanga,Efectivo,Carlos
+100947,19/06/2025,Camila Diaz,Impresora HP,oficina,4,694500.0,Cali,PSE,Miguel
+100998,07/03/2025,Valentina Moreno,Webcam,Electronica,1,202900.0, CALI ,PSE,Sofia
+100504,11/06/2025,Miguel Vargas,Laptop Lenovo,Electronica,4,2350600.0,cartagena,Tarjeta,Sofia
+100606,01/09/2025,Ana Martinez,Mouse inalambrico,Accesorios,3,90000.0,Cartagena,PSE,Miguel
+101188,13/08/2025,Daniel Rojas,Laptop Lenovo,electronica,7,2533000.0, BOGOTA ,Efectivo,Carlos
+101179,12/08/2025,Miguel Vargas,Laptop Lenovo, ELECTRONICA ,6,2434200.0, BARRANQUILLA ,Tarjeta,Andres
+101810,20/04/2025,Miguel Vargas,Teclado mecanico,accesorios,2,173800.0, MEDELLIN ,PSE,Sofia
+100004,19/07/2025,Maria Gomez,Tablet Samsung,Electronica,4,1052000.0, CALI ,PSE,Carlos
+101165,09/06/2025,Andres Ramirez,Webcam,Electrónica,5,197900.0,bucaramanga,Efectivo,Carlos
+100468,19/04/2025,Carlos Rodriguez,Monitor 22,Electronica,6,695400.0,Cali,Tarjeta,Miguel
+100006,12/06/2025,Valentina Moreno,Memoria USB 64GB,accesorios,7,43900.0, BOGOTA ,Efectivo,Andres
+101392,04/02/2025,Sofia Castro,Teclado mecanico, ACCESORIOS ,7,169600.0,Barranquilla,Efectivo,Miguel
+100548,01/05/2025,Carlos Rodriguez,Silla ergonomica, OFICINA ,1,588600.0,Bogotá,Tarjeta,Miguel
+100229,12/12/2025,Luis Hernandez,Mouse inalambrico,accesorios,6,98600.0,Medellín,Efectivo,Daniel
+100543,03/10/2025,Camila Diaz,Silla ergonomica, OFICINA ,3,548500.0, BARRANQUILLA ,Tarjeta,Miguel
+100243,16/06/2025,Carlos Rodriguez,Silla ergonomica,oficina,5,593400.0,Cali,Efectivo,Laura
+100899,03/10/2025,Maria Gomez,Impresora HP,Oficina,5,768900.0,cartagena,Efectivo,Sofia
+101766,18/03/2025,Maria Gomez,Silla ergonomica,oficina,4,589000.0,Bogota,Transferencia,Daniel
+101207,26/10/2025,Camila Diaz,Teclado mecanico,Accesorios ,5,182900.0,barranquilla,Efectivo,Carlos
+101472,01/08/2025,Carlos Rodriguez,Teclado mecanico,accesorios,6,173500.0, BARRANQUILLA ,Tarjeta,
+100843,12/09/2025,Carlos Rodriguez,Silla ergonomica,oficina,1,563700.0,barranquilla,Tarjeta,Miguel
+101436,23/10/2025,Camila Diaz,Webcam,Electrónica,4,217200.0,Bogota,Tarjeta,Miguel
+101170,01/05/2025,Daniel Rojas,Silla ergonomica,Oficina,5,548000.0,bucaramanga,PSE,Andres
+101995,21/01/2025,Ana Martinez,Tablet Samsung,Electrónica,1,1025800.0, BARRANQUILLA ,Tarjeta,Laura
+100662,27/05/2025,Miguel Vargas,Impresora HP,oficina,6,737700.0,cartagena,Tarjeta,Miguel
+101226,25/09/2025,Carlos Rodriguez,Audifonos,Accesorios,3,131300.0,bucaramanga,Transferencia,Laura
+100315,11/12/2025,Maria Gomez,Mouse inalambrico,accesorios,5,99500.0, BOGOTA ,Transferencia,Andres
+100692,13/04/2025,Luis Hernandez,Memoria USB 64GB,Accesorios ,3,40400.0, CARTAGENA ,Transferencia,Sofia
+101885,13/04/2025,Valentina Moreno,Laptop Lenovo,Electronica,6,2307700.0,Cartagena,Tarjeta,Sofia
+100425,21/10/2025,Daniel Rojas,Audifonos,accesorios,5,129000.0,cali,Tarjeta,Sofia
+100595,22/06/2025,Andres Ramirez,Audifonos,accesorios,3,140000.0,Barranquilla,Efectivo,Miguel
+101989,20/01/2025,Miguel Vargas,Memoria USB 64GB,accesorios,7,41700.0,Medellín,Tarjeta,Laura
+100623,09/10/2025, Camila Diaz ,Webcam,Electronica,3,209700.0,cali,Tarjeta,Andres
+101186,13/06/2025,Ana Martinez,Teclado mecanico,accesorios,2,175900.0,Cartagena,Efectivo,Miguel
+101056,25/05/2025,Camila Diaz,Silla ergonomica,Oficina,7,543900.0,Bogotá,Tarjeta,Sofia
+100228,12/04/2025,Valentina Moreno,Webcam,Electrónica,7,211100.0,Cali,Tarjeta,Laura
+101133,30/12/2025,Andres Ramirez,Monitor 22,electronica,1,669700.0, BUCARAMANGA ,Transferencia,Sofia
+101348,13/04/2025,,Audifonos,Accesorios ,2,137800.0,Bogota,PSE,Daniel
+101113,17/01/2025,Laura Torres,Memoria USB 64GB,Accesorios ,5,43800.0, CARTAGENA ,Transferencia,Daniel
+100067,20/10/2025,Valentina Moreno,Mouse inalambrico, ACCESORIOS ,5,97200.0,cali,PSE,Miguel
+100025,05/02/2025,Daniel Rojas,Laptop Lenovo, ELECTRONICA ,4,2482300.0,Cartagena,Tarjeta,Miguel
+100145,05/09/2025,Juan Perez,Teclado mecanico,Accesorios,4,177200.0, CARTAGENA ,PSE,Sofia
+100537,02/06/2025,Andres Ramirez,Audifonos, ACCESORIOS ,2,139700.0,medellin,Tarjeta,Andres
+100812,06/10/2025,Daniel Rojas,Tablet Samsung,electronica,3,1049000.0, BOGOTA ,Transferencia,Laura
+101135,13/08/2025,Valentina Moreno,Tablet Samsung,Electronica,6,1091300.0, BUCARAMANGA ,Tarjeta,Miguel
+100086,12/08/2025,Sofia Castro,Webcam, ELECTRONICA ,4,205800.0,Bucaramanga,Tarjeta,Miguel
+101437,19/09/2025,Ana Martinez,Mouse inalambrico,accesorios,5,95900.0,medellin,PSE,Andres
+101199,22/05/2025,Camila Diaz,Audifonos,accesorios,6,139200.0,barranquilla,Efectivo,Sofia
+101084,16/09/2025,Valentina Moreno,Impresora HP,Oficina,4,726300.0,Bogota,Transferencia,Miguel
+101828,04/05/2025,Carlos Rodriguez,Webcam, ELECTRONICA ,3,224100.0,Bogotá,Efectivo,Carlos
+101841,22/06/2025,Sofia Castro,Impresora HP, OFICINA ,1,707700.0,Barranquilla,Transferencia,Sofia
+101390,09/03/2025,Ana Martinez,Tablet Samsung,Electrónica,2,1087600.0,Medellín,Efectivo,Daniel
+101160,30/03/2025,Luis Hernandez,Audifonos,Accesorios,3,129600.0,bogota,Tarjeta,Carlos
+100363,30/05/2025,Laura Torres,Impresora HP,Oficina,4,761700.0,cali,Transferencia,Miguel
+101631,26/11/2025,Sofia Castro,Memoria USB 64GB,Accesorios,2,41900.0,barranquilla,Tarjeta,Miguel
+101351,11/07/2025,Sofia Castro,Monitor 22,electronica,5,635200.0, BUCARAMANGA ,Tarjeta,
+101027,20/07/2025,Laura Torres,Audifonos,Accesorios,4,140300.0,Bogota,Tarjeta,Sofia
+101031,20/01/2025,Luis Hernandez,Memoria USB 64GB,Accesorios,6,43300.0,Bogota,Tarjeta,Daniel
+101233,20/07/2025,Ana Martinez,Laptop Lenovo,Electronica,5,2688600.0,cartagena,Transferencia,Miguel
+101801,14/03/2025,Carlos Rodriguez,Webcam, ELECTRONICA ,6,218400.0, BARRANQUILLA ,Transferencia,Laura
+101086,10/05/2025,Maria Gomez,Silla ergonomica,Oficina,3,613400.0,bucaramanga,PSE,Carlos
+100666,30/11/2025,Juan Perez,Mouse inalambrico, ACCESORIOS ,4,96000.0,Medellin,PSE,Sofia
+100365,31/03/2025,Miguel Vargas,Laptop Lenovo,electronica,7,2601800.0,Bucaramanga,Tarjeta,Andres
+100078,02/02/2025,Juan Perez,Memoria USB 64GB,Accesorios ,2,42600.0,Barranquilla,Transferencia,Sofia
+100028,18/08/2025,Valentina Moreno,Silla ergonomica, OFICINA ,1,"572,200",Barranquilla,Tarjeta,Andres
+101454,05/12/2025,Carlos Rodriguez,Impresora HP, OFICINA ,6,765200.0,bogota,Tarjeta,Daniel
+100526,05/02/2025,Camila Diaz,Audifonos,Accesorios,7,143700.0, CARTAGENA ,PSE,Laura
+101858,31/02/2025,Juan Perez,Silla ergonomica,oficina,1,616700.0, BARRANQUILLA ,PSE,Laura
+100056,13/02/2025,Maria Gomez,Audifonos, ACCESORIOS ,3,138300.0,Cali,PSE,Daniel
+100639,17/06/2025,Juan Perez,Tablet Samsung,electronica,1,1055900.0, BUCARAMANGA ,Tarjeta,Daniel
+100303,01/03/2025,Miguel Vargas,Impresora HP, OFICINA ,5,705800.0,Cartagena,Transferencia,Carlos
+100719,10/02/2025,Andres Ramirez,Teclado mecanico,Accesorios ,1,168500.0,cali,Tarjeta,Carlos
+100625,09/03/2025,Maria Gomez,Webcam,Electronica,7,194700.0,Bogotá,PSE,Laura
+100008,30/05/2025,Juan Perez,Memoria USB 64GB, ACCESORIOS ,3,41100.0,Medellin,PSE,Laura
+100804,01/12/2025,Laura Torres,Tablet Samsung,electronica,5,1134200.0,medellin,Efectivo,Carlos
+101050,10/03/2025,Camila Diaz,Audifonos,accesorios,4,134800.0, CALI ,PSE,Carlos
+100337,17/08/2025,Miguel Vargas,Mouse inalambrico,Accesorios,1,101000.0,cartagena,Efectivo,Sofia
+100048,02/06/2025,Juan Perez,Impresora HP,Oficina,2,755000.0, CARTAGENA ,Tarjeta,Miguel
+101499,13/05/2025,Juan Perez,Monitor 22, ELECTRONICA ,3,598900.0, BUCARAMANGA ,Tarjeta,Andres
+100107,12/08/2025,Sofia Castro,Webcam, ELECTRONICA ,3,207000.0, BARRANQUILLA ,Efectivo,Daniel
+100350,14/06/2025,Sofia Castro,Audifonos,Accesorios ,4,141200.0,,PSE,Carlos
+101080,09/07/2025,Sofia Castro,Memoria USB 64GB,accesorios,4,42900.0, BARRANQUILLA ,Transferencia,Laura
+100239,11/08/2025,Laura Torres,Memoria USB 64GB,Accesorios ,3,44900.0, BUCARAMANGA ,PSE,Laura
+100214,14/06/2025,Valentina Moreno,Audifonos,accesorios,4,140800.0,Medellín,Efectivo,Carlos
+101269,26/11/2025,Daniel Rojas,Tablet Samsung,Electronica,4,1022100.0,Cali,Transferencia,Sofia
+101747,30/03/2025,Daniel Rojas,Teclado mecanico,Accesorios,6,, CARTAGENA ,Transferencia,Daniel
+100794,23/03/2025,Camila Diaz,Tablet Samsung,electronica,3,1146100.0,Barranquilla,Tarjeta,Laura
+101097,15/10/2025,Ana Martinez,Silla ergonomica, OFICINA ,2,592200.0,Cali,Tarjeta,Miguel
+101823,15/03/2025,Juan Perez,Memoria USB 64GB,accesorios,3,45200.0, BUCARAMANGA ,Efectivo,Miguel
+101138,24/10/2025,Luis Hernandez,Silla ergonomica,oficina,6,538600.0,Cali,Transferencia,Sofia
+101602,31/12/2025,Juan Perez,Silla ergonomica,Oficina,3,584100.0,barranquilla,PSE,Laura
+101693,28/05/2025,Valentina Moreno,Teclado mecanico,Accesorios ,7,"174,100",cali,Transferencia,Laura
+100524,08/10/2025,Daniel Rojas,Impresora HP,Oficina,3,754000.0, MEDELLIN ,Tarjeta,Sofia
+100233,08/01/2025,Ana Martinez,Mouse inalambrico,accesorios,7,90400.0, BARRANQUILLA ,PSE,Daniel
+100645,16/08/2025,Laura Torres,Tablet Samsung,Electronica,4,1079600.0,Medellin,PSE,Laura
+101527,16/01/2025,Sofia Castro,Silla ergonomica, OFICINA ,4,585900.0,Cali,Transferencia,Andres
+100534,23/05/2025,Carlos Rodriguez,Monitor 22,electronica,4,660000.0, CARTAGENA ,Transferencia,Miguel
+101979,26/11/2025,Valentina Moreno,Audifonos,Accesorios ,2,136500.0,Medellín,PSE,Miguel
+100604,11/01/2025,Ana Martinez,Monitor 22, ELECTRONICA ,7,621500.0,cali,Transferencia,Daniel
+101241,12/09/2025,Luis Hernandez,Audifonos, ACCESORIOS ,4,136100.0,bucaramanga,Transferencia,Miguel
+101075,28/09/2025,Ana Martinez,Silla ergonomica,oficina,2,610300.0, BUCARAMANGA ,Tarjeta,Andres
+101321,10/09/2025,Sofia Castro,Teclado mecanico,Accesorios ,5,169900.0,Medellin,PSE,Daniel
+100061,21/01/2025,Carlos Rodriguez,Webcam,Electrónica,2,195000.0, MEDELLIN ,Transferencia,Sofia
+101582,06/08/2025,Laura Torres,Tablet Samsung, ELECTRONICA ,7,1079400.0,Cartagena,PSE,Laura
+100093,11/01/2025,Carlos Rodriguez,Tablet Samsung,electronica,2,1037200.0, BUCARAMANGA ,PSE,Miguel
+100667,18/03/2025,Camila Diaz,Monitor 22,Electrónica,6,608200.0,Cali,PSE,Sofia
+100281,17/01/2025,Luis Hernandez,Audifonos, ACCESORIOS ,2,136100.0,Medellin,PSE,Carlos
+101129,28/06/2025,Maria Gomez,Mouse inalambrico,Accesorios ,4,92700.0,Bucaramanga,Transferencia,Daniel
+100360,04/09/2025,Luis Hernandez,Teclado mecanico,accesorios,1,182000.0,Bucaramanga,PSE,Carlos
+101670,14/09/2025,Miguel Vargas,Silla ergonomica,oficina,4,539100.0,cartagena,Efectivo,Miguel
+101583,26/08/2025,Luis Hernandez,Teclado mecanico,Accesorios ,6,165800.0,Bogotá,PSE,Sofia
+100848,17/11/2025,Miguel Vargas,Monitor 22,electronica,-4.0,604400.0,medellin,Efectivo,Andres
+101395,10/01/2025,Juan Perez,Tablet Samsung,Electronica,1,1140000.0, CALI ,Tarjeta,Sofia
+100111,20/07/2025, Laura Torres ,Mouse inalambrico,Accesorios,2,96900.0, CALI ,Efectivo,Daniel
+100043,06/04/2025,Camila Diaz,Mouse inalambrico,Accesorios,1,91100.0, BARRANQUILLA ,Tarjeta,Carlos
+100126,08/11/2025,Luis Hernandez,Tablet Samsung, ELECTRONICA ,5,1126300.0,Cartagena,PSE,Miguel
+100205,22/04/2025,Andres Ramirez,Memoria USB 64GB, ACCESORIOS ,2,39300.0,cartagena,PSE,Miguel
+100053,07/12/2025,Valentina Moreno,Monitor 22,electronica,6,646600.0,cali,PSE,Daniel
+100546,15/04/2025,Camila Diaz,Silla ergonomica,oficina,6,591600.0, CALI ,Tarjeta,Sofia
+100069,21/05/2025,Sofia Castro,Webcam,Electronica,5,202200.0, BARRANQUILLA ,Tarjeta,Andres
+101152,12/06/2025,Sofia Castro,Impresora HP,oficina,5,706700.0, BARRANQUILLA ,Tarjeta,Miguel
+101567,29/04/2025,Andres Ramirez,Mouse inalambrico,accesorios,3,91800.0,bucaramanga,PSE,Laura
+100184,23/12/2025,Juan Perez,Silla ergonomica,oficina,6,535300.0,Cali,Tarjeta,Laura
+100138,21/08/2025,Ana Martinez,Webcam,Electronica,3,197400.0,barranquilla,Transferencia,Miguel
+100900,30/08/2025,Luis Hernandez,Teclado mecanico,Accesorios ,2,173200.0,Medellin,Tarjeta,Miguel
+100797,27/05/2025,Miguel Vargas,Silla ergonomica,oficina,5,618500.0,Bucaramanga,PSE,Daniel
+100133,03/01/2025,Ana Martinez,Impresora HP,Oficina,3,743400.0, CALI ,Transferencia,Miguel
+100081,06/12/2025,Maria Gomez,Monitor 22, ELECTRONICA ,6,610200.0,Cartagena,Tarjeta,Andres
+101502,04/11/2025,Ana Martinez,Audifonos,accesorios,1,146700.0,bucaramanga,Efectivo,Andres
+101560,05/07/2025,Andres Ramirez,Memoria USB 64GB, ACCESORIOS ,3,38800.0,Barranquilla,Tarjeta,Sofia
+100542,11/03/2025,Carlos Rodriguez,Silla ergonomica,Oficina,7,588100.0, CALI ,Efectivo,Andres
+101615,09/01/2025,Andres Ramirez,Teclado mecanico, ACCESORIOS ,6,167200.0, BUCARAMANGA ,Efectivo,Laura
+100984,10/05/2025,Andres Ramirez,Teclado mecanico,Accesorios,5,176500.0,bogota,Transferencia,Carlos
+100166,01/03/2025,Ana Martinez,Tablet Samsung,electronica,1,1101400.0,Medellin,Tarjeta,Laura
+100249,20/02/2025,Valentina Moreno,Memoria USB 64GB,Accesorios,5,40500.0,medellin,PSE,Laura
+100447,21/02/2025,Maria Gomez,Teclado mecanico,accesorios,2,185400.0,barranquilla,Tarjeta,Sofia
+101164,05/10/2025,Miguel Vargas,Audifonos,accesorios,5,142800.0,Bogota,Efectivo,Carlos
+100859,11/01/2025,Miguel Vargas,Tablet Samsung,electronica,7,, BOGOTA ,PSE,Sofia
+101227,12/03/2025,Maria Gomez,Audifonos,Accesorios,4,141600.0, CALI ,Efectivo,Laura
+100098,12/09/2025,Andres Ramirez,Monitor 22,Electrónica,-4.0,675500.0, CALI ,Tarjeta,Daniel
+101999,07/03/2025,Maria Gomez,Memoria USB 64GB,accesorios,6,41100.0,Barranquilla,Efectivo,Miguel
+100738,13/11/2025,Valentina Moreno,Webcam,electronica,1,196100.0, BOGOTA ,Efectivo,Carlos
+101272,26/09/2025,Ana Martinez,Monitor 22,electronica,6,604700.0,barranquilla,Transferencia,Daniel
+100103,21/08/2025,Andres Ramirez,Teclado mecanico,Accesorios,7,169800.0,bogota,PSE,Sofia
+100435,21/12/2025,Daniel Rojas,Webcam,Electronica,2,225800.0,Bogotá,Transferencia,Miguel
+100075,11/11/2025,Maria Gomez,Impresora HP,Oficina,7,733200.0, CALI ,Tarjeta,Sofia
+101815,23/03/2025,Luis Hernandez,Mouse inalambrico, ACCESORIOS ,7,97600.0,Cartagena,Transferencia,Sofia
+101217,11/12/2025,Carlos Rodriguez,Silla ergonomica,Oficina,6,597000.0, BARRANQUILLA ,Tarjeta,Daniel
+100919,17/08/2025,Laura Torres,Webcam,Electronica,1,210300.0,Barranquilla,Transferencia,Andres
+101733,20/08/2025,Miguel Vargas,Tablet Samsung,Electrónica,2,1054800.0,bucaramanga,PSE,Carlos
+101692,06/06/2025,Maria Gomez,Tablet Samsung, ELECTRONICA ,6,1142600.0,Cartagena,Efectivo,Andres
+101640,23/01/2025,Laura Torres,Monitor 22,Electronica,1,697600.0,Medellin,Efectivo,Andres
+100763,27/10/2025,,Audifonos,accesorios,6,141300.0,bucaramanga,PSE,Andres
+100990,27/07/2025, Daniel Rojas ,Tablet Samsung,Electrónica,7,1127000.0,cali,Efectivo,Sofia
+100389,29/09/2025,Andres Ramirez,Mouse inalambrico, ACCESORIOS ,7,94600.0,barranquilla,Efectivo,Carlos
+100236,17/12/2025,Valentina Moreno,Teclado mecanico,Accesorios ,4,185800.0, BUCARAMANGA ,Transferencia,Sofia
+101526,01/02/2025,Ana Martinez,Laptop Lenovo,Electronica,3,2511400.0,medellin,Efectivo,Sofia
+100268,21/05/2025,Laura Torres,Impresora HP, OFICINA ,6,744300.0, BARRANQUILLA ,Transferencia,Carlos
+101203,26/10/2025,Ana Martinez,Impresora HP,Oficina,7,751600.0, CARTAGENA ,Efectivo,Sofia
+100118,28/01/2025,Laura Torres,Memoria USB 64GB,Accesorios ,7,43800.0,bogota,PSE,Miguel
+101626,21/09/2025,Sofia Castro,Audifonos,Accesorios ,5,135800.0,bogota,PSE,Daniel
+100674,22/08/2025,Luis Hernandez,Silla ergonomica,oficina,3,606900.0, BARRANQUILLA ,Efectivo,Laura
+100250,15/06/2025,Andres Ramirez,Silla ergonomica,Oficina,-1.0,610900.0,Bogota,Tarjeta,Andres
+101477,17/03/2025,Luis Hernandez,Impresora HP,Oficina,6,734800.0,Barranquilla,Tarjeta,Carlos
+100487,02/08/2025,Ana Martinez,Mouse inalambrico, ACCESORIOS ,3,101500.0,bucaramanga,Tarjeta,Andres
+100095,19/01/2025,Sofia Castro,Monitor 22,Electronica,6,681400.0,Bucaramanga,Tarjeta,Laura
+100034,14/04/2025, Juan Perez ,Audifonos,Accesorios ,1,147300.0,bucaramanga,Transferencia,Carlos
+101575,17/03/2025,Sofia Castro,Tablet Samsung, ELECTRONICA ,7,1145200.0,Bogota,Transferencia,Laura
+101689,20/04/2025,Miguel Vargas,Silla ergonomica,oficina,4,571100.0,Medellín,Transferencia,Carlos
+100449,13/04/2025,Juan Perez,Teclado mecanico,Accesorios,3,183300.0,Bogotá,Efectivo,Laura
+100717,05/10/2025,Miguel Vargas,Laptop Lenovo,Electronica,3,2355600.0,Cartagena,PSE,Daniel
+101281,30/01/2025,Daniel Rojas,Silla ergonomica,oficina,2,602700.0,medellin,PSE,Miguel
+101537,01/09/2025,Miguel Vargas,Impresora HP, OFICINA ,3,748800.0, CARTAGENA ,PSE,Daniel
+100001,10/10/2025,Laura Torres,Laptop Lenovo, ELECTRONICA ,5,2643400.0,barranquilla,Transferencia,Laura
+101393,15/06/2025,Daniel Rojas,Webcam, ELECTRONICA ,3,195700.0,barranquilla,PSE,Andres
+101102,09/12/2025,Andres Ramirez,Teclado mecanico,accesorios,2,190300.0, BOGOTA ,Tarjeta,Andres
+101109,20/08/2025,Carlos Rodriguez,Silla ergonomica,Oficina,4,618900.0,Bogotá,Tarjeta,Andres
+101849,02/12/2025,Daniel Rojas,Mouse inalambrico,Accesorios ,1,92000.0,Cartagena,Efectivo,Daniel
+100083,24/11/2025,Valentina Moreno,Webcam,electronica,6,202300.0,cartagena,Efectivo,Sofia
+101305,16/02/2025,Carlos Rodriguez,Monitor 22,Electronica,2,664300.0,Cali,Efectivo,Sofia
+100677,07/10/2025,Laura Torres,Silla ergonomica,Oficina,4,603200.0, BOGOTA ,PSE,Laura
+101469,13/11/2025,Carlos Rodriguez,Silla ergonomica,oficina,1,543700.0,Bogota,Tarjeta,Andres
+101047,06/06/2025,Carlos Rodriguez,Impresora HP, OFICINA ,4,702300.0,Medellín,PSE,Andres
+100771,17/10/2025,Sofia Castro,Laptop Lenovo,Electrónica,1,2420500.0,Medellín,Efectivo,Miguel
+101231,02/10/2025,Ana Martinez,Mouse inalambrico,Accesorios,4,96600.0, MEDELLIN ,Efectivo,Miguel
+101541,30/03/2025,Miguel Vargas,Webcam, ELECTRONICA ,3,212500.0, BOGOTA ,Transferencia,Miguel
+101600,13/08/2025,Ana Martinez,Memoria USB 64GB, ACCESORIOS ,1,44600.0,cartagena,PSE,Miguel
+101508,31/07/2025,Andres Ramirez,Mouse inalambrico, ACCESORIOS ,5,88300.0,Cali,Tarjeta,Sofia
+100405,02/07/2025,Sofia Castro,Impresora HP, OFICINA ,1,769300.0, BUCARAMANGA ,Efectivo,Daniel
+101750,28/12/2025,Daniel Rojas,Laptop Lenovo, ELECTRONICA ,1,2404500.0, BARRANQUILLA ,Efectivo,Sofia
+101315,10/04/2025,Ana Martinez, Impresora HP , OFICINA ,5,730900.0, CALI ,PSE,Daniel
+101357,05/11/2025,Daniel Rojas,Impresora HP, OFICINA ,2,711900.0,Bucaramanga,PSE,Laura
+100105,24/02/2025,Andres Ramirez,Monitor 22,Electronica,4,640000.0, BUCARAMANGA ,Efectivo,Carlos
+100689,31/01/2025,Luis Hernandez,Teclado mecanico, ACCESORIOS ,3,173000.0,Barranquilla,Tarjeta,Daniel
+101697,20/11/2025,Andres Ramirez,Memoria USB 64GB,Accesorios,5,39400.0,cartagena,Tarjeta,Miguel
+100827,20/10/2025,Camila Diaz,Audifonos,Accesorios ,6,139400.0,barranquilla,Transferencia,Sofia
+100063,07/11/2025,Juan Perez,Webcam,electronica,4,199300.0,Bucaramanga,Tarjeta,Laura
+100853,16/04/2025,Laura Torres,Teclado mecanico,Accesorios,1,185300.0,bucaramanga,Tarjeta,Miguel
+101659,28/07/2025,Juan Perez,Monitor 22,Electrónica,6,692200.0,cali,PSE,Andres
+100224,15/10/2025,Maria Gomez,Monitor 22,electronica,5,638900.0,Bucaramanga,Transferencia,Laura
+100146,03/04/2025,Andres Ramirez,Silla ergonomica,Oficina,2,612700.0,Medellín,PSE,Daniel
+101089,22/03/2025,Andres Ramirez,Laptop Lenovo,Electronica,7,2655500.0,Cartagena,PSE,Miguel
+100374,10/03/2025,Juan Perez,Tablet Samsung, ELECTRONICA ,4,1143100.0,Cartagena,Tarjeta,Miguel
+102000,14/02/2025,Maria Gomez,Memoria USB 64GB, ACCESORIOS ,6,41800.0, BUCARAMANGA ,PSE,Sofia
+101143,04/11/2025,Sofia Castro,Mouse inalambrico,Accesorios,5,96000.0,cali,Efectivo,Miguel
+101850,11/01/2025,Valentina Moreno,Laptop Lenovo, ELECTRONICA ,4,2325300.0, BUCARAMANGA ,Efectivo,Daniel
+101877,28/04/2025,Luis Hernandez,Laptop Lenovo, ELECTRONICA ,4,2645500.0, CARTAGENA ,Tarjeta,Carlos
+101621,15/05/2025,Ana Martinez,Monitor 22,electronica,2,684200.0,cartagena,Tarjeta,Sofia
+101287,25/10/2025,Valentina Moreno,Memoria USB 64GB,Accesorios,6,41800.0,Cartagena,PSE,Carlos
+100010,28/02/2025,Maria Gomez,Audifonos,accesorios,6,144500.0,Bogotá,PSE,Miguel
+100450,05/10/2025,Laura Torres,Silla ergonomica, OFICINA ,1,534900.0,Bogotá,Efectivo,Andres
+100709,23/09/2025,Daniel Rojas,Memoria USB 64GB,accesorios,2,39600.0, CALI ,Efectivo,Laura
+100256,03/03/2025,Ana Martinez,Tablet Samsung,Electrónica,4,1169200.0,barranquilla,Transferencia,Daniel
+100883,22/02/2025,Camila Diaz,Laptop Lenovo,Electronica,5,2358000.0,bucaramanga,Transferencia,Miguel
+100390,24/04/2025,Daniel Rojas,Silla ergonomica, OFICINA ,2,616000.0,Cartagena,Tarjeta,Andres
+100909,16/07/2025,Sofia Castro,Teclado mecanico,accesorios,1,167700.0,cartagena,Tarjeta,Andres
+100925,14/06/2025,Carlos Rodriguez,Silla ergonomica,Oficina,2,582200.0,Cali,Efectivo,Sofia
+101720,21/07/2025,Ana Martinez,Mouse inalambrico,Accesorios,6,94100.0,Barranquilla,Tarjeta,Andres
+101248,14/10/2025,Laura Torres,Webcam,Electrónica,3,215100.0,cali,PSE,Laura
+100461,10/11/2025,Laura Torres,Webcam,Electrónica,2,202600.0,medellin,PSE,Daniel
+101286,17/02/2025,Maria Gomez,Audifonos,Accesorios,7,134300.0,Cartagena,PSE,Daniel
+101722,12/09/2025, Daniel Rojas ,Webcam,electronica,5,211400.0,cali,Tarjeta,Laura
+101169,08/08/2025,Laura Torres,Memoria USB 64GB, ACCESORIOS ,3,41500.0,Cali,Tarjeta,Daniel
+100959,19/10/2025,Ana Martinez,Tablet Samsung, ELECTRONICA ,2,1156300.0, BOGOTA ,Tarjeta,Andres
+100502,20/04/2025,Daniel Rojas,Memoria USB 64GB, ACCESORIOS ,4,44800.0, CARTAGENA ,Efectivo,Carlos
+100740,07/12/2025,Daniel Rojas,Tablet Samsung,electronica,3,1161400.0,cali,Transferencia,Laura
+101874,31/07/2025,Carlos Rodriguez,Memoria USB 64GB,Accesorios,5,38700.0,Barranquilla,Efectivo,Daniel
+100869,24/10/2025,Daniel Rojas,Laptop Lenovo,Electrónica,4,2518800.0,Cartagena,PSE,Carlos
+100732,19/06/2025,Miguel Vargas, Audifonos , ACCESORIOS ,3,144900.0,cali,Transferencia,Andres
+100540,08/02/2025,Daniel Rojas,Webcam,Electrónica,1,216400.0, CALI ,Efectivo,Miguel
+101202,24/05/2025,Maria Gomez,Impresora HP,Oficina,6,703300.0,Barranquilla,PSE,Laura
+100698,25/07/2025,Juan Perez,Tablet Samsung, ELECTRONICA ,1,1148700.0,medellin,Tarjeta,Laura
+101568,14/07/2025,Juan Perez,Teclado mecanico,Accesorios ,3,178000.0,Barranquilla,Tarjeta,Andres
+101394,03/03/2025,Juan Perez,Laptop Lenovo,Electrónica,1,2484500.0,Bogota,Transferencia,Sofia
+101146,26/08/2025,Luis Hernandez,Audifonos, ACCESORIOS ,2,130200.0, BARRANQUILLA ,Efectivo,Laura
+101032,19/07/2025,Juan Perez,Teclado mecanico,Accesorios ,2,165600.0, MEDELLIN ,Efectivo,Carlos
+100373,13/10/2025,Camila Diaz,Monitor 22,Electrónica,2,673800.0, BUCARAMANGA ,Efectivo,Carlos
+100668,20/06/2025,Juan Perez,Impresora HP,oficina,2,748300.0,barranquilla,Efectivo,Miguel
+101545,19/09/2025,Daniel Rojas,Memoria USB 64GB,Accesorios ,6,42600.0, CARTAGENA ,PSE,Andres
+100358,25/07/2025,Camila Diaz,Memoria USB 64GB,accesorios,2,41500.0,Medellín,Transferencia,Laura
+100968,11/09/2025,Laura Torres,Laptop Lenovo,Electronica,5,2320800.0, BUCARAMANGA ,Tarjeta,Miguel
+100784,19/10/2025,Miguel Vargas,Mouse inalambrico,accesorios,4,94000.0,barranquilla,PSE,Carlos
+100736,22/06/2025,Maria Gomez,Laptop Lenovo,Electronica,5,2328600.0, BUCARAMANGA ,PSE,Daniel
+101036,29/12/2025,Ana Martinez,Monitor 22, ELECTRONICA ,5,614200.0, CARTAGENA ,PSE,Daniel
+100971,13/02/2025,Laura Torres,Impresora HP,Oficina,3,730200.0,medellin,Tarjeta,Miguel
+101544,17/12/2025,Daniel Rojas,Impresora HP,Oficina,3,751600.0, CARTAGENA ,PSE,Miguel
+101506,29/11/2025,Andres Ramirez,Audifonos,accesorios,7,140400.0, MEDELLIN ,PSE,Andres
+101543,09/04/2025,Miguel Vargas,Tablet Samsung, ELECTRONICA ,2,1099000.0,cali,Transferencia,Laura
+101367,30/04/2025,Camila Diaz,Webcam,electronica,6,217800.0,cartagena,PSE,Laura
+101510,15/10/2025,Sofia Castro,Mouse inalambrico,accesorios,3,98300.0,Cali,Tarjeta,Sofia
+101748,13/09/2025,Maria Gomez,Laptop Lenovo,electronica,1,2500000.0,Cartagena,Transferencia,
+101253,11/02/2025,Miguel Vargas,Tablet Samsung,Electrónica,3,1058200.0,Barranquilla,Transferencia,Andres
+101939,29/06/2025,Miguel Vargas,Teclado mecanico,accesorios,6,187200.0,cartagena,Transferencia,Andres
+101737,14/09/2025,Ana Martinez,Silla ergonomica,Oficina,5,585000.0,Cali,Efectivo,Carlos
+101237,06/02/2025,Carlos Rodriguez,Silla ergonomica,oficina,2,620200.0,,Tarjeta,Sofia
+100886,18/03/2025,Carlos Rodriguez,Impresora HP,Oficina,2,705300.0,Barranquilla,Efectivo,Laura
+100080,23/09/2025,Andres Ramirez,Impresora HP,oficina,6,754500.0,medellin,Tarjeta,Sofia
+101173,20/05/2025,Valentina Moreno,Audifonos,Accesorios,7,141700.0,Bucaramanga,Transferencia,Miguel
+100815,05/09/2025,Carlos Rodriguez,Teclado mecanico,Accesorios ,3,177700.0,Medellin,Tarjeta,Andres
+101302,16/08/2025, Sofia Castro ,Laptop Lenovo,Electrónica,6,2532600.0,Cali,Efectivo,Sofia
+100672,26/05/2025,Sofia Castro,Teclado mecanico,Accesorios,3,187000.0, MEDELLIN ,Tarjeta,Sofia
+101551,10/01/2025,Valentina Moreno,Tablet Samsung,electronica,5,1046600.0,Cartagena,PSE,Carlos
+100058,17/12/2025,Laura Torres,Tablet Samsung,Electrónica,1,1023700.0,Cali,Efectivo,Carlos
+100134,21/10/2025,Camila Diaz,Memoria USB 64GB,Accesorios,5,41800.0,Cartagena,Transferencia,Daniel
+101141,20/04/2025,Carlos Rodriguez,Monitor 22,electronica,7,620800.0,bogota,Efectivo,Andres
+100934,23/11/2025,Juan Perez,Monitor 22,Electrónica,1,619300.0, CARTAGENA ,PSE,Carlos
+101983,30/09/2025,Luis Hernandez,Memoria USB 64GB, ACCESORIOS ,4,43700.0,Bogotá,Tarjeta,Carlos
+100824,16/07/2025,Sofia Castro,Silla ergonomica,Oficina,1,547800.0,bogota,Tarjeta,Miguel
+101215,28/09/2025,Juan Perez,Webcam,Electrónica,3,220400.0, BARRANQUILLA ,PSE,Andres
+100505,22/09/2025,Daniel Rojas,Laptop Lenovo,electronica,6,"2,551,600",bucaramanga,Transferencia,Andres
+101798,19/03/2025,Carlos Rodriguez,Memoria USB 64GB,Accesorios,2,41700.0,barranquilla,Tarjeta,Andres
+100348,10/06/2025,Andres Ramirez,Silla ergonomica,oficina,7,617900.0,Cartagena,Efectivo,Andres
+100387,20/03/2025,Andres Ramirez,Teclado mecanico,Accesorios,4,188000.0,cartagena,Tarjeta,Miguel
+101025,08/02/2025,Camila Diaz,Webcam,Electrónica,1,222200.0,Medellín,Efectivo,Carlos
+100895,26/11/2025,Valentina Moreno,Audifonos, ACCESORIOS ,6,150000.0,Medellín,Transferencia,Miguel
+100829,18/12/2025,Carlos Rodriguez,Tablet Samsung, ELECTRONICA ,5,1136900.0,barranquilla,PSE,Sofia
+101918,15/08/2025,Valentina Moreno,Mouse inalambrico,accesorios,7,93600.0,bucaramanga,Tarjeta,Sofia
+100476,25/01/2025,Laura Torres,Webcam,Electrónica,6,221600.0, BUCARAMANGA ,Tarjeta,Andres
+101490,20/04/2025,Juan Perez,Teclado mecanico, ACCESORIOS ,5,193800.0,barranquilla, Efectivo ,Andres
+101465,12/11/2025,Andres Ramirez,Tablet Samsung, ELECTRONICA ,3,1056700.0,cartagena,Transferencia,Andres
+101935,06/05/2025,Laura Torres,Silla ergonomica,Oficina,3,572600.0,cali,Tarjeta,Sofia
+100653,01/09/2025,Laura Torres,Memoria USB 64GB,Accesorios,6,40800.0,cartagena,Tarjeta,Daniel
+100173,02/01/2025,Daniel Rojas,Audifonos,Accesorios ,2,142700.0,Medellín,Tarjeta,Daniel
+101150,02/11/2025,Camila Diaz,Webcam,electronica,5,221300.0, BARRANQUILLA ,Transferencia,Laura
+100039,07/07/2025,Ana Martinez,Silla ergonomica,oficina,7,620500.0,Bogotá,Tarjeta,Sofia
+100714,25/12/2025,Carlos Rodriguez,Monitor 22,Electrónica,1,634600.0,cartagena,PSE,Miguel
+100091,17/11/2025,Ana Martinez,Laptop Lenovo,Electronica,5,2634800.0,barranquilla,Tarjeta,Sofia
+101962,02/08/2025,Andres Ramirez,Tablet Samsung, ELECTRONICA ,7,1139000.0, BUCARAMANGA ,Transferencia,Laura
+101206,11/01/2025,Maria Gomez,Webcam, ELECTRONICA ,1,224500.0,cali,PSE,Daniel
+100876,28/05/2025,Luis Hernandez,Silla ergonomica,Oficina,4,542300.0,barranquilla,PSE,Laura
+101891,12/04/2025,Andres Ramirez,Mouse inalambrico,Accesorios,3,91100.0, BOGOTA ,PSE,Sofia
+101915,26/01/2025,Maria Gomez,Tablet Samsung, ELECTRONICA ,5,1123600.0, CARTAGENA ,Transferencia,Andres
+101094,07/02/2025,Sofia Castro,Memoria USB 64GB, ACCESORIOS ,3,41300.0, BARRANQUILLA , Transferencia ,Laura
+101156,01/10/2025,Camila Diaz,Mouse inalambrico, ACCESORIOS ,6,95700.0,Bogotá,Transferencia,Laura
+101381,12/01/2025,Miguel Vargas,Impresora HP,Oficina,-4.0,706400.0, CALI ,Transferencia,Daniel
+101984,06/09/2025,Ana Martinez,Mouse inalambrico,Accesorios,4,94500.0,Cartagena,Transferencia,Daniel
+100500,12/09/2025,Ana Martinez,Monitor 22,Electronica,2,663200.0, MEDELLIN ,Tarjeta,Andres
+100339,13/07/2025,Daniel Rojas,Mouse inalambrico,Accesorios ,2,99000.0,Bogotá,Transferencia,Daniel
+101189,22/09/2025,Miguel Vargas,Silla ergonomica,Oficina,6,595400.0,Cartagena,Tarjeta,
+100029,01/05/2025,Maria Gomez,Monitor 22,Electronica,5,608800.0,bogota,Transferencia,Miguel
+101218,05/02/2025,Sofia Castro,Teclado mecanico,Accesorios,4,182100.0,bucaramanga,PSE,Carlos
+101342,15/05/2025,Carlos Rodriguez,Memoria USB 64GB,Accesorios,7,44800.0,bogota,Transferencia,Laura
+101844,14/06/2025,Daniel Rojas,Laptop Lenovo,Electrónica,5,2466000.0,Cartagena,Tarjeta,Laura
+100946,17/06/2025,Miguel Vargas,Monitor 22,Electronica,4,686000.0,barranquilla,PSE,Carlos
+100170,11/03/2025,Ana Martinez,Webcam,electronica,2,194800.0,barranquilla,Tarjeta,Daniel
+101422,25/01/2025,Laura Torres,Silla ergonomica,oficina,6,607200.0,barranquilla,Tarjeta,Sofia
+101198,14/03/2025,Ana Martinez,Laptop Lenovo,electronica,2,2482200.0,bucaramanga,Tarjeta,Sofia
+101254,31/02/2025,Maria Gomez,Laptop Lenovo,Electronica,4,2456600.0,Cartagena,Transferencia,Miguel
+101643,23/03/2025,Ana Martinez,Audifonos,accesorios,7,129100.0,barranquilla,Tarjeta,Laura
+100913,28/11/2025,Maria Gomez,Mouse inalambrico,accesorios,5,98200.0,barranquilla,Transferencia,Sofia
+100492,21/09/2025,Ana Martinez,Monitor 22,electronica,7,645400.0, BUCARAMANGA ,Efectivo,Andres
+100954,26/11/2025,Ana Martinez,Memoria USB 64GB,Accesorios,5,39200.0,Barranquilla,Tarjeta,Carlos
+101098,17/11/2025,Andres Ramirez,Mouse inalambrico,Accesorios ,6,97000.0,Bogotá,Efectivo,Daniel
+101033,10/04/2025,Camila Diaz,Mouse inalambrico,Accesorios ,4,101400.0,bogota,Tarjeta,Miguel
+100588,29/12/2025,Ana Martinez,Webcam,electronica,5,222200.0,Bogota,PSE,Daniel
+100751,04/06/2025,Juan Perez,Webcam,Electrónica,5,224000.0,cali,Efectivo,Laura
+100658,11/07/2025,Miguel Vargas,Monitor 22,electronica,1,623800.0, BUCARAMANGA ,Tarjeta,Miguel
+100235,20/02/2025,Ana Martinez,Webcam,Electronica,2,215900.0,Bucaramanga,PSE,Miguel
+100733,27/06/2025,Camila Diaz, Teclado mecanico ,accesorios,1,187400.0,Bucaramanga,Efectivo,Daniel
+101313,19/06/2025,Daniel Rojas,Tablet Samsung,Electronica,2,1123800.0, BARRANQUILLA ,Transferencia,Sofia
+101652,07/12/2025,Miguel Vargas,Memoria USB 64GB, ACCESORIOS ,6,43000.0,cartagena,Transferencia,Carlos
+101157,04/03/2025,Laura Torres,Tablet Samsung,Electronica,3,1041900.0,Cali,Tarjeta,Daniel
+101489,06/05/2025,Maria Gomez,Webcam,Electronica,4,217500.0,cali,Transferencia,Daniel
+101442,26/09/2025,Juan Perez,Memoria USB 64GB, ACCESORIOS ,7,40400.0, CALI ,Efectivo,Carlos
+101647,30/07/2025,Sofia Castro,Webcam, ELECTRONICA ,7,200300.0, CARTAGENA ,PSE,Laura
+100935,13/08/2025,Miguel Vargas,Laptop Lenovo,Electrónica,1,2600400.0,Bogota,Tarjeta,Miguel
+101210,18/05/2025,Juan Perez,Monitor 22,Electrónica,6,683100.0,Cartagena,Efectivo,Daniel
+101066,06/12/2025,Carlos Rodriguez,Teclado mecanico, ACCESORIOS ,7,174700.0, BOGOTA ,PSE,Laura
+100109,23/06/2025,Carlos Rodriguez,Audifonos,Accesorios ,2,141600.0,Medellín,Transferencia,Sofia
+101562,19/03/2025,Juan Perez,Monitor 22, ELECTRONICA ,4,660400.0, BOGOTA ,Transferencia,Sofia
+100569,10/01/2025,Ana Martinez,Memoria USB 64GB, ACCESORIOS ,2,41800.0,bucaramanga,Tarjeta,Miguel
+101168,23/05/2025,Laura Torres,Laptop Lenovo,electronica,2,2621600.0, CARTAGENA ,Transferencia,Daniel
+101175,19/05/2025,Carlos Rodriguez,Monitor 22,Electronica,7,609700.0,Bogota,PSE,Sofia
+100891,09/03/2025,Laura Torres,Impresora HP, OFICINA ,1,680000.0, MEDELLIN ,Tarjeta,Laura
+100948,08/06/2025,Camila Diaz,Tablet Samsung,Electrónica,2,1155800.0, CARTAGENA ,Transferencia,Sofia
+101049,06/05/2025,Sofia Castro,Tablet Samsung, ELECTRONICA ,3,1101200.0,medellin,Tarjeta,Andres
+101369,14/06/2025,Juan Perez,Impresora HP,oficina,4,662900.0,bogota,PSE,Carlos
+101628,26/06/2025,Valentina Moreno,Laptop Lenovo,Electronica,3,2672100.0, CARTAGENA ,Transferencia,Andres
+101464,06/05/2025,Andres Ramirez,Monitor 22,electronica,4,624800.0,barranquilla,Tarjeta,Daniel
+100885,30/06/2025,Sofia Castro,Silla ergonomica,Oficina,7,541700.0,cali, Efectivo ,Carlos
+101694,13/12/2025,Ana Martinez,Webcam,Electrónica,6,203900.0, CARTAGENA ,Efectivo,Carlos
+100851,18/07/2025,Ana Martinez,Mouse inalambrico, ACCESORIOS ,3,92400.0, CARTAGENA ,PSE,Sofia
+100735,31/12/2025,,Tablet Samsung,electronica,1,1020300.0,bucaramanga,Tarjeta,Laura
+100718,20/06/2025,Luis Hernandez,Silla ergonomica,Oficina,2,593700.0,Medellín,Tarjeta,Andres
+100455,06/12/2025,Camila Diaz,Teclado mecanico,Accesorios,7,166800.0,medellin,Efectivo,Daniel
+100265,20/02/2025,Sofia Castro,Tablet Samsung,Electrónica,7,1091000.0,Bucaramanga,Efectivo,Laura
+100076,31/07/2025,Miguel Vargas,Webcam,Electronica,1,224600.0,barranquilla,PSE,Daniel
+101678,09/04/2025,Miguel Vargas,Impresora HP, OFICINA ,1,675300.0,Barranquilla,Efectivo,Daniel
+100445,05/11/2025,Andres Ramirez,Laptop Lenovo,Electrónica,6,2637100.0,Barranquilla,Efectivo,Miguel
+100396,15/09/2025,Juan Perez,Audifonos, ACCESORIOS ,3,139300.0,bogota,Efectivo,Miguel
+100177,26/04/2025,Juan Perez,Silla ergonomica,Oficina,6,536400.0,cartagena,Efectivo,Andres
+101043,23/09/2025,Laura Torres,Webcam,Electrónica,1,201400.0,Medellin,Transferencia,Miguel
+101829,12/09/2025,Maria Gomez,Tablet Samsung, ELECTRONICA ,2,1179100.0,Medellín,Transferencia,Carlos
+101419,15/11/2025,Sofia Castro,Monitor 22,Electrónica,3,676300.0,cali,Tarjeta,Laura
+101554,28/07/2025,Juan Perez, Laptop Lenovo ,Electrónica,1,2351200.0, BOGOTA ,PSE,Daniel
+101777,04/02/2025,Daniel Rojas,Teclado mecanico,accesorios,3,167200.0,barranquilla,Efectivo,
+100596,11/09/2025,Sofia Castro,Tablet Samsung, ELECTRONICA ,6,1072100.0,Cartagena,Transferencia,Daniel
+100062,21/10/2025,Camila Diaz,Silla ergonomica,Oficina,3,563100.0, CALI ,Transferencia,Daniel
+101297,02/05/2025,Sofia Castro,Tablet Samsung,electronica,3,1108700.0,bogota,Tarjeta,Daniel
+100873,17/03/2025,Andres Ramirez,Laptop Lenovo, ELECTRONICA ,3,2514600.0,cartagena,PSE,Carlos
+101967,04/08/2025,Valentina Moreno,Teclado mecanico, ACCESORIOS ,6,193700.0, BOGOTA ,Efectivo,Laura
+101904,21/07/2025,Miguel Vargas,Teclado mecanico, ACCESORIOS ,3,176200.0,bucaramanga,PSE,Andres
+100279,09/02/2025,Maria Gomez,Webcam, ELECTRONICA ,1,214000.0,medellin,Tarjeta,Laura
+100037,26/03/2025,Juan Perez,Memoria USB 64GB, ACCESORIOS ,2,42400.0, CALI ,Efectivo,Laura
+101711,02/08/2025,Ana Martinez,Teclado mecanico,Accesorios ,3,189500.0,Bogotá,Tarjeta,Laura
+100663,16/11/2025,Sofia Castro,Silla ergonomica, OFICINA ,2,559400.0,cartagena,Tarjeta,Miguel
+101830,17/07/2025,Ana Martinez,Teclado mecanico,Accesorios,2,192200.0,cali,PSE,Daniel
+101462,25/03/2025,Camila Diaz,Audifonos,Accesorios ,-5.0,138700.0, CARTAGENA ,Efectivo,Daniel
+100978,11/06/2025,Daniel Rojas,Monitor 22,Electrónica,6,614300.0,cartagena,Transferencia,Miguel
+101972,06/10/2025,Ana Martinez,Silla ergonomica,Oficina,4,614800.0, BARRANQUILLA ,Tarjeta,Miguel
+100739,08/06/2025,Miguel Vargas,Memoria USB 64GB,Accesorios,6,44000.0, CALI ,Transferencia,Laura
+100192,02/02/2025,Andres Ramirez,Impresora HP,oficina,6,746600.0,Cartagena,PSE,Sofia
+100920,15/02/2025,Valentina Moreno,Laptop Lenovo,Electronica,4,2642400.0,Cartagena,Tarjeta,Miguel
+100457,15/06/2025,Daniel Rojas,Laptop Lenovo,Electrónica,1,2429600.0,barranquilla,Efectivo,Carlos
+100676,21/04/2025,Daniel Rojas,Laptop Lenovo,Electronica,2,2554200.0,medellin,Tarjeta,Daniel
+100761,11/11/2025,Luis Hernandez,Teclado mecanico,Accesorios ,4,184600.0, BARRANQUILLA ,Efectivo,Andres
+101831,10/02/2025,Camila Diaz,Laptop Lenovo, ELECTRONICA ,7,2508000.0,cali,Transferencia,Miguel
+101622,18/08/2025,Juan Perez,Silla ergonomica,Oficina,7,597400.0, BARRANQUILLA ,Transferencia,Daniel
+100729,26/06/2025,Andres Ramirez,Monitor 22, ELECTRONICA ,3,631700.0, BUCARAMANGA ,Tarjeta,Sofia
+100413,07/11/2025,Camila Diaz,Audifonos,accesorios,3,133800.0,Cartagena,Efectivo,Andres
+101099,20/01/2025,Sofia Castro,Mouse inalambrico, ACCESORIOS ,2,102400.0, BUCARAMANGA ,Transferencia,Sofia
+100826,30/07/2025,Daniel Rojas,Memoria USB 64GB, ACCESORIOS ,6,44400.0,cartagena,Efectivo,Miguel
+101437,19/09/2025,Ana Martinez,Mouse inalambrico,Accesorios ,5,95900.0, MEDELLIN ,PSE,Andres
+100617,20/11/2025,Juan Perez,Teclado mecanico,Accesorios,2,187300.0,cali,Efectivo,Sofia
+100115,13/04/2025,Luis Hernandez,Laptop Lenovo, ELECTRONICA ,4,2369200.0, CARTAGENA ,Efectivo,Carlos
+100418,14/01/2025,Juan Perez,Teclado mecanico,accesorios,3,181400.0, CALI ,Tarjeta,Sofia
+101936,09/08/2025,Sofia Castro,Laptop Lenovo,Electronica,1,2440100.0,cartagena,Efectivo,Carlos
+100970,03/10/2025,Daniel Rojas,Teclado mecanico, ACCESORIOS ,4,184600.0,bucaramanga,PSE,Miguel
+100605,05/01/2025,Andres Ramirez,Audifonos,accesorios,3,140300.0, BUCARAMANGA ,PSE,Laura
+101944,09/11/2025,Miguel Vargas,Webcam, ELECTRONICA ,4,206700.0, CARTAGENA ,PSE,
+100090,08/07/2025,Andres Ramirez,Mouse inalambrico,Accesorios,7,99300.0,Barranquilla,Efectivo,Daniel
+100849,06/06/2025,Ana Martinez,Memoria USB 64GB,Accesorios,1,43200.0,Cartagena,PSE,Sofia
+101539,16/10/2025,Laura Torres,Monitor 22,electronica,5,650900.0,cali,Efectivo,Laura
+101943,22/08/2025,Juan Perez,Webcam,Electrónica,3,215400.0, CARTAGENA ,Tarjeta,Miguel
+100754,22/02/2025,Luis Hernandez, Audifonos ,Accesorios,2,131900.0, CARTAGENA ,Tarjeta,Daniel
+100499,23/01/2025,Luis Hernandez,Tablet Samsung,Electronica,4,1056800.0,cali,Efectivo,Laura
+101277,15/10/2025,Daniel Rojas,Tablet Samsung,Electronica,3,1131700.0, CALI ,Tarjeta,Carlos
+101326,27/02/2025, Carlos Rodriguez ,Audifonos, ACCESORIOS ,3,144400.0,bogota,Tarjeta,Miguel
+100012,31/10/2025,Valentina Moreno,Monitor 22,Electronica,2,598800.0,Cartagena,PSE,Sofia
+100397,06/04/2025,Maria Gomez,Webcam,electronica,3,201500.0, CARTAGENA ,PSE,Miguel
+100285,13/11/2025,Sofia Castro,Webcam,Electronica,1,205300.0,cartagena,Efectivo,Andres
+101067,24/06/2025,Daniel Rojas,Audifonos,Accesorios ,5,145800.0, CALI ,Efectivo,Carlos
+101192,01/06/2025,Daniel Rojas,Tablet Samsung,Electrónica,5,"1,025,600", BARRANQUILLA , PSE ,Daniel
+101767,01/06/2025,Ana Martinez,Laptop Lenovo,Electronica,7,2661700.0, BUCARAMANGA ,Transferencia,Miguel
+100691,04/09/2025,Ana Martinez,Laptop Lenovo,electronica,5,2558600.0,medellin,Tarjeta,Carlos
+101651,10/03/2025,Camila Diaz,Audifonos,Accesorios,5,132400.0, BOGOTA ,Transferencia,Daniel
+101901,11/08/2025,Sofia Castro,Mouse inalambrico,Accesorios,3,99500.0, CALI ,Transferencia,Laura
+100690,22/03/2025,Miguel Vargas,Memoria USB 64GB,Accesorios ,2,45100.0,cartagena,Efectivo,Sofia
+100852,13/08/2025,Valentina Moreno,Silla ergonomica,oficina,4,591200.0,Medellin,Transferencia,Andres
+100160,04/03/2025,Laura Torres,Monitor 22,electronica,4,608600.0, CALI ,Efectivo,Daniel
+100896,08/08/2025,Luis Hernandez,Silla ergonomica, OFICINA ,4,617600.0, CALI ,Tarjeta,Andres
+101595,26/08/2025,Luis Hernandez,Monitor 22, ELECTRONICA ,6,598600.0,medellin,Tarjeta,Daniel
+100258,24/03/2025,Daniel Rojas,Laptop Lenovo,Electronica,1,2474500.0,cartagena,Tarjeta,Carlos
+100336,14/07/2025,Luis Hernandez,Audifonos,accesorios,2,145500.0, BARRANQUILLA ,Efectivo,Laura
+101905,11/09/2025,Valentina Moreno,Tablet Samsung,electronica,2,1122500.0,Cartagena,PSE,Daniel
+101040,14/01/2025,Miguel Vargas,Monitor 22,Electronica,-1.0,611800.0,Barranquilla,PSE,Daniel
+100516,28/10/2025,Daniel Rojas,Webcam,Electronica,4,224100.0,Barranquilla,PSE,Carlos
+101349,27/06/2025,Carlos Rodriguez,Mouse inalambrico, ACCESORIOS ,6,91800.0,Cali,Tarjeta,Andres
+101016,20/08/2025,Andres Ramirez,Laptop Lenovo,electronica,4,2530400.0,bogota,Tarjeta,Daniel
+100769,09/12/2025,Daniel Rojas,Teclado mecanico, ACCESORIOS ,2,166200.0,Barranquilla,PSE,Laura
+101790,21/05/2025,Valentina Moreno,Mouse inalambrico,Accesorios,6,101200.0,,PSE,Daniel
+100762,09/05/2025,Daniel Rojas,Monitor 22,Electrónica,4,607000.0,bucaramanga,Transferencia,Daniel
+101247,07/08/2025,Laura Torres,Audifonos,accesorios,4,144700.0,cali,Tarjeta,Andres
+101204,13/09/2025,Luis Hernandez,Monitor 22,Electronica,6,646700.0, BARRANQUILLA ,Tarjeta,Daniel
+101487,20/11/2025,Andres Ramirez,Tablet Samsung,Electrónica,3,1095700.0, CALI ,Efectivo,Miguel
+100284,21/06/2025,Carlos Rodriguez,Impresora HP, OFICINA ,1,699400.0,Bogotá,PSE,Carlos
+100522,01/01/2025,Miguel Vargas,Webcam, ELECTRONICA ,1,222200.0, BUCARAMANGA ,Tarjeta,Carlos
+100023,18/12/2025,Daniel Rojas,Mouse inalambrico,Accesorios,3,98000.0,Medellin,Efectivo,Miguel
+100357,05/09/2025,Valentina Moreno,Teclado mecanico,accesorios,7,172400.0, BUCARAMANGA ,Efectivo,Andres
+101278,08/12/2025,Juan Perez,Monitor 22, ELECTRONICA ,7,698700.0,Bucaramanga,Tarjeta,Carlos
+101313,19/06/2025,Daniel Rojas,Tablet Samsung, ELECTRONICA ,2,1123800.0, BARRANQUILLA ,Transferencia,Sofia
+101704,23/06/2025,Valentina Moreno,Memoria USB 64GB,Accesorios ,2,41700.0, CARTAGENA ,Efectivo,Andres
+100341,23/04/2025,Maria Gomez,Teclado mecanico,accesorios,3,181400.0, CARTAGENA ,Transferencia,Carlos
+100432,12/11/2025,Maria Gomez,Laptop Lenovo,electronica,2,2482000.0,Medellín,Tarjeta,Laura
+100474,09/08/2025,Ana Martinez,Laptop Lenovo,Electrónica,1,2380800.0,cartagena,Transferencia,Daniel
+100218,21/12/2025,Sofia Castro,Audifonos,Accesorios,3,140700.0, BOGOTA ,PSE,Daniel
+100912,10/06/2025,Laura Torres,Memoria USB 64GB,Accesorios ,3,43100.0,cali,Efectivo,Laura
+101228,20/03/2025,Juan Perez,Teclado mecanico,accesorios,4,185000.0, BOGOTA ,PSE,Daniel
+101616,14/05/2025,Ana Martinez,Silla ergonomica, OFICINA ,7,566800.0, BUCARAMANGA ,Transferencia,Daniel
+101012,22/03/2025,Carlos Rodriguez,Teclado mecanico,accesorios,1,185300.0,Barranquilla,Efectivo,Miguel
+101975,10/01/2025,Laura Torres,Monitor 22,electronica,2,613900.0,cartagena,Tarjeta,Laura
+100094,06/01/2025,Daniel Rojas,Monitor 22,electronica,7,666300.0,Barranquilla,Tarjeta,Carlos
+101009,01/09/2025,Daniel Rojas,Laptop Lenovo,Electrónica,3,2356600.0, BARRANQUILLA ,Efectivo,Daniel
+101071,06/01/2025,Carlos Rodriguez,Laptop Lenovo,Electrónica,2,2500200.0, BUCARAMANGA ,Transferencia,Daniel
+101093,29/04/2025,Valentina Moreno,Tablet Samsung,Electronica,1,1143800.0, BARRANQUILLA ,Transferencia,Sofia
+101605,11/04/2025,Carlos Rodriguez,Memoria USB 64GB,accesorios,2,40100.0,Medellin, Tarjeta ,Carlos
+101309,06/04/2025,Maria Gomez,Mouse inalambrico, ACCESORIOS ,4,100200.0, BUCARAMANGA ,Tarjeta,Carlos
+100697,05/02/2025,Juan Perez,Impresora HP,Oficina,5,745500.0,Cali,PSE,Sofia
+101816,25/11/2025,Daniel Rojas,Memoria USB 64GB, ACCESORIOS ,2,41300.0,bucaramanga,Transferencia,Miguel
+100997,16/10/2025,Carlos Rodriguez,Tablet Samsung,Electrónica,5,1164100.0, CALI ,Efectivo,Laura
+101459,09/05/2025,Maria Gomez,Audifonos,Accesorios,1,150000.0,cali,Efectivo,Daniel
+100154,03/07/2025,Luis Hernandez,Webcam, ELECTRONICA ,4,202800.0, BUCARAMANGA ,Efectivo,Laura
+101100,18/01/2025,Valentina Moreno,Tablet Samsung,Electronica,5,1149800.0, CALI ,Transferencia,Miguel
+101740,03/12/2025,Luis Hernandez,Teclado mecanico,Accesorios,6,169800.0,cartagena,Transferencia,Laura
+100980,20/07/2025,Luis Hernandez,Impresora HP, OFICINA ,7,705700.0, BUCARAMANGA ,PSE,Carlos
+100790,25/08/2025,Maria Gomez,Tablet Samsung,electronica,4,1072600.0,cali,Efectivo,Laura
+100581,20/11/2025,Valentina Moreno,Mouse inalambrico, ACCESORIOS ,7,94900.0, BOGOTA ,PSE,Carlos
+101471,15/02/2025,Luis Hernandez,Webcam,Electrónica,3,221800.0,bucaramanga,Tarjeta,Carlos
+100704,29/01/2025,Carlos Rodriguez,Webcam,Electronica,5,216400.0,barranquilla,Tarjeta,Laura
+101213,07/12/2025,Andres Ramirez,Memoria USB 64GB,Accesorios,5,39800.0, BARRANQUILLA ,Transferencia,Andres
+101296,06/05/2025,Luis Hernandez,Teclado mecanico,accesorios,4,188400.0,cartagena,PSE,Laura
+101687,31/12/2025,Sofia Castro,Silla ergonomica,Oficina,6,574400.0,Barranquilla,Efectivo,Sofia
+101261,13/08/2025,Daniel Rojas,Memoria USB 64GB,accesorios,5,41100.0,cali,Transferencia,Laura
+100488,20/05/2025,Luis Hernandez,Impresora HP,Oficina,6,669200.0,Cali,Tarjeta,Miguel
+100560,12/05/2025,Daniel Rojas,Tablet Samsung, ELECTRONICA ,2,1051900.0,cali,PSE,Laura
+101142,22/12/2025,Carlos Rodriguez,Tablet Samsung, ELECTRONICA ,4,1021700.0,barranquilla,PSE,Laura
+101120,15/05/2025,Andres Ramirez,Monitor 22,Electrónica,7,617800.0,Bucaramanga,PSE,Miguel
+100802,09/10/2025,Carlos Rodriguez,Memoria USB 64GB, ACCESORIOS ,1,39600.0, BOGOTA ,Transferencia,Laura
+100513,09/06/2025, Ana Martinez ,Tablet Samsung,electronica,1,1103800.0, CALI ,Efectivo,Laura
+100634,20/09/2025,Ana Martinez,Webcam,Electronica,3,206000.0, MEDELLIN ,Efectivo,Miguel
+101498,01/12/2025,Luis Hernandez,Laptop Lenovo,Electronica,5,2617000.0, BOGOTA ,Efectivo,Sofia
+101811,02/08/2025,Ana Martinez,Silla ergonomica, OFICINA ,7,552800.0,Barranquilla,PSE,Daniel
+101565,20/11/2025,Camila Diaz,Teclado mecanico,Accesorios ,2,184600.0, BARRANQUILLA ,Tarjeta,Andres
+101151,18/01/2025,Carlos Rodriguez,Tablet Samsung,electronica,2,1012800.0,Barranquilla,Transferencia,Daniel
+100791,19/10/2025,Laura Torres,Laptop Lenovo,Electrónica,7,2670300.0,Cali,Transferencia,Andres
+100117,26/02/2025,Sofia Castro,Webcam,electronica,2,197200.0,cali,Efectivo,Sofia
+100741,11/12/2025,Ana Martinez,Laptop Lenovo, ELECTRONICA ,4,2310500.0, BARRANQUILLA ,Tarjeta,Andres
+101712,17/12/2025,Camila Diaz,Impresora HP,oficina,2,723300.0,Cali,PSE,Sofia
+101082,29/11/2025,Luis Hernandez,Silla ergonomica,Oficina,1,560800.0, BOGOTA ,Tarjeta,Andres
+100831,22/12/2025,Ana Martinez,Webcam,electronica,2,217600.0,bucaramanga,PSE,Miguel
+100120,04/10/2025,Miguel Vargas,Teclado mecanico,Accesorios,4,170300.0, BARRANQUILLA ,Efectivo,Daniel
+100657,24/02/2025,Daniel Rojas,Monitor 22,Electronica,4,651900.0,Bogotá,Efectivo,Miguel
+101933,17/10/2025,Laura Torres,Monitor 22, ELECTRONICA ,5,613600.0,Medellin,Efectivo,Sofia
+100636,14/03/2025,Camila Diaz,Audifonos,accesorios,6,139100.0, MEDELLIN ,Transferencia,Sofia
+100370,15/10/2025,Maria Gomez,Monitor 22, ELECTRONICA ,5,"679,400",bogota,Efectivo,Daniel
+100269,08/08/2025,,Memoria USB 64GB,accesorios,3,40400.0, BOGOTA ,Efectivo,Laura
+100656,08/01/2025,Camila Diaz,Webcam,electronica,7,222600.0,barranquilla,Tarjeta,Miguel
+100936,16/07/2025,Valentina Moreno,Laptop Lenovo,Electrónica,4,2381000.0,Cartagena,Tarjeta,Andres
+100823,06/06/2025,Daniel Rojas,Laptop Lenovo,Electronica,6,2397600.0,Medellin,Transferencia,Daniel
+100867,27/05/2025,Maria Gomez,Laptop Lenovo,Electronica,7,,Medellín,Tarjeta,Miguel
+100047,05/09/2025,Maria Gomez,Laptop Lenovo,electronica,7,2502500.0,Bucaramanga,Transferencia,Miguel
+101374,29/12/2025,Camila Diaz,Mouse inalambrico,Accesorios,4,88000.0,Cali,Efectivo,Miguel
+101730,15/03/2025,Daniel Rojas,Webcam,electronica,3,210200.0,Bogotá,Efectivo,Andres
+100992,24/09/2025,Luis Hernandez,Tablet Samsung,electronica,3,1085000.0,Bogota,Tarjeta,Daniel
+100877,11/03/2025,Sofia Castro,Tablet Samsung,electronica,3,1043300.0,bogota,PSE,Laura
+100774,18/04/2025,Luis Hernandez,Memoria USB 64GB,Accesorios ,4,41600.0,cartagena,Tarjeta,Daniel
+101220,10/10/2025,Sofia Castro,Memoria USB 64GB,accesorios,7,39600.0,medellin,Transferencia,Miguel
+101697,20/11/2025,Andres Ramirez,Memoria USB 64GB,Accesorios ,5,39400.0, CARTAGENA ,Tarjeta,Miguel
+100005,30/10/2025,Sofia Castro,Tablet Samsung,Electrónica,2,1145400.0, CARTAGENA ,Efectivo,Carlos
+101004,04/08/2025,Sofia Castro,Monitor 22, ELECTRONICA ,1,629200.0,Medellin,PSE,Laura
+101746,29/11/2025,Valentina Moreno,Impresora HP, OFICINA ,4,692500.0, CARTAGENA ,Efectivo,Laura
+100264,01/03/2025,Juan Perez,Monitor 22,Electronica,2,683600.0, MEDELLIN ,Transferencia,Daniel
+101589,04/05/2025,Valentina Moreno,Monitor 22,Electrónica,3,673700.0,Bogota,Transferencia,Laura
+101854,29/05/2025,Carlos Rodriguez,Audifonos,accesorios,6,132500.0, CALI ,Efectivo,Miguel
+100444,01/06/2025,Maria Gomez,Laptop Lenovo, ELECTRONICA ,4,2601500.0,Bogota,Transferencia,Andres
+101003,28/04/2025,Sofia Castro,Monitor 22,Electrónica,6,651600.0,bucaramanga,PSE,Daniel
+101078,13/02/2025,Miguel Vargas,Monitor 22, ELECTRONICA ,5,612200.0, CARTAGENA ,Tarjeta,Laura
+100838,23/03/2025,Ana Martinez,Impresora HP, OFICINA ,3,738700.0,Cali,Transferencia,Daniel
+101814,06/04/2025,Andres Ramirez,Teclado mecanico,Accesorios,3,176900.0,Cali,Tarjeta,Laura
+100305,10/03/2025,Luis Hernandez,Impresora HP, OFICINA ,4,673600.0, CALI ,PSE,Laura
+101366,19/06/2025,Miguel Vargas,Laptop Lenovo, ELECTRONICA ,5,2544800.0,Cali,Efectivo,Miguel
+101577,02/11/2025,Valentina Moreno,Impresora HP,oficina,4,740300.0,barranquilla,Efectivo,Sofia
+100314,16/02/2025,Maria Gomez, Tablet Samsung ,Electronica,5,1158100.0, BUCARAMANGA ,Transferencia,Daniel
+100150,13/02/2025,Daniel Rojas,Monitor 22,Electrónica,5,701700.0,cartagena,Transferencia,Sofia
+101149,14/05/2025,Miguel Vargas,Impresora HP, OFICINA ,3,676700.0,bucaramanga,Efectivo,Sofia
+101214,18/02/2025,Sofia Castro,Monitor 22,Electrónica,1,669300.0,barranquilla,Tarjeta,Carlos
+100575,13/03/2025,Juan Perez,Webcam,electronica,3,208200.0, BUCARAMANGA ,Efectivo,Laura
+100051,04/12/2025,Juan Perez,Memoria USB 64GB,Accesorios,4,42400.0,barranquilla,Transferencia,Daniel
+101572,03/02/2025,Sofia Castro,Webcam,electronica,5,200500.0,Bogota,Efectivo,Sofia
+100727,06/10/2025,Camila Diaz,Memoria USB 64GB,Accesorios ,3,39600.0,bucaramanga,PSE,Laura
+100834,31/07/2025,Miguel Vargas,Mouse inalambrico,Accesorios,2,88700.0,Cali,PSE,Andres
+101378,10/08/2025,Camila Diaz,Webcam,Electrónica,2,208700.0, BUCARAMANGA ,Tarjeta,Sofia
+101116,28/06/2025,Sofia Castro,Audifonos,Accesorios ,5,138600.0,bucaramanga, Efectivo ,Daniel
+101167,15/03/2025,Maria Gomez,Audifonos,accesorios,4,147200.0,Barranquilla,Efectivo,Sofia
+100471,05/12/2025,Ana Martinez,Laptop Lenovo,Electrónica,5,2315800.0,bucaramanga,Tarjeta,Miguel
+100972,14/01/2025,Luis Hernandez,Audifonos, ACCESORIOS ,2,131500.0, CALI ,Tarjeta,Carlos
+100654,28/08/2025,Daniel Rojas,Teclado mecanico, ACCESORIOS ,1,194000.0,bogota,Tarjeta,Miguel
+100400,26/12/2025,Luis Hernandez,Teclado mecanico,Accesorios,4,173900.0,Cali,Efectivo,Sofia
+100512,27/12/2025,Carlos Rodriguez,Webcam,Electronica,7,218600.0,Medellín,Tarjeta,Andres
+100321,28/03/2025,Juan Perez,Laptop Lenovo,Electronica,4,2361400.0,Bucaramanga,Tarjeta,Carlos
+100020,09/10/2025,Miguel Vargas,Laptop Lenovo,Electronica,6,2484800.0,Barranquilla,PSE,Sofia
+100685,11/08/2025,Ana Martinez,Laptop Lenovo, ELECTRONICA ,6,2388800.0,Bogotá,Tarjeta,Laura
+100036,31/02/2025,Ana Martinez,Silla ergonomica,oficina,6,604900.0,Barranquilla,Transferencia,Daniel
+100903,20/10/2025,Camila Diaz,Audifonos, ACCESORIOS ,4,144600.0, CARTAGENA ,Tarjeta,Andres
+101802,02/07/2025,Camila Diaz,Silla ergonomica,Oficina,1,557700.0,Bucaramanga,Tarjeta,Sofia
+100828,04/09/2025,Miguel Vargas,Impresora HP, OFICINA ,6,712100.0,cartagena,PSE,Miguel
+101820,21/12/2025,Laura Torres,Memoria USB 64GB,Accesorios,3,41400.0,cali,Efectivo,Miguel
+100408,07/07/2025,Laura Torres,Memoria USB 64GB,Accesorios,4,39900.0,Bogotá,Tarjeta,Carlos
+100921,23/05/2025,Andres Ramirez,Silla ergonomica, OFICINA ,1,536700.0,Barranquilla,Efectivo,Sofia
+100538,23/12/2025,Daniel Rojas,Teclado mecanico,Accesorios,4,167500.0,Bucaramanga,PSE,Carlos
+100759,18/02/2025,Andres Ramirez,Memoria USB 64GB,Accesorios,4,39000.0, MEDELLIN ,Efectivo,
+101930,20/05/2025,Ana Martinez,Monitor 22,electronica,5,678800.0,bucaramanga,Efectivo,Laura
+101063,28/08/2025,Ana Martinez,Webcam,electronica,4,226700.0,Bucaramanga,PSE,Laura
+101200,23/04/2025,Luis Hernandez,Audifonos,Accesorios ,3,136100.0,cartagena,Tarjeta,Carlos
+100246,19/02/2025,Miguel Vargas,Webcam,Electrónica,6,197800.0,Cartagena,Transferencia,Carlos
+101417,22/12/2025,Miguel Vargas,Mouse inalambrico,accesorios,3,91700.0, CALI ,Tarjeta,Andres
+101128,25/03/2025,Sofia Castro,Mouse inalambrico, ACCESORIOS ,4,95100.0,bucaramanga,Transferencia,Laura
+100785,02/11/2025,Laura Torres,Mouse inalambrico,Accesorios ,7,88100.0,Bucaramanga,Tarjeta,Carlos
+101765,20/03/2025,Sofia Castro,Laptop Lenovo,Electrónica,1,2367100.0, CARTAGENA ,Efectivo,Carlos
+100490,26/05/2025,Ana Martinez,Monitor 22, ELECTRONICA ,7,691100.0,Bogotá,Efectivo,Laura
+100155,29/04/2025,Daniel Rojas,Impresora HP,oficina,7,723400.0,Bucaramanga,Transferencia,Laura
+100962,22/11/2025,Juan Perez,Teclado mecanico,Accesorios ,4,167300.0,cartagena,Efectivo,Daniel
+100854,09/06/2025,Daniel Rojas,Webcam,Electronica,2,216100.0,cali,Transferencia,Sofia
+101312,17/03/2025,Miguel Vargas,Laptop Lenovo,Electrónica,6,2310900.0,barranquilla,PSE,Miguel
+100626,02/06/2025,Laura Torres,Silla ergonomica,oficina,1,536200.0,cali,Transferencia,Laura
+100686,21/04/2025,Andres Ramirez,Silla ergonomica, OFICINA ,6,604200.0,Bogotá,PSE,Laura
+101581,16/12/2025,Sofia Castro,Memoria USB 64GB,Accesorios ,4,43200.0, BARRANQUILLA ,Transferencia,Miguel
+100570,13/08/2025,Carlos Rodriguez,Silla ergonomica,Oficina,5,602900.0, CALI ,Transferencia,Sofia
+101934,26/03/2025,Carlos Rodriguez,Monitor 22,electronica,1,, CALI ,Efectivo,Laura
+100018,08/06/2025,Andres Ramirez,Teclado mecanico,accesorios,5,181600.0, CARTAGENA ,PSE,Sofia
+100128,01/05/2025,Miguel Vargas,Tablet Samsung, ELECTRONICA ,4,1147300.0,bucaramanga,Efectivo,Sofia
+101347,28/07/2025,Valentina Moreno,Silla ergonomica,oficina,2,615900.0,cartagena,Transferencia,Daniel
+101280,24/03/2025,Laura Torres,Silla ergonomica,oficina,2,579400.0,bogota,Tarjeta,Carlos
+101994,08/10/2025,Daniel Rojas,Memoria USB 64GB,Accesorios,4,44500.0,Medellín, PSE ,Miguel
+100928,20/04/2025,Miguel Vargas,Webcam, ELECTRONICA ,7,203100.0,cartagena,Tarjeta,Sofia
+100981,16/05/2025,Juan Perez,Audifonos, ACCESORIOS ,5,145400.0,bogota,Tarjeta,Sofia
+101990,03/01/2025,Carlos Rodriguez,Teclado mecanico,accesorios,4,175100.0,bucaramanga,Transferencia,Andres
+100191,21/06/2025,Miguel Vargas,Mouse inalambrico,Accesorios ,7,100800.0,,Efectivo,Andres
+101140,24/08/2025,Valentina Moreno,Laptop Lenovo,electronica,4,2385500.0, BUCARAMANGA ,Transferencia,Daniel
+100993,05/03/2025,Maria Gomez,Silla ergonomica,Oficina,7,549000.0,Medellin,Transferencia,Daniel
+101981,15/05/2025,Andres Ramirez,Tablet Samsung,Electrónica,2,1121200.0, CARTAGENA ,Efectivo,Miguel
+101677,25/08/2025,Camila Diaz,Teclado mecanico, ACCESORIOS ,2,181500.0, BUCARAMANGA ,Efectivo,Andres
+100607,19/02/2025,Luis Hernandez,Mouse inalambrico,Accesorios,2,101000.0,Bucaramanga,Tarjeta,Miguel
+100181,02/01/2025,Juan Perez,Teclado mecanico,Accesorios ,7,194200.0,Cali,Transferencia,Andres
+100302,25/01/2025,Andres Ramirez,Tablet Samsung, ELECTRONICA ,1,1103600.0, MEDELLIN ,Efectivo,Miguel
+100497,04/02/2025,Camila Diaz,Audifonos,accesorios,6,145600.0,medellin,PSE,Andres
+101717,21/01/2025,Luis Hernandez,Teclado mecanico,Accesorios ,4,190300.0, BUCARAMANGA ,Efectivo,Daniel
+101731,19/12/2025,Miguel Vargas,Tablet Samsung,electronica,4,1161000.0,Cartagena,Transferencia,Daniel
+101682,25/12/2025,Sofia Castro,Teclado mecanico,Accesorios,7,166700.0,cali,Tarjeta,Daniel
+101658,17/08/2025,Luis Hernandez,Webcam,Electronica,6,197000.0, CALI ,Transferencia,Andres
+100518,14/02/2025,Laura Torres,Teclado mecanico,accesorios,2,182100.0,Medellin,PSE,Sofia
+101733,20/08/2025,Miguel Vargas,Tablet Samsung,Electronica,2,1054800.0,bucaramanga,PSE,Carlos
+101070,17/03/2025,Luis Hernandez,Impresora HP, OFICINA ,5,720900.0, BUCARAMANGA ,Transferencia,Andres
+100477,07/10/2025,Valentina Moreno,Monitor 22,Electrónica,5,630100.0, BARRANQUILLA ,PSE,Andres
+100158,02/08/2025,Daniel Rojas,Webcam,electronica,6,207900.0,medellin,PSE,Daniel
+101244,30/11/2025,Miguel Vargas,Laptop Lenovo,Electronica,4,2553400.0, BUCARAMANGA ,Tarjeta,Andres
+101196,01/03/2025,Carlos Rodriguez,Webcam,Electrónica,2,221100.0,Bogotá,PSE,Miguel
+100017,08/11/2025,Carlos Rodriguez,Memoria USB 64GB, ACCESORIOS ,1,39000.0,bucaramanga,Efectivo,Daniel
+101536,22/10/2025,Laura Torres,Tablet Samsung,Electrónica,7,1077200.0,cartagena,Tarjeta,Sofia
+101073,31/05/2025,Luis Hernandez,Memoria USB 64GB,accesorios,3,39800.0,Bucaramanga,Efectivo,Daniel
+101997,22/08/2025,Valentina Moreno,Mouse inalambrico, ACCESORIOS ,7,96500.0,bucaramanga,Transferencia,Sofia
+100547,06/02/2025,Ana Martinez,Webcam,Electronica,1,210900.0,Bucaramanga,PSE,Sofia
+101540,05/05/2025,Maria Gomez,Monitor 22,Electronica,2,692900.0,Bogotá,Tarjeta,Daniel
+100659,20/12/2025,Maria Gomez,Silla ergonomica,oficina,7,588600.0,Barranquilla,Efectivo,Daniel
+101645,31/12/2025,Valentina Moreno,Silla ergonomica,oficina,2,583500.0,Medellín,Efectivo,Laura
+101020,27/01/2025,Juan Perez,Webcam,Electronica,4,223900.0,cali,Tarjeta,Daniel
+101683,23/12/2025,Sofia Castro,Audifonos, ACCESORIOS ,1,150100.0,Cali,Tarjeta,Laura
+101505,27/10/2025,Luis Hernandez,Audifonos,Accesorios,2,136600.0,Barranquilla,Transferencia,Daniel
+100960,11/06/2025,Juan Perez,Silla ergonomica,Oficina,7,606700.0, BUCARAMANGA ,PSE,Andres
+101907,05/04/2025,Sofia Castro,Silla ergonomica,oficina,2,548200.0,medellin,Transferencia,Carlos
+100284,21/06/2025,Carlos Rodriguez,Impresora HP,oficina,1,699400.0, BOGOTA ,PSE,Carlos
+100798,11/02/2025,Luis Hernandez,Mouse inalambrico, ACCESORIOS ,4,99200.0, BOGOTA ,Efectivo,Miguel
+101646,30/09/2025,Valentina Moreno,Mouse inalambrico,Accesorios ,4,95600.0,barranquilla,Tarjeta,Daniel
+100226,13/08/2025,Andres Ramirez,Audifonos,Accesorios ,7,136500.0, BOGOTA ,Tarjeta,Miguel
+100027,20/09/2025,Laura Torres,Audifonos,accesorios,5,142900.0,barranquilla,Transferencia,Carlos
+101794,06/04/2025,Carlos Rodriguez,Monitor 22,Electronica,7,642100.0, CALI ,PSE,Laura
+100438,08/03/2025,Miguel Vargas,Webcam,Electronica,6,209100.0,cali,Transferencia,Laura
+101974,06/05/2025,Ana Martinez,Monitor 22, ELECTRONICA ,4,673100.0,Bucaramanga,PSE,Sofia
+101389,09/12/2025,Camila Diaz,Teclado mecanico,Accesorios,5,183300.0,bogota,Efectivo,Laura
+100230,24/02/2025,Miguel Vargas,Impresora HP,oficina,6,721000.0,Bucaramanga,Efectivo,Andres
+100038,17/06/2025,Carlos Rodriguez,Tablet Samsung, ELECTRONICA ,6,1067800.0, BUCARAMANGA ,Transferencia,Laura
+100750,12/07/2025,Juan Perez,Tablet Samsung, ELECTRONICA ,1,1162500.0,Barranquilla,Efectivo,Sofia
+101046,17/11/2025,Daniel Rojas,Mouse inalambrico,Accesorios,3,89400.0,Bogota,PSE,Carlos
+101399,05/12/2025,Daniel Rojas,Memoria USB 64GB,Accesorios ,6,45300.0,Cali,Tarjeta,Carlos
+100470,29/10/2025,Laura Torres,Impresora HP,oficina,4,682900.0, CALI ,Efectivo,Carlos
+101714,04/05/2025,Luis Hernandez,Mouse inalambrico,accesorios,5,94000.0,Cartagena,Transferencia,Andres
+101993,15/05/2025,Carlos Rodriguez,Silla ergonomica,oficina,2,580500.0, MEDELLIN ,Efectivo,Miguel
+100688,06/03/2025,Maria Gomez,Memoria USB 64GB,Accesorios,6,45100.0,Medellin,PSE,Carlos
+101867,04/10/2025,Camila Diaz,Webcam,Electronica,7,219900.0, MEDELLIN ,Transferencia,Sofia
+100640,13/02/2025,Ana Martinez,Teclado mecanico, ACCESORIOS ,2,177200.0,cali,Transferencia,Carlos
+101742,09/06/2025,Ana Martinez,Silla ergonomica, OFICINA ,3,557800.0,cartagena,Efectivo,Miguel
+101219,01/01/2025,Luis Hernandez,Laptop Lenovo, ELECTRONICA ,3,2446500.0, BARRANQUILLA ,PSE,Laura
+101159,31/03/2025,Camila Diaz,Tablet Samsung, ELECTRONICA ,1,1172300.0,Bogotá,Efectivo,Sofia
+101416,21/05/2025,Laura Torres,Teclado mecanico,Accesorios,4,185800.0, BUCARAMANGA ,Efectivo,Carlos
+101528,27/04/2025,Maria Gomez,Impresora HP,oficina,4,702700.0,Bogota, Efectivo ,Sofia
+101684,05/01/2025,Andres Ramirez,Mouse inalambrico,accesorios,1,102300.0,Bucaramanga,Transferencia,Carlos
+101301,30/12/2025,Daniel Rojas,Silla ergonomica,Oficina,6,535800.0,bucaramanga,Efectivo,Andres
+101931,16/02/2025,Valentina Moreno,Webcam,Electronica,3,201800.0,Barranquilla,Tarjeta,Carlos
+100801,15/04/2025,Maria Gomez,Silla ergonomica,oficina,2,580100.0, BUCARAMANGA ,Tarjeta,Andres
+101604,17/07/2025,Daniel Rojas,Silla ergonomica, OFICINA ,6,539900.0, CARTAGENA ,PSE,Miguel
+100161,07/07/2025,Laura Torres, Webcam ,Electronica,7,194400.0,Bucaramanga,PSE,Miguel
+100957,31/12/2025,Luis Hernandez,Monitor 22,Electronica,3,599300.0,Bogotá,Tarjeta,Andres
+101187,01/09/2025,Valentina Moreno,Webcam,Electrónica,2,202500.0,Bucaramanga,Efectivo,Miguel
+100822,28/12/2025,Sofia Castro,Webcam,Electronica,3,203300.0, BARRANQUILLA ,Efectivo,Carlos
+101703,21/07/2025,Laura Torres,Audifonos, ACCESORIOS ,6,"151,000", BUCARAMANGA ,Transferencia,Miguel
+100878,29/09/2025,Daniel Rojas,Teclado mecanico,Accesorios,1,190800.0,bogota,Tarjeta,Andres
+100914,28/06/2025,Sofia Castro,Memoria USB 64GB, ACCESORIOS ,4,40800.0, CARTAGENA ,PSE,Miguel
+100153,20/08/2025,Luis Hernandez,Memoria USB 64GB,accesorios,7,41500.0, BUCARAMANGA ,PSE,Daniel
+101860,13/11/2025,Andres Ramirez,Memoria USB 64GB, ACCESORIOS ,1,43700.0,medellin,Efectivo,Carlos
+101800,12/06/2025,Luis Hernandez,Tablet Samsung,electronica,1,1105100.0,Medellin,Tarjeta,Daniel
+100510,02/03/2025,Carlos Rodriguez,Memoria USB 64GB, ACCESORIOS ,5,42700.0,Bogotá,Transferencia,Laura
+101136,30/07/2025,Luis Hernandez,Teclado mecanico, ACCESORIOS ,4,189700.0,Bogotá,Efectivo,Sofia
+101251,10/08/2025,Miguel Vargas,Tablet Samsung, ELECTRONICA ,3,1147300.0,Barranquilla,Tarjeta,Sofia
+101685,07/01/2025,Luis Hernandez,Webcam, ELECTRONICA ,6,201900.0,Cartagena,PSE,Sofia
+100104,02/06/2025,Ana Martinez,Mouse inalambrico,Accesorios,5,98000.0,Cali,Efectivo,Daniel
+101446,14/07/2025,Carlos Rodriguez,Impresora HP,oficina,-7.0,751400.0,Barranquilla,PSE,Daniel
+101444,29/04/2025,Sofia Castro,Monitor 22,Electronica,6,599300.0,medellin,Efectivo,Andres
+101761,26/08/2025,Luis Hernandez,Impresora HP, OFICINA ,5,"756,100", BUCARAMANGA ,Transferencia,Carlos
+100587,18/03/2025,Valentina Moreno,Silla ergonomica,Oficina,2,552000.0,cartagena,Transferencia,Miguel
+101792,05/02/2025,Carlos Rodriguez,Tablet Samsung, ELECTRONICA ,5,1053000.0,cali,Transferencia,Miguel
+101144,05/04/2025,Juan Perez,Memoria USB 64GB,accesorios,3,44300.0, BUCARAMANGA ,PSE,Andres
+100054,31/08/2025,Ana Martinez,Laptop Lenovo, ELECTRONICA ,1,2631800.0, CARTAGENA ,Efectivo,Laura
+100152,31/01/2025,Andres Ramirez,Mouse inalambrico,Accesorios ,1,90500.0,barranquilla,Efectivo,Andres
+100404,05/11/2025,Juan Perez,Teclado mecanico,Accesorios ,6,181300.0,cartagena,PSE,Andres
+101968,04/04/2025,Luis Hernandez,Monitor 22, ELECTRONICA ,1,660100.0,Cali,Transferencia,Laura
+100208,01/11/2025,Juan Perez,Mouse inalambrico, ACCESORIOS ,3,99000.0,cartagena,Tarjeta,Laura
+101920,25/08/2025,Juan Perez,Audifonos,accesorios,2,137600.0, CALI ,Tarjeta,Carlos
+101123,24/12/2025,Carlos Rodriguez,Silla ergonomica,Oficina,6,"572,700", MEDELLIN ,Transferencia,Miguel
+101909,21/02/2025,Laura Torres,Audifonos,Accesorios ,2,139700.0,Bucaramanga,Transferencia,Carlos
+100009,17/02/2025,Laura Torres,Audifonos,accesorios,5,133900.0,Cali,Transferencia,Daniel
+101015,24/10/2025,Maria Gomez,Tablet Samsung,Electronica,1,1128300.0,bucaramanga,PSE,Laura
+101819,03/10/2025,Andres Ramirez,Memoria USB 64GB, ACCESORIOS ,7,"38,900", CALI ,Efectivo,Carlos
+101061,24/08/2025,Luis Hernandez,Laptop Lenovo,Electronica,2,2301800.0,barranquilla,Efectivo,Daniel
+100453,06/02/2025,Valentina Moreno,Webcam, ELECTRONICA ,1,224900.0,Bogota,Tarjeta,Daniel
+101676,09/02/2025,Laura Torres,Tablet Samsung,Electrónica,1,1059200.0,bucaramanga,Transferencia,Andres
+100254,15/05/2025,Ana Martinez,Laptop Lenovo,electronica,5,2441300.0,cartagena,Transferencia,Miguel
+101328,27/09/2025,Carlos Rodriguez,Laptop Lenovo,Electronica,4,2698200.0,bucaramanga,Transferencia,Laura
+100897,22/08/2025,Andres Ramirez,Webcam,Electrónica,2,197400.0,barranquilla,Efectivo,Sofia
+101756,07/10/2025,Luis Hernandez,Laptop Lenovo,Electrónica,7,2422000.0,medellin,Transferencia,Sofia
+100881,26/04/2025,Maria Gomez,Mouse inalambrico, ACCESORIOS ,4,98000.0,bucaramanga,Efectivo,Daniel
+101596,24/12/2025,Laura Torres,Memoria USB 64GB,accesorios,7,40800.0,Bogotá,PSE,Andres
+101914,13/11/2025,Carlos Rodriguez,Teclado mecanico, ACCESORIOS ,2,170100.0, CARTAGENA ,Transferencia,Sofia
+100624,10/08/2025,Sofia Castro,Impresora HP, OFICINA ,1,690600.0, BOGOTA ,Transferencia,Miguel
+100346,11/11/2025,Andres Ramirez,Mouse inalambrico, ACCESORIOS ,3,91000.0, CARTAGENA ,Tarjeta,Daniel
+101724,03/12/2025,Sofia Castro,Tablet Samsung,electronica,3,1172000.0, BARRANQUILLA ,Transferencia,Carlos
+100263,18/03/2025,Valentina Moreno,Silla ergonomica, OFICINA ,5,544600.0,Cartagena,Tarjeta,Andres
+101635,30/07/2025,Laura Torres,Silla ergonomica,oficina,1,569300.0,Cartagena,Transferencia,Laura
+101322,22/06/2025,Andres Ramirez,Laptop Lenovo,Electronica,2,2322800.0,Cartagena,Transferencia,Andres
+101439,10/08/2025,Camila Diaz,Laptop Lenovo,Electronica,6,2527400.0, CALI ,Tarjeta,Carlos
+100151,24/05/2025,Daniel Rojas,Laptop Lenovo,Electrónica,4,2498800.0,Medellin,Tarjeta,Carlos
+100473,19/05/2025,Luis Hernandez,Memoria USB 64GB,accesorios,3,40900.0,Medellin,Efectivo,Laura
+100641,01/03/2025,,Monitor 22,Electrónica,2,655200.0,Bogota,Efectivo,Andres
+101309,06/04/2025,Maria Gomez,Mouse inalambrico,Accesorios,4,100200.0, BUCARAMANGA ,Tarjeta,Carlos
+101908,23/04/2025,Andres Ramirez,Mouse inalambrico,Accesorios ,4,87400.0,bucaramanga,Transferencia,Andres
+100551,19/01/2025,Maria Gomez,Mouse inalambrico, ACCESORIOS ,6,90300.0,Barranquilla,Efectivo,Daniel
+101803,08/08/2025,Ana Martinez,Mouse inalambrico,accesorios,4,91400.0, BUCARAMANGA ,PSE,Carlos
+100929,12/08/2025,Camila Diaz,Mouse inalambrico,Accesorios ,4,97300.0, CARTAGENA ,PSE,Laura
+100489,25/01/2025,Andres Ramirez,Laptop Lenovo,electronica,4,2403400.0,barranquilla,Transferencia,Andres
+101835,01/11/2025,Miguel Vargas,Silla ergonomica,Oficina,1,552200.0, CALI ,PSE,Sofia
+101172,22/06/2025,Sofia Castro,Audifonos,accesorios,7,148400.0, CARTAGENA ,PSE,Daniel
+100147,20/04/2025,Sofia Castro,Memoria USB 64GB,Accesorios ,5,41300.0, BARRANQUILLA ,Efectivo,Sofia
+101913,30/08/2025,Laura Torres,Audifonos, ACCESORIOS ,5,133800.0,Barranquilla,Transferencia,Sofia
+101954,11/11/2025,Carlos Rodriguez,Mouse inalambrico,accesorios,6,100900.0,Bucaramanga,Tarjeta,Laura
+100403,01/02/2025,Carlos Rodriguez,Audifonos, ACCESORIOS ,7,138700.0, CARTAGENA ,Transferencia,Miguel
+100955,04/08/2025,Valentina Moreno,Webcam,electronica,4,206700.0,bogota,Efectivo,Laura
+101903,16/11/2025,Ana Martinez,Memoria USB 64GB,Accesorios ,7,40300.0,bucaramanga,PSE,Laura
+100660,04/05/2025,Maria Gomez,Impresora HP,Oficina,3,695100.0,cali,PSE,Laura
+101373,05/06/2025,Camila Diaz,Webcam,electronica,2,216900.0,cali,Efectivo,Daniel
+100464,05/07/2025,Andres Ramirez,Monitor 22, ELECTRONICA ,5,625400.0,Medellin,Efectivo,Andres
+101350,28/01/2025,Juan Perez,Memoria USB 64GB,Accesorios,1,38700.0,Bogota,Tarjeta,Miguel
+100187,25/12/2025,Laura Torres,Webcam,electronica,2,210500.0, BUCARAMANGA ,Tarjeta,Carlos
+101148,02/07/2025,Sofia Castro,Memoria USB 64GB,Accesorios,1,41400.0,cali,Efectivo,Miguel
+101225,14/10/2025,Sofia Castro,Tablet Samsung, ELECTRONICA ,2,1029800.0, CALI ,Transferencia,Carlos
+100609,08/03/2025,Andres Ramirez,Webcam,electronica,1,216900.0, BARRANQUILLA ,Transferencia,Daniel
+100144,07/02/2025,Laura Torres,Teclado mecanico,Accesorios,5,190300.0,Barranquilla,PSE,Sofia
+100752,13/01/2025,Laura Torres, Memoria USB 64GB ,accesorios,3,44500.0,Bucaramanga,Transferencia,Sofia
+101535,26/04/2025,Laura Torres,Tablet Samsung, ELECTRONICA ,1,1155800.0,bogota,Transferencia,Miguel
+100982,10/12/2025,Camila Diaz,Teclado mecanico,Accesorios,6,181000.0, BARRANQUILLA ,Efectivo,Carlos
+100198,08/10/2025, Ana Martinez ,Mouse inalambrico,Accesorios ,1,89900.0, CARTAGENA ,Tarjeta,Andres
+101634,27/04/2025,Sofia Castro,Teclado mecanico,Accesorios ,1,166700.0,Barranquilla,Transferencia,Daniel
+100884,31/07/2025,Daniel Rojas,Monitor 22,Electronica,1,619000.0,Barranquilla,Transferencia,Carlos
+100280,18/12/2025,Miguel Vargas,Tablet Samsung,Electrónica,6,1156300.0, CALI ,Tarjeta,Daniel
+100294,25/02/2025,Carlos Rodriguez,Webcam, ELECTRONICA ,6,209900.0,medellin,Efectivo,Carlos
+101847,01/09/2025,Luis Hernandez,Audifonos,accesorios,5,150500.0,cartagena,PSE,Laura
+100401,11/08/2025,Sofia Castro,Audifonos,Accesorios,2,131800.0,Bogota,Transferencia,Sofia
+100123,08/06/2025,Laura Torres,Laptop Lenovo,Electrónica,4,2360300.0,Bogotá,Tarjeta,Laura
+101208,24/10/2025,Luis Hernandez,Audifonos,accesorios,5,138400.0,Cartagena,Efectivo,Carlos
+100203,18/04/2025,Valentina Moreno,Monitor 22,Electronica,3,689200.0, CARTAGENA ,PSE,Carlos
+101463,17/12/2025,Valentina Moreno,Laptop Lenovo,Electrónica,3,2540700.0,cali,Transferencia,Laura
+100836,05/01/2025,Maria Gomez,Teclado mecanico,accesorios,7,170400.0,Bucaramanga,Efectivo,Laura
+100247,23/05/2025,Camila Diaz,Monitor 22,electronica,4,618000.0,Bucaramanga,Tarjeta,Carlos
+101440,27/11/2025,Laura Torres,Laptop Lenovo,Electronica,6,2469500.0,Bogota,Efectivo,Andres
+101734,04/02/2025,Sofia Castro,Mouse inalambrico,Accesorios,2,90400.0, CARTAGENA ,PSE,Andres
+101776,05/11/2025,Carlos Rodriguez,Memoria USB 64GB,Accesorios,5,44400.0,Cali,PSE,Daniel
+101927,09/09/2025,Sofia Castro, Audifonos ,Accesorios ,3,148700.0,barranquilla,Tarjeta,Carlos
+101708,texto,Valentina Moreno,Silla ergonomica,Oficina,4,612500.0, BARRANQUILLA ,Transferencia,Daniel
+101906,04/07/2025,Carlos Rodriguez,Tablet Samsung,electronica,3,1179300.0,cali,Transferencia,Carlos
+101154,25/04/2025,Carlos Rodriguez,Tablet Samsung,Electrónica,5,1119100.0, CARTAGENA ,Transferencia,Carlos
+101662,13/06/2025,Laura Torres,Mouse inalambrico,accesorios,4,94700.0, BOGOTA ,Efectivo,Andres
+101427,16/03/2025,Daniel Rojas,Mouse inalambrico,Accesorios,1,97900.0,Barranquilla,Efectivo,Sofia
+100385,12/01/2025,Luis Hernandez,Webcam,electronica,6,225000.0,Bucaramanga,Tarjeta,Andres
+101781,19/12/2025,Miguel Vargas,Mouse inalambrico,Accesorios,4,97700.0,Barranquilla,Efectivo,Laura
+100855,10/08/2025,Camila Diaz,Laptop Lenovo, ELECTRONICA ,1,2503300.0, MEDELLIN ,Transferencia,Sofia
+101590,30/01/2025,Daniel Rojas,Impresora HP,Oficina,6,777500.0,Cali,PSE,Miguel
+100220,06/09/2025,Camila Diaz,Memoria USB 64GB, ACCESORIOS ,3,39000.0, MEDELLIN ,Tarjeta,Miguel
+100642,01/05/2025,Laura Torres,Impresora HP,Oficina,2,665200.0,Bucaramanga,Efectivo,Carlos
+100002,12/07/2025,Miguel Vargas,Laptop Lenovo,Electronica,7,2604500.0,cartagena,Transferencia,Carlos
+100113,09/07/2025,Valentina Moreno,Webcam,Electrónica,2,203800.0,cali,PSE,Andres
+100699,05/03/2025,Camila Diaz,Impresora HP,oficina,4,669700.0,bogota,PSE,Andres
+101941,23/03/2025,Andres Ramirez,Monitor 22, ELECTRONICA ,1,,cartagena,Efectivo,Daniel
+100952,20/12/2025,Maria Gomez,Webcam,electronica,1,205100.0,Cali,PSE,Carlos
+101649,17/03/2025,Daniel Rojas,Audifonos,accesorios,1,139100.0,Bogotá,Tarjeta,Carlos
+101637,24/11/2025,Valentina Moreno,Webcam, ELECTRONICA ,3,199400.0, BARRANQUILLA ,Tarjeta,Daniel
+101771,25/10/2025,Andres Ramirez,Monitor 22, ELECTRONICA ,5,686200.0, CARTAGENA ,Tarjeta,Andres
+101411,21/08/2025,Camila Diaz,Tablet Samsung,electronica,7,1140000.0, CALI ,Efectivo,Miguel
+101410,30/12/2025,Luis Hernandez,Tablet Samsung,Electrónica,7,1167000.0,Medellin,Efectivo,Laura
+101534,10/07/2025,Valentina Moreno,Silla ergonomica,Oficina,7,567000.0,Cali,Transferencia,Miguel
+101292,25/10/2025,Sofia Castro,Webcam, ELECTRONICA ,4,195700.0,cartagena,Transferencia,Miguel
+101832,21/11/2025,Carlos Rodriguez,Mouse inalambrico,Accesorios,1,102000.0,bucaramanga,Efectivo,Andres
+100442,24/06/2025,Maria Gomez,Silla ergonomica, OFICINA ,7,557500.0,Cartagena,Transferencia,Daniel
+101521,14/09/2025,Camila Diaz,Webcam,Electronica,4,217500.0,Barranquilla,Efectivo,Laura
+101137,02/10/2025,Camila Diaz,Webcam,Electrónica,3,197100.0,Barranquilla,PSE,Laura
+101716,02/10/2025,Laura Torres,Tablet Samsung,Electronica,6,1089100.0,Bogota,Transferencia,Daniel
+101257,04/08/2025,Luis Hernandez,Webcam,electronica,2,202900.0,Bucaramanga,Tarjeta,Miguel
+101888,24/11/2025,Daniel Rojas, Memoria USB 64GB ,Accesorios ,3,44600.0,cali,Transferencia,Sofia
+101632,16/02/2025,Sofia Castro,Memoria USB 64GB,Accesorios,4,"40,600",Bucaramanga,Tarjeta,Carlos
+101696,15/12/2025,Laura Torres,Memoria USB 64GB,Accesorios,1,44300.0,Cali,Transferencia,Miguel
+101398,18/03/2025,Luis Hernandez,Impresora HP,Oficina,7,700900.0, BUCARAMANGA ,Transferencia,Miguel
+100664,12/03/2025,Laura Torres,Silla ergonomica, OFICINA ,1,556000.0, BARRANQUILLA ,PSE,Sofia
+101859,25/11/2025,Laura Torres,Webcam, ELECTRONICA ,4,205700.0,medellin,Transferencia,Daniel
+101258,18/10/2025,Valentina Moreno,Memoria USB 64GB,Accesorios,6,39500.0, CARTAGENA ,Transferencia,Andres
+101878,15/08/2025,Ana Martinez,Audifonos,Accesorios,5,131300.0,cartagena,PSE,Daniel
+101701,27/10/2025,Carlos Rodriguez,Silla ergonomica,oficina,6,582600.0,Bucaramanga,Tarjeta,Andres
+100318,22/09/2025,Miguel Vargas,Laptop Lenovo,Electrónica,1,2611900.0,medellin,Tarjeta,Daniel
+100649,31/03/2025,Daniel Rojas,Tablet Samsung, ELECTRONICA ,2,1018100.0,Bogota,Transferencia,Miguel
+101435,10/04/2025,Miguel Vargas,Audifonos,accesorios,2,145500.0,cartagena,Efectivo,Carlos
+101480,18/02/2025,Andres Ramirez,Mouse inalambrico,Accesorios,5,102000.0,cartagena,Efectivo,Andres
+100710,10/08/2025,Laura Torres,Monitor 22,electronica,1,655600.0, CARTAGENA ,Tarjeta,Sofia
+101383,09/06/2025,Laura Torres,Impresora HP, OFICINA ,3,687300.0,bogota,Transferencia,Carlos
+101283,30/09/2025,Valentina Moreno,Tablet Samsung,Electronica,6,1166100.0,bucaramanga,Tarjeta,Daniel
+101769,12/05/2025,Ana Martinez,Mouse inalambrico,Accesorios ,3,89000.0,Bogotá,PSE,Miguel
+100973,04/08/2025,Carlos Rodriguez,Memoria USB 64GB,Accesorios ,2,43500.0, CARTAGENA ,Tarjeta,Miguel
+100628,11/08/2025,Camila Diaz,Silla ergonomica, OFICINA ,1,622300.0,bucaramanga,PSE,Miguel
+100633,18/03/2025,Sofia Castro,Webcam,electronica,3,201000.0, CALI ,Tarjeta,Carlos
+101307,06/03/2025,Miguel Vargas,Audifonos,accesorios,1,135100.0,Bogota,Efectivo,Laura
+101401,16/03/2025,Laura Torres,Tablet Samsung,Electronica,7,1103800.0, CALI ,Tarjeta,Andres
+101409,06/06/2025,Luis Hernandez,Teclado mecanico,Accesorios,4,169900.0,cali,Transferencia,Sofia
+101249,10/06/2025,Daniel Rojas,Monitor 22,Electrónica,1,661000.0, BUCARAMANGA ,Tarjeta,Sofia
+101978,25/07/2025,Daniel Rojas,Teclado mecanico,Accesorios,3,174800.0,Bogota,Tarjeta,Laura
+101255,18/05/2025,Sofia Castro,Laptop Lenovo,Electrónica,2,2391000.0,Cartagena,Transferencia,Miguel
+101497,08/11/2025,Valentina Moreno,Webcam,electronica,2,196500.0, CALI ,PSE,Carlos
+101372,30/08/2025,Andres Ramirez,Silla ergonomica,oficina,7,573000.0,Medellín,PSE,
+101530,17/11/2025,Maria Gomez,Laptop Lenovo,Electrónica,5,2459100.0,Cartagena,Transferencia,Daniel
+101664,19/05/2025,Luis Hernandez,Webcam,Electrónica,3,219800.0,Bogota,PSE,Carlos
+101355,10/08/2025,Camila Diaz,Monitor 22,Electrónica,2,637000.0,medellin,Tarjeta,Carlos
+101951,07/03/2025,Laura Torres,Laptop Lenovo,electronica,4,2619200.0, BOGOTA ,PSE,Carlos
+101926,06/05/2025,Laura Torres,Memoria USB 64GB,Accesorios,7,39200.0, CALI ,Efectivo,Andres
+101644,20/11/2025,Laura Torres,Webcam,electronica,6,223400.0, MEDELLIN ,Transferencia,Laura
+101873,06/05/2025,Andres Ramirez,Monitor 22,Electrónica,3,680200.0, CALI ,Tarjeta,Sofia
+100796,23/09/2025,Juan Perez,Teclado mecanico,accesorios,6,167700.0,cartagena,Transferencia,Miguel
+100646,06/06/2025,Miguel Vargas,Monitor 22, ELECTRONICA ,7,637400.0,cali,Efectivo,Daniel
+101013,02/04/2025,Miguel Vargas,Mouse inalambrico,Accesorios,2,99100.0,cali,Transferencia,Andres
+101893,24/05/2025,Andres Ramirez,Impresora HP,Oficina,1,769400.0,bogota,Tarjeta,Daniel
+100557,13/12/2025,Valentina Moreno,Webcam,Electrónica,4,202500.0,bucaramanga,Tarjeta,Sofia
+100682,26/01/2025,Sofia Castro,Mouse inalambrico,Accesorios,4,93600.0,Bogota,Tarjeta,Miguel
+100578,16/05/2025,Andres Ramirez,Laptop Lenovo,electronica,3,2677000.0,bucaramanga,Efectivo,Andres
+101110,06/05/2025,Laura Torres,Laptop Lenovo,electronica,6,2581500.0, MEDELLIN ,Transferencia,Sofia
+101267,25/11/2025,Daniel Rojas,Impresora HP,Oficina,5,668600.0, MEDELLIN ,PSE,Carlos
+101723,24/10/2025,Daniel Rojas,Impresora HP,Oficina,4,693200.0,Bogotá,PSE,Sofia
+101184,07/05/2025,Camila Diaz,Laptop Lenovo,electronica,2,2358600.0,Cali,Efectivo,Daniel
+100525,28/12/2025,Maria Gomez,Tablet Samsung,Electrónica,3,1158200.0, BUCARAMANGA ,Tarjeta,Laura
+101060,16/07/2025,Miguel Vargas, Teclado mecanico ,accesorios,5,182000.0,bogota,Transferencia,Miguel
+100541,30/10/2025,Miguel Vargas,Laptop Lenovo, ELECTRONICA ,7,2534500.0,medellin,Efectivo,Daniel
+101195,07/08/2025,Sofia Castro,Impresora HP, OFICINA ,1,740900.0,Bogota,Efectivo,Miguel
+101679,03/09/2025,Ana Martinez,Impresora HP,Oficina,5,687900.0, CALI ,Transferencia,Daniel
+100749,11/09/2025,Sofia Castro,Impresora HP,oficina,3,678000.0,Medellin,Efectivo,Carlos
+101876,30/05/2025,Miguel Vargas,Webcam, ELECTRONICA ,7,199000.0,Cartagena,Transferencia,Laura
+101431,22/05/2025,Andres Ramirez,Silla ergonomica, OFICINA ,1,562800.0,Bucaramanga,PSE,Laura
+100485,04/04/2025,Camila Diaz,Memoria USB 64GB,Accesorios,5,43900.0,Medellín,PSE,Sofia
+101758,14/12/2025,Maria Gomez,Silla ergonomica,oficina,6,580800.0,medellin,PSE,Daniel
+100096,31/03/2025,Camila Diaz,Tablet Samsung,electronica,1,1153000.0,Bucaramanga,Tarjeta,Miguel
+101021,27/03/2025,Laura Torres,Tablet Samsung, ELECTRONICA ,7,1140400.0,barranquilla,Tarjeta,Andres
+100564,13/01/2025,Carlos Rodriguez,Laptop Lenovo,electronica,7,2534200.0,cartagena,Tarjeta,Andres
+101265,08/10/2025,Daniel Rojas,Memoria USB 64GB,Accesorios,1,42300.0, BARRANQUILLA ,Tarjeta,Laura
+100743,10/07/2025,Luis Hernandez,Memoria USB 64GB,accesorios,2,44200.0,Medellín,Tarjeta,Laura
+100864,14/04/2025,Andres Ramirez,Audifonos, ACCESORIOS ,7,129700.0,bucaramanga,Tarjeta,Daniel
+101599,09/04/2025,Andres Ramirez,Audifonos,Accesorios ,5,139800.0,medellin,PSE,Laura
+101715,28/03/2025,Ana Martinez,Teclado mecanico,Accesorios,2,166900.0,barranquilla,Transferencia,Laura
+101485,14/01/2025,Laura Torres,Silla ergonomica,oficina,1,594900.0, BARRANQUILLA ,PSE,Andres
+100892,15/04/2025,Carlos Rodriguez,Silla ergonomica,oficina,2,549600.0,Bucaramanga,Transferencia,Carlos
+101578,14/04/2025,Valentina Moreno,Audifonos,Accesorios ,3,134100.0,Barranquilla,PSE,Andres
+101039,22/04/2025,Juan Perez,Audifonos,Accesorios,7,135100.0, BARRANQUILLA ,Transferencia,Miguel
+100207,07/11/2025,Sofia Castro,Monitor 22, ELECTRONICA ,3,674500.0,cartagena,Efectivo,Daniel
+100393,15/15/2025,Juan Perez,Monitor 22,Electrónica,3,700900.0, BARRANQUILLA ,Tarjeta,Carlos
+100795,12/06/2025,Ana Martinez,Tablet Samsung, ELECTRONICA ,2,1080100.0,barranquilla,PSE,Andres
+100871,22/04/2025,Andres Ramirez,Monitor 22,Electrónica,3,654700.0, MEDELLIN ,Transferencia,Miguel
+100398,14/12/2025,Daniel Rojas,Mouse inalambrico,Accesorios,5,100400.0,barranquilla,PSE,Miguel
+100767,04/10/2025,Ana Martinez,Silla ergonomica,Oficina,2,609800.0, BARRANQUILLA ,Transferencia,Miguel
+101865,06/06/2025,Andres Ramirez,Impresora HP,Oficina,5,739500.0,barranquilla,Efectivo,Andres
+101242,13/06/2025,Juan Perez,Webcam,Electronica,7,212300.0, BOGOTA ,Transferencia,Andres
+101029,07/11/2025,Ana Martinez,Teclado mecanico,Accesorios,7,171200.0,bogota,Efectivo,Andres
+101793,09/12/2025, Maria Gomez ,Audifonos,Accesorios,3,131700.0, MEDELLIN ,Efectivo,Daniel
+100643,16/02/2025,Maria Gomez,Webcam,Electrónica,2,226200.0, CALI ,Transferencia,Sofia
+101917,13/03/2025,Miguel Vargas,Monitor 22, ELECTRONICA ,5,633700.0, CARTAGENA ,Tarjeta,
+100613,18/11/2025,Valentina Moreno,Impresora HP,oficina,3,762600.0,cali,Transferencia,Sofia
+101763,10/09/2025,Ana Martinez,Teclado mecanico, ACCESORIOS ,6,181700.0,cartagena,Tarjeta,Miguel
+100961,28/10/2025,Andres Ramirez,Impresora HP, OFICINA ,7,733700.0,Cartagena,Tarjeta,Miguel
+101571,23/10/2025,Miguel Vargas,Monitor 22,Electrónica,7,696500.0,Medellín,Efectivo,Carlos
+100726,06/01/2025,Juan Perez,Laptop Lenovo,electronica,4,2435500.0, BOGOTA ,Efectivo,Laura
+100684,05/02/2025,Sofia Castro,Webcam,Electronica,7,223700.0, MEDELLIN ,Tarjeta,Sofia
+100099,26/02/2025,Miguel Vargas,Audifonos,accesorios,6,133100.0,Barranquilla,Efectivo,Carlos
+100805,28/04/2025,Camila Diaz,Tablet Samsung,Electronica,2,1121400.0, BOGOTA ,Efectivo,Miguel
+101752,16/02/2025,Maria Gomez,Memoria USB 64GB,accesorios,2,38800.0,bogota,Transferencia,Miguel
+101598,22/08/2025,Andres Ramirez,Teclado mecanico,Accesorios,3,170300.0, CALI ,Efectivo,Sofia
+100407,25/06/2025,Camila Diaz,Silla ergonomica,Oficina,4,579400.0, CALI ,Efectivo,Daniel
+100503,06/06/2025,Miguel Vargas,Webcam, ELECTRONICA ,7,226400.0, CARTAGENA ,Efectivo,Carlos
+101072,11/05/2025,Laura Torres,Impresora HP,Oficina,6,694000.0, CALI ,Efectivo,Miguel
+101057,13/05/2025,Laura Torres, Laptop Lenovo ,Electrónica,2,2669600.0,Bogota,Transferencia,Andres
+100930,09/10/2025,Luis Hernandez,Webcam,Electrónica,1,216700.0,Medellin,Efectivo,Daniel
+100780,29/09/2025,Sofia Castro,Impresora HP, OFICINA ,4,755700.0,Cartagena,Efectivo,Laura
+101864,06/08/2025,Maria Gomez,Mouse inalambrico,Accesorios,2,93300.0, BUCARAMANGA ,Efectivo,Sofia
+100201,20/06/2025,Ana Martinez,Laptop Lenovo, ELECTRONICA ,4,2318100.0,Barranquilla,Efectivo,Carlos
+100135,21/09/2025,Camila Diaz,Impresora HP,oficina,2,752500.0,Medellín,PSE,Carlos
+101052,28/02/2025,Maria Gomez,Audifonos,Accesorios ,3,149300.0,Medellín,Transferencia,Laura
+100041,22/11/2025,Daniel Rojas,Tablet Samsung,electronica,2,1103300.0,medellin,Efectivo,Carlos
+101018,01/12/2025,Sofia Castro,Tablet Samsung,electronica,1,1098100.0,Barranquilla,Transferencia,Miguel
+100231,25/08/2025,Luis Hernandez,Monitor 22,electronica,3,640400.0,Medellín,Efectivo,Laura
+101514,08/11/2025,Sofia Castro,Audifonos, ACCESORIOS ,6,132600.0, BOGOTA ,Tarjeta,Andres
+101797,29/01/2025,Andres Ramirez,Mouse inalambrico,Accesorios,5,89300.0,Cali,PSE,Daniel
+100379,26/12/2025,Luis Hernandez,Monitor 22, ELECTRONICA ,3,664400.0, CALI ,Efectivo,Carlos
+100289,04/02/2025,Maria Gomez,Impresora HP,Oficina,3,745700.0,Bucaramanga,Efectivo,Daniel
+100419,21/08/2025,Luis Hernandez,Impresora HP,oficina,3,748700.0,cartagena,Efectivo,Andres
+101699,30/11/2025,Ana Martinez,Webcam,Electronica,1,216900.0,Cartagena,Transferencia,Carlos
+100392,29/10/2025,Ana Martinez,Memoria USB 64GB,Accesorios,3,39800.0,Bogota,Tarjeta,Carlos
+100593,29/06/2025,Valentina Moreno,Monitor 22,electronica,4,691100.0, CALI ,Tarjeta,Miguel
+101523,15/12/2025,Camila Diaz,Mouse inalambrico, ACCESORIOS ,3,93000.0, CALI ,Transferencia,Andres
+101163,28/03/2025,Valentina Moreno,Laptop Lenovo,Electronica,7,2666200.0, BOGOTA ,Efectivo,Laura
+101087,11/09/2025,Luis Hernandez,Monitor 22,Electrónica,6,702000.0,bogota,Tarjeta,Daniel
+101496,22/02/2025,Sofia Castro,Teclado mecanico,Accesorios,6,182200.0,cartagena,Transferencia,Sofia
+100648,08/07/2025,Maria Gomez,Monitor 22,Electrónica,4,668000.0,Medellin,Efectivo,Carlos
+101153,20/01/2025,Daniel Rojas,Mouse inalambrico,Accesorios,1,87700.0, CARTAGENA ,Transferencia,Andres
+101368,14/03/2025,Daniel Rojas,Webcam,Electronica,3,202700.0,medellin,Tarjeta,Carlos
+100521,04/03/2025,Juan Perez,Mouse inalambrico, ACCESORIOS ,5,98500.0,bucaramanga,Efectivo,Carlos
+101863,04/06/2025,Laura Torres,Mouse inalambrico, ACCESORIOS ,5,96000.0,bogota,Tarjeta,Daniel
+101881,02/12/2025,Sofia Castro,Laptop Lenovo, ELECTRONICA ,4,2563400.0,medellin,PSE,Laura
+100065,11/07/2025,Maria Gomez,Memoria USB 64GB,Accesorios,7,44200.0,Barranquilla,Tarjeta,Andres
+101837,30/10/2025,Camila Diaz,Webcam, ELECTRONICA ,3,215600.0,cali,PSE,Sofia
+100015,07/10/2025,Sofia Castro,Laptop Lenovo,Electrónica,5,2521400.0, BARRANQUILLA ,Transferencia,Miguel
+101181,05/06/2025,Ana Martinez,Mouse inalambrico,Accesorios ,7,92700.0,Bogotá,Transferencia,Miguel
+101065,19/02/2025,Miguel Vargas,Mouse inalambrico,Accesorios,1,"94,900",cartagena,Tarjeta,Miguel
+100493,03/12/2025,Maria Gomez,Webcam,Electronica,7,197000.0, CALI ,PSE,Sofia
+100380,23/03/2025,Sofia Castro,Memoria USB 64GB,Accesorios ,1,"41,400", BUCARAMANGA ,Tarjeta,Laura
+100188,11/05/2025,Camila Diaz,Webcam, ELECTRONICA ,4,206900.0,barranquilla,PSE,Daniel
+100764,30/09/2025,Camila Diaz,Teclado mecanico, ACCESORIOS ,1,181800.0,bogota,Efectivo,Laura
+100217,13/02/2025,Camila Diaz,Mouse inalambrico, ACCESORIOS ,2,92300.0,Bucaramanga,Transferencia,Carlos
+100792,10/07/2025,Juan Perez,Impresora HP,Oficina,5,720500.0,bucaramanga,PSE,Laura
+101077,11/04/2025,Laura Torres,Silla ergonomica,oficina,5,570200.0,Barranquilla,Efectivo,Sofia
+100879,17/12/2025,Camila Diaz,Mouse inalambrico, ACCESORIOS ,5,98300.0,barranquilla,Tarjeta,Carlos
+100338,06/02/2025,Ana Martinez,Monitor 22,Electronica,7,614100.0,bogota,Efectivo,Laura
+101773,12/10/2025,Daniel Rojas,Teclado mecanico, ACCESORIOS ,5,189800.0,Cali,PSE,Andres
+100720,13/06/2025,Carlos Rodriguez,Monitor 22,electronica,7,627600.0, MEDELLIN ,Transferencia,Laura
+101749,07/01/2025,Carlos Rodriguez,Mouse inalambrico, ACCESORIOS ,7,96300.0,Cartagena,Transferencia,Daniel
+100296,22/01/2025,Laura Torres,Impresora HP,Oficina,2,680900.0,Cartagena,Tarjeta,Andres
+101726,05/09/2025,Ana Martinez,Teclado mecanico, ACCESORIOS ,2,183900.0,barranquilla,PSE,Miguel
+101017,01/03/2025,Luis Hernandez,Tablet Samsung,electronica,5,1161400.0, BUCARAMANGA ,Tarjeta,Laura
+101276,24/01/2025,Carlos Rodriguez,Silla ergonomica,Oficina,7,568900.0,Cartagena,Tarjeta,Sofia
+101751,15/02/2025,Sofia Castro,Memoria USB 64GB,accesorios,1,43900.0,Barranquilla,PSE,Sofia
+101486,15/01/2025,Ana Martinez,Impresora HP,oficina,6,688100.0,medellin,Tarjeta,Daniel
+100456,15/07/2025,Maria Gomez,Impresora HP,oficina,2,701100.0, BUCARAMANGA ,Tarjeta,Carlos
+100074,27/01/2025,Juan Perez,Silla ergonomica,oficina,3,601800.0,Bogotá,Transferencia,Miguel
+100816,20/12/2025,Daniel Rojas,Monitor 22, ELECTRONICA ,3,657900.0,medellin,PSE,Sofia
+101887,24/01/2025,Valentina Moreno,Webcam,Electrónica,3,217000.0,medellin,Tarjeta,Sofia
+100270,07/02/2025,Maria Gomez,Webcam,Electronica,6,212100.0,Medellín,PSE,Laura
+100996,24/08/2025,Laura Torres,Teclado mecanico,Accesorios ,6,193500.0,medellin,PSE,Sofia
+100202,31/03/2025,Daniel Rojas,Memoria USB 64GB,Accesorios ,5,42000.0, BARRANQUILLA ,Tarjeta,Laura
+100162,18/04/2025,Andres Ramirez,Monitor 22,Electrónica,1,623600.0,Barranquilla,PSE,Andres
+101580,15/12/2025,Maria Gomez,Laptop Lenovo, ELECTRONICA ,5,2527300.0,Medellin,Efectivo,Carlos
+100730,23/06/2025,Maria Gomez,Silla ergonomica,oficina,1,559200.0, BARRANQUILLA ,Tarjeta,Laura
+100402,24/07/2025,Valentina Moreno,Silla ergonomica, OFICINA ,5,"540,500",Medellin,Tarjeta,Andres
+100703,24/04/2025,Camila Diaz,Audifonos,Accesorios ,6,150400.0,bucaramanga,Tarjeta,Carlos
+101501,07/01/2025,Ana Martinez,Monitor 22, ELECTRONICA ,4,678800.0,Cali,PSE,Andres
+101846,30/07/2025,Valentina Moreno,Teclado mecanico,accesorios,4,187300.0,barranquilla,Efectivo,Miguel
+101796,09/07/2025,Sofia Castro,Teclado mecanico,Accesorios ,7,194100.0,Bogota,Transferencia,Sofia
+101130,01/06/2025,Luis Hernandez,Monitor 22,Electronica,5,641300.0, BARRANQUILLA ,PSE,Daniel
+100566,31/10/2025,Daniel Rojas,Mouse inalambrico, ACCESORIOS ,2,95400.0,Medellin,Tarjeta,Daniel
+101414,01/11/2025,Maria Gomez,Impresora HP,Oficina,4,702500.0,Cali,PSE,Sofia
+101022,18/02/2025,Carlos Rodriguez,Teclado mecanico, ACCESORIOS ,7,178100.0,Bogota,PSE,Laura
+101026,21/09/2025,Andres Ramirez,Silla ergonomica,oficina,4,563600.0,Bogota,Transferencia,Carlos
+101412,29/11/2025,Maria Gomez,Silla ergonomica, OFICINA ,6,618900.0,cartagena,Efectivo,Andres
+101896,14/12/2025,Sofia Castro,Silla ergonomica, OFICINA ,6,558200.0, CALI ,Efectivo,Carlos
+101586,26/12/2025,Laura Torres,Monitor 22,Electronica,3,630200.0,cartagena,Transferencia,Carlos
+101105,12/01/2025,Sofia Castro,Impresora HP,Oficina,5,734600.0,,Tarjeta,Laura
+100206,27/05/2025,Juan Perez,Silla ergonomica,oficina,4,548900.0,bogota,Efectivo,Carlos
+100035,22/07/2025,Maria Gomez,Mouse inalambrico,accesorios,3,97600.0, BARRANQUILLA ,Efectivo,Laura
+100776,16/10/2025,Ana Martinez,Webcam,electronica,2,209900.0, CALI ,PSE,Carlos
+100509,21/11/2025,,Audifonos,Accesorios ,5,133300.0,bogota,Efectivo,Laura
+101452,17/04/2025,Ana Martinez,Laptop Lenovo,electronica,2,"2,697,000",Cartagena,PSE,Carlos
+101479,28/12/2025,Miguel Vargas,Impresora HP,oficina,5,722900.0, BOGOTA ,Transferencia,Daniel
+101996,21/09/2025,Valentina Moreno,Memoria USB 64GB,Accesorios ,6,42800.0,cali,PSE,Sofia
+101391,02/12/2025,Sofia Castro,Impresora HP,Oficina,7,675200.0,Bucaramanga,Efectivo,Miguel
+100092,09/01/2025,Sofia Castro,Memoria USB 64GB,Accesorios,5,43000.0,Barranquilla,Transferencia,Daniel
+101364,11/04/2025,Ana Martinez,Teclado mecanico, ACCESORIOS ,3,172700.0,bucaramanga,Transferencia,Laura
+100898,27/10/2025,Juan Perez,Mouse inalambrico, ACCESORIOS ,6,93200.0,Cartagena,PSE,
+100565,05/01/2025,Andres Ramirez,Mouse inalambrico,Accesorios,6,95100.0,Barranquilla,Efectivo,Sofia
+101370,03/01/2025,Carlos Rodriguez,Silla ergonomica, OFICINA ,4,565300.0,cali,Efectivo,Daniel
+100777,09/11/2025,Sofia Castro,Memoria USB 64GB,Accesorios,4,39500.0,Cali,PSE,Laura
+100242,08/01/2025,Carlos Rodriguez,Memoria USB 64GB, ACCESORIOS ,6,43800.0, CARTAGENA ,Tarjeta,Andres
+100014,31/03/2025,Sofia Castro,Monitor 22,Electrónica,1,667500.0,Medellín,PSE,Sofia
+100316,19/12/2025,Laura Torres,Impresora HP,Oficina,7,774400.0, CARTAGENA ,PSE,Andres
+100601,09/09/2025,Andres Ramirez,Tablet Samsung,Electronica,5,1080300.0,Cartagena,PSE,Sofia
+100388,29/05/2025,Laura Torres,Teclado mecanico,Accesorios ,1,193200.0,Cartagena,Tarjeta,Sofia
+101298,20/11/2025,Juan Perez,Tablet Samsung,Electronica,4,1095300.0,Bogotá,Efectivo,Andres
+100167,07/06/2025,Valentina Moreno,Audifonos, ACCESORIOS ,4,147600.0,cali,Efectivo,Laura
+100841,01/02/2025,Daniel Rojas,Silla ergonomica,oficina,4,620200.0,medellin,Tarjeta,Andres
+100021,25/02/2025,Miguel Vargas,Memoria USB 64GB,accesorios,4,41600.0, BARRANQUILLA ,Efectivo,Laura
+100647,22/01/2025,Camila Diaz,Impresora HP,Oficina,3,727800.0, CALI ,Transferencia,Daniel
+101843,02/04/2025,Miguel Vargas,Webcam,electronica,7,225100.0,Barranquilla,Efectivo,Miguel
+101509,15/06/2025,Miguel Vargas,Laptop Lenovo,electronica,5,2603300.0, BOGOTA ,PSE,Andres
+101155,04/09/2025,Daniel Rojas,Monitor 22,electronica,1,699300.0,cartagena,Efectivo,Laura
+101529,10/01/2025,Ana Martinez,Memoria USB 64GB,accesorios,7,43200.0, BUCARAMANGA ,Tarjeta,Daniel
+100832,24/08/2025,Juan Perez,Audifonos,accesorios,2,133000.0,bucaramanga,PSE,Sofia
+101268,01/11/2025,Sofia Castro,Laptop Lenovo,Electronica,1,2603400.0,cali,Tarjeta,Andres
+101591,29/09/2025,Daniel Rojas,Monitor 22,Electrónica,3,697300.0,Medellin,Tarjeta,Carlos
+101900,10/11/2025,Camila Diaz,Impresora HP,Oficina,6,725900.0,Cartagena,Transferencia,Sofia
+100563,19/08/2025,Sofia Castro,Teclado mecanico, ACCESORIOS ,4,184000.0, CALI ,Transferencia,Sofia
+101977,02/10/2025,Carlos Rodriguez,Webcam,Electrónica,2,206400.0,cali,Tarjeta,Sofia
+100687,15/06/2025,Andres Ramirez,Audifonos,Accesorios ,6,149400.0,medellin,PSE,Laura
+100958,07/03/2025,Juan Perez,Impresora HP,Oficina,3,770700.0,Cali,Tarjeta,Sofia
+100190,06/09/2025,Camila Diaz,Monitor 22,Electronica,2,687300.0,Bucaramanga,Tarjeta,Laura
+101807,12/09/2025,Sofia Castro,Webcam,Electronica,2,208000.0,bucaramanga,Transferencia,Daniel
+100976,28/10/2025,Andres Ramirez,Monitor 22,Electrónica,6,658500.0,bogota,Tarjeta,Miguel
+100700,13/01/2025,Maria Gomez,Silla ergonomica, OFICINA ,6,599600.0,Bucaramanga,Efectivo,Laura
+101500,14/05/2025,Valentina Moreno,Laptop Lenovo,electronica,5,2510300.0,Medellín,Tarjeta,Miguel
+101706,11/08/2025,Juan Perez,Memoria USB 64GB,accesorios,3,41800.0, CALI ,Efectivo,Laura
+100511,15/01/2025,Miguel Vargas,Silla ergonomica,oficina,1,537600.0,bucaramanga,Tarjeta,Daniel
+101083,20/08/2025,Laura Torres,Memoria USB 64GB,accesorios,3,40300.0,cali,Transferencia,Laura
+100475,05/12/2025,Andres Ramirez,Mouse inalambrico, ACCESORIOS ,1,95500.0, BUCARAMANGA ,Efectivo,Carlos
+101585,07/11/2025,Ana Martinez,Tablet Samsung, ELECTRONICA ,4,1091300.0,medellin,Transferencia,Daniel
+100857,14/05/2025,Luis Hernandez,Memoria USB 64GB,Accesorios,6,42700.0,bogota,Tarjeta,Andres
+100748,11/04/2025,Maria Gomez,Mouse inalambrico,Accesorios ,5,96500.0,Bogota,Transferencia,Laura
+100253,23/12/2025,Ana Martinez,Monitor 22, ELECTRONICA ,3,646000.0, BOGOTA ,Efectivo,Laura
+100022,07/09/2025,Camila Diaz,Mouse inalambrico,accesorios,5,92900.0, BARRANQUILLA ,Efectivo,Carlos
+101338,12/06/2025,Miguel Vargas,Monitor 22,Electronica,6,675400.0,Bucaramanga,Efectivo,Daniel
+100460,99/12/2025,Camila Diaz,Memoria USB 64GB,Accesorios ,4,45200.0,Bogotá,PSE,Sofia
+101185,09/06/2025,Luis Hernandez,Webcam, ELECTRONICA ,2,218900.0,bogota,Transferencia,Laura
+100277,12/05/2025,Juan Perez,Mouse inalambrico, ACCESORIOS ,2,92800.0,Medellin,Efectivo,Daniel
+100956,31/12/2025,Valentina Moreno,Impresora HP,Oficina,4,741700.0,medellin,Efectivo,Miguel
+101216,07/12/2025,Luis Hernandez,Monitor 22,Electronica,4,608000.0, CALI ,Transferencia,Carlos
+100386,16/07/2025,Carlos Rodriguez,Webcam,electronica,2,222300.0,cartagena,Transferencia,Daniel
+100806,23/02/2025,Luis Hernandez,Audifonos,Accesorios ,6,143800.0,cali,PSE,Daniel
+101438,10/11/2025,Valentina Moreno,Teclado mecanico, ACCESORIOS ,6,193100.0, BUCARAMANGA ,PSE,Andres
+101516,15/02/2025,Luis Hernandez,Monitor 22, ELECTRONICA ,1,698800.0,cali,PSE,Daniel
+100344,26/03/2025,Miguel Vargas,Monitor 22, ELECTRONICA ,4,638800.0,Bogotá,PSE,Miguel
+100770,22/06/2025,Luis Hernandez,Audifonos, ACCESORIOS ,6,129000.0,Bogota,Transferencia,Miguel
+101333,28/07/2025,Luis Hernandez,Memoria USB 64GB,Accesorios ,1,42500.0,bucaramanga,PSE,Carlos
+101686,25/11/2025,Camila Diaz,Monitor 22,Electrónica,6,655700.0,Medellin,Tarjeta,Carlos
+100131,19/08/2025,Carlos Rodriguez,Silla ergonomica, OFICINA ,3,565000.0,Bogotá,Tarjeta,Laura
+101688,03/12/2025,Carlos Rodriguez,Memoria USB 64GB, ACCESORIOS ,6,44100.0, CALI ,PSE,Daniel
+100872,28/06/2025,Carlos Rodriguez,Audifonos,Accesorios,2,148200.0,medellin,Efectivo,Daniel
+101124,16/07/2025,Juan Perez,Monitor 22,electronica,6,626600.0, CALI ,Transferencia,Sofia
+101397,23/05/2025,Maria Gomez,Webcam, ELECTRONICA ,4,221400.0, BOGOTA ,Transferencia,Miguel
+100088,24/06/2025,Andres Ramirez,Monitor 22,electronica,5,669400.0, BARRANQUILLA ,Tarjeta,Andres
+101483,05/11/2025,Luis Hernandez,Tablet Samsung,Electronica,1,1068400.0,Cali,Transferencia,Andres
+100331,19/01/2025,Camila Diaz,Silla ergonomica, OFICINA ,5,577100.0,Medellín,PSE,Laura
+101239,07/01/2025,Andres Ramirez,Tablet Samsung, ELECTRONICA ,5,1163800.0, BUCARAMANGA ,Efectivo,Carlos
+100467,30/06/2025,Maria Gomez,Impresora HP,Oficina,4,689900.0,cartagena,Transferencia,Andres
+100122,03/07/2025,,Monitor 22,electronica,4,638800.0, BARRANQUILLA ,PSE,Miguel
+101639,03/11/2025,Andres Ramirez,Laptop Lenovo,Electrónica,7,"2,629,100",Bogotá,Transferencia,Sofia
+101045,11/07/2025,Valentina Moreno,Teclado mecanico, ACCESORIOS ,7,193800.0,Bucaramanga,Efectivo,Miguel
+101725,07/05/2025,Andres Ramirez,Teclado mecanico,accesorios,4,175700.0, CARTAGENA ,PSE,Miguel
+101096,28/04/2025,Andres Ramirez,Audifonos,Accesorios,6,135200.0,Cartagena,PSE,Sofia
+101131,31/05/2025,Valentina Moreno,Laptop Lenovo,Electronica,4,2466500.0, CARTAGENA ,PSE,Miguel
+101295,05/03/2025,Luis Hernandez,Monitor 22,Electrónica,4,614500.0,Medellín,Transferencia,Miguel
+100861,16/05/2025,Carlos Rodriguez,Monitor 22,electronica,6,609600.0,Cartagena,Tarjeta,Sofia
+101460,20/09/2025,Sofia Castro, Silla ergonomica ,oficina,5,580200.0, CALI ,PSE,Daniel
+101127,11/05/2025,Ana Martinez,Laptop Lenovo,Electrónica,3,2501300.0, MEDELLIN ,Efectivo,Andres
