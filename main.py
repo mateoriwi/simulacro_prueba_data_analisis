@@ -377,7 +377,7 @@ load_dotenv()
 password = os.getenv("DB_PASSWORD")
 
 engine = create_engine(
-    f"postgresql+psycopg2://postgres:{password}localhost:5432/novamarket"
+    f"postgresql+psycopg2://postgres:{password}@localhost:5432/novamarket"
 )
 
 with engine.connect() as conexion:
